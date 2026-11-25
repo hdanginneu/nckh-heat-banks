@@ -5,10 +5,10 @@ Lập ngày 26/11/2026. **Chỉ là danh sách: chưa di chuyển hay xoá file 
 ## 1. Phạm vi và cách xác định
 
 - **Phạm vi.** Mọi file trên đĩa trong repo `nckh-heat-banks/`, trừ `.git/` và `.venv/`:
-  - file git theo dõi: 324;
+  - file git theo dõi: 325;
   - file chưa theo dõi: 21;
-  - file bị `.gitignore` bỏ qua: 1.768;
-  - cộng nội dung hai thư mục symlink `_claude_eda/` (6 file) và `_claude_feasibility/` (63 file), trỏ tới OneDrive `_handoff_v3/data_inputs/`.
+  - file bị `.gitignore` bỏ qua: 1768;
+  - cộng nội dung hai thư mục symlink: `_claude_eda/` (8 mục: 7 file thường và symlink `ppt_county_year`; từ 26/11 trỏ tới OneDrive `NCKH - NEU/_claude_eda`) và `_claude_feasibility/` (63 file, trỏ tới `_handoff_v3/data_inputs/`).
   - Các symlink khác (`_drive_latest`, `data_external`, `_claude_pap/rq3_v3/out`, `out/bank_panel.parquet`, …) mỗi cái tính là **một** mục và không liệt kê nội dung bên trong.
   - Với file dữ liệu chỉ đọc tên và metadata (tránh sự cố OneDrive, CODE_MAP 4.0).
 - **Nhóm A (đang dùng)**: lần theo import (`import`/`from` trong mọi `.py`), lệnh chạy (`RUN_v3.sh`, `RUN_rob.sh`, `RUN_e41.sh`, `scripts/run_all.py`) và file đọc/ghi, xuất phát từ các script tạo kết quả trong `04_Ket_qua` và mọi số trích trong bản thảo v4 (bảng ánh xạ ở CODE_MAP mục 3.1). Gồm:
@@ -29,13 +29,25 @@ Lập ngày 26/11/2026. **Chỉ là danh sách: chưa di chuyển hay xoá file 
 
 | Nhóm | Số file | trong đó đóng băng | git theo dõi | chưa theo dõi | bị bỏ qua (.gitignore) | trong 2 thư mục symlink |
 |---|---|---|---|---|---|---|
-| A. Đang dùng | **879** | 52 | 163 | 1 | 656 | 59 |
-| B. Đóng băng (không dùng) | **43** | 43 | 41 | 0 | 0 | 2 |
-| C. Lịch sử | **263** | 0 | 91 | 6 | 158 | 8 |
-| D. Rác | **997** | 0 | 29 | 14 | 954 | 0 |
-| **Tổng** | **2182** | 95 | 324 | 21 | 1768 | 69 |
+| A. Đang dùng | **944** | 53 | 166 | 4 | 716 | 58 |
+| B. Đóng băng (không dùng) | **42** | 42 | 40 | 0 | 0 | 2 |
+| C. Lịch sử | **261** | 0 | 91 | 6 | 156 | 8 |
+| D. Rác | **935** | 0 | 28 | 11 | 896 | 0 |
+| **Tổng** | **2182** | 95 | 325 | 21 | 1768 | 68 |
 
-Trong 879 file A có 615 file `jobs/` của các lần chạy thật và 52 file BEA CAINC45 theo bang; còn lại 212 file code, tài liệu, dữ liệu và kết quả.
+Trong 944 file A có 615 file `jobs/` của các lần chạy thật, 58 file `jobs/` của lần chạy thử làm bằng chứng (xem mục dưới) và 52 file BEA CAINC45 theo bang; còn lại 219 file code, tài liệu, dữ liệu và kết quả.
+
+### Cập nhật 26/11 (lần 2): file bằng chứng chuyển từ D/C lên A
+
+Ba câu trong bản thảo dựa vào lần chạy thử trên dữ liệu giả. Các file làm bằng chứng cho chúng được chuyển lên A (trước đó phần lớn ở D vì nằm trong `results_fake_*`):
+
+| Câu trong bài | File bằng chứng | Số file | Kiểm được gì |
+|---|---|---|---|
+| §4.4: "thử nghiệm trên dữ liệu giả … C1 không thể đạt tương đương ngay cả khi tác động thật bằng 0" | `rq3_v3/results_sizetest/` (`size_seed001–020.json`, `size_by_seed.csv`, `report.json`, `mde_from_size.json`); `rq3_v3/sizetest_v3.py`; `fill_pap.py` | 25 | sd hoán vị TB của C1 = 0,0247 (20 seed giả, R = 99), nên 1,645·sd = 0,0406 > Δ = 0,0129, tức TOST không thể đạt. `fill_pap.py:5, 10` ghi số này và câu kết luận vào PAP_v3 §6.2. File ghi 12/11 17:45 đến 13/11 02:45; commit `e1ac4b7` lúc 11:37 ngày 13/11, trước khi đóng băng lúc 13:35 (giờ VN) [F] |
+| Phụ lục A: "Trước khi đóng băng, code được kiểm bằng biến kết quả hoán vị; … lần kiểm này đã cho thấy kết quả B3 thật trước khi đóng băng" (RULES_B1_B4.md:55–56) | toàn bộ `rq3_b/results_fake_s7/` (`b3_trend.json`, `b_results.csv`, `est.log`, `jobs/` 46 file); `rq3_v3/results_fake_s7/v3_confirmatory.csv` | 50 | Ghi 21/11 12:31–12:32, trước đóng băng B 12:32:25 (giờ VN; `hashes_frozen_b.json` ghi 05:32:25 UTC). `b3_trend.json` **giống hệt** bản thật (`cmp`). Dòng MAIN tái lập θ v3 bản giả, sai khác ≤ 1,9e−15 [F] |
+| §4.5: "Thống kê thứ ba của kế hoạch … bị bỏ trước khi chạy … vì thử trên dữ liệu giả cho thấy nó gần như chắc chắn không đạt kết luận" (PAP_P2.md:107) | `rq3_p2/results_fake_s0…s5/jobs/{P3, P3_pl}.json` | 12 | sd hoán vị của P3 = 0,024–0,027 (6 seed giả, R = 200), nên 1,645·sd = 0,039–0,045 > Δ neo theo C1 = 0,0129. Ghi 13/11 20:05–20:11, trước đóng băng P2 lúc 21:49 (giờ VN) [F]. Các file `p2_results.csv` giả hiện tại không còn dòng P3, vì đã chạy lại sau khi bỏ P3; chỉ `jobs/` còn giữ [F]. θ của P3 tính bằng tổng hai hệ số t và t−1 [I] |
+
+Các `results_fake_*` khác vẫn ở D: không câu nào trong bài dựa vào chúng.
 
 ## 3. Phát hiện khi lập danh sách (chưa sửa gì)
 
@@ -49,6 +61,42 @@ Trong 879 file A có 615 file `jobs/` của các lần chạy thật và 52 file
 - **`rq3_explore/bank_coverage_pre.parquet`** (symlink, `_v2_build.py:40` đọc): chưa thấy script nào ghi đúng tên này; `G5_coverage_and_interactions.py` ghi `/tmp/g1/bank_coverage.parquet` [I].
 - `docs/` chứa bản sao của `PAP_v2*.md` và `RESULTS_RQ3_v2.md` (bản gốc ở `_claude_pap/`).
 
+### 3b. Đầu vào cần để chạy lại toàn bộ từ gói `data_inputs` (kiểm 26/11, chỉ `stat`/`find`/`readlink`; chưa chép, chưa sửa MANIFEST)
+
+Đường dẫn là đường dẫn code dùng, tính từ `~/mnt/NCKH - NEU/`. Cột cuối là kết quả `find -name` trong `OneDrive/NCKH - NEU/`. **dataless** nghĩa là OneDrive mới giữ chỗ, nội dung chưa nằm trên máy; mở ra có thể bị thay bằng bản sai như ở CODE_MAP 4.0.
+
+| Đầu vào | Script cần | Trong `data_inputs` | Tìm thấy trong `NCKH - NEU/` |
+|---|---|---|---|
+| `_claude_feasibility/12_ffiec_ri_rce_extract.py` | khoá hash p2 → `guard_real` của `run_p2` (kéo theo `run_p3`, `run_rob`) | thiếu | `_claude_feasibility/12_ffiec_ri_rce_extract.py` (2.701 byte, có trên máy, mtime 13/11) |
+| `_claude_pap/out/rma_county_year.parquet` | `10_build_county_panel.py:62` | thiếu (gói không có; repo `out/` cũng không) | `_claude_pap/out/rma_county_year.parquet` (4.195.588 byte, **dataless**) |
+| `_claude_feasibility/out/03_bank_year_season_heat.parquet` | `11_build_bank_panel.py:91` | thiếu | `_claude_feasibility/out/03_bank_year_season_heat.parquet` (3.803.157 byte, **dataless**) |
+| `_claude_eda/out/tab/bank_year_heat.parquet` | `11_build_bank_panel.py:79` | thiếu (MANIFEST không ghi) | không có trong `_claude_eda` (cả bản `data_inputs` lẫn bản tạm `NCKH - NEU/_claude_eda`); Spotlight không thấy. chưa tìm hết toàn bộ `NCKH - NEU/` khi lập bảng này |
+| `_claude_eda/out/tab/bank_year_ppt.parquet` | `11_build_bank_panel.py:80` | thiếu (MANIFEST không ghi) | như trên |
+| `_claude_eda/out/tab/bank_thrift_flag.parquet` | `11_build_bank_panel.py:121` | thiếu (MANIFEST không ghi) | như trên |
+| `_claude_eda/out/tab/ppt_county_year.parquet` | `10_build_county_panel.py:46`, `run_rob.py:84` (R9), `04_build_panel_ext.py:76` | **thật sự chưa có**. Trước 26/11 chỉ có một symlink gãy (tạo 15/11 16:37, trỏ tới `NCKH - NEU/_claude_eda/out/tab/…` vốn không tồn tại); symlink này không được khôi phục cùng 5 file. MANIFEST không ghi file này | chưa tìm hết toàn bộ `NCKH - NEU/` khi lập bảng này. [I] File đích từng có ở đâu đó, vì R9 và E41 đã chạy sau ngày 15/11 |
+| `_claude_eda/out/tab/heat_county_year.parquet` | 10/11_build, `_v2_ri`, qa, rob, b, e41, figs | **có** (5.194.946 byte, khớp sha256 MANIFEST) | — |
+| Code dựng nhiệt từ PRISM (tạo `gdd_ex29`, `heat_county_year`, `bank_year_heat`) | nguồn của mọi biến nhiệt | không có (gói chỉ có dữ liệu) | chưa tìm hết khi lập bảng này |
+| `_drive_latest/full_obs_2005_25_tmax30/PHASE5/fdic_institution_events.parquet` | `11_build_bank_panel.py:138` | thiếu | `_drive_latest/full_obs_2005_25_tmax30/PHASE5/fdic_institution_events.parquet` (1.706.441 byte, **dataless**) |
+| `_claude_feasibility/out/09_ffiec_other_bank_year.parquet` | `make_codebook.py:10` | thiếu | `_claude_feasibility/out/09_ffiec_other_bank_year.parquet` (4.241.489 byte, **dataless**) |
+| `_claude_feasibility/external/mdrm/MDRM_CSV.csv` | `make_codebook.py:7` | thiếu | `_claude_feasibility/external/mdrm/MDRM_CSV.csv` (91.177.976 byte, **dataless**) |
+| `_claude_feasibility/out/07_ffiec_ag_bank_year.parquet` | `build_v3.py:21`, `11_build`, `run_p2` (qua `lookup`), E41 | symlink (13/11 22:16) → bản OneDrive chính | bản duy nhất: `_claude_feasibility/out/…` **6.346 byte, hỏng** (CODE_MAP 4.0); cần khôi phục từ lịch sử phiên bản |
+| `_claude_feasibility/out/02_bank_exposure_group.parquet` | `11_build:124`, `run_rob:24` → `checks_d` | symlink (15/11 16:37) → bản OneDrive chính | bản duy nhất: `_claude_feasibility/out/…` (150.652 byte, **dataless**) |
+| `_drive_latest/…/PHASE2/phase2_sod_bank_year.parquet` | `11_build:96`, E41 | symlink (16/11 10:06) → bản OneDrive chính | bản duy nhất: `_drive_latest/…/PHASE2/…` (9.494.597 byte, **dataless**) |
+| Có đủ, không cần tìm | phase1, footprint weights, `heat_county_year`, `state_split`, `_geo_cache`, BEA (52 file), `bank_panel`, `county_panel`, `bank_coverage_pre`, `panel_v2`, `panel_v3`, `county_year_drought`, USDM thô (1.029 file), E41 thô (chicagofed 8, ffiec_bulk 4, fdic_cb 14, sod 12), RMA thô (`~/Projects/nckh_data/external/rma/`, 44 zip, ngoài OneDrive) | — | — |
+
+Nhận xét [I]:
+- `MANIFEST.sha256` của gói (ghi 07/11, 72 dòng) không có dòng nào cho 10 file trên. Các symlink trong `data_inputs` được tạo sau, ngày 13, 15, 16/11, và trỏ về thư mục OneDrive chính.
+- Vì vậy gói bàn giao hiện **phụ thuộc vào thư mục OneDrive chính**. Một phần chỉ còn bản giữ chỗ (`dataless`), một file đã hỏng (`07_…`), và đích của symlink `ppt_county_year` (`NCKH - NEU/_claude_eda/out/tab/…`) không tồn tại.
+- Các file còn thiếu của `_claude_eda` (`bank_year_*`, `bank_thrift_flag`, `ppt_county_year`) có thể nằm trong Thùng rác (Recycle bin) của OneDrive trên web.
+
+**`_claude_eda` nằm trong `data_inputs`, không mất** (cập nhật 26/11, lần 4) [F]:
+- Lúc 01:48–02:18 ngày 26/11, thư mục từng bị Finder chuyển sang `NCKH - NEU/_claude_eda` rồi tạm thời không thấy. Người dùng đã khôi phục 5 file về đúng vị trí gốc `_handoff_v3/data_inputs/_claude_eda/`: `PRE_ANALYSIS_PLAN_v1.{md,docx}` và `out/tab/{_geo_cache.pkl, heat_county_year.parquet, state_split.csv}`.
+- Đủ cả 5 file mà MANIFEST ghi cho `_claude_eda`. Không file nào `dataless`.
+- `~/mnt/NCKH - NEU/_claude_eda` đã được đặt lại về `data_inputs/_claude_eda` bằng `ln -sfn`, đúng dòng 9 của `setup_paths.sh`. `repo/_claude_eda` vẫn trỏ tới `~/mnt/…` (dòng 16).
+- Kiểm lại: `verify_data.py data_inputs/MANIFEST.sha256` → **Lỗi: 0** (72/72 file khớp); `verify_hashes.py` → **55 file, sai 0, thiếu 0**.
+- Thư mục `NCKH - NEU/_claude_eda/` (chỉ còn `.Rhistory`, `.DS_Store`) được để nguyên, không dùng.
+- `ppt_county_year.parquet` **thật sự chưa có**: từ 15/11 chỉ có symlink gãy, và symlink đó không được khôi phục.
+
 ## 4. Nhóm A — đang dùng (file nào phục vụ số nào)
 
 Gom theo thư mục; các file hàng loạt (jobs, BEA, size_seed) gộp thành một dòng. Đường dẫn tính từ gốc repo; tiền tố `_claude_pap/` được bỏ.
@@ -61,7 +109,6 @@ Gom theo thư mục; các file hàng loạt (jobs, BEA, size_seed) gộp thành 
 | `_claude_eda` |  | symlink tới dữ liệu đầu vào (data_inputs/OneDrive) |
 | `_claude_eda/out/tab/_geo_cache.pkl` |  | nhiệt/mưa/bang/tâm hạt cấp hạt cho mọi panel |
 | `_claude_eda/out/tab/heat_county_year.parquet` |  | nhiệt/mưa/bang/tâm hạt cấp hạt cho mọi panel |
-| `_claude_eda/out/tab/ppt_county_year.parquet` |  | nhiệt/mưa/bang/tâm hạt cấp hạt cho mọi panel |
 | `_claude_eda/out/tab/state_split.csv` |  | nhiệt/mưa/bang/tâm hạt cấp hạt cho mọi panel |
 | `_claude_feasibility` |  | symlink tới dữ liệu đầu vào (data_inputs/OneDrive) |
 | `_claude_feasibility/external/bea/extracted/CAINC45_*_1969_2022.csv` (52 file) |  | BEA CAINC45 theo bang, 10_build_county_panel đọc (glob 2 chữ cái) |
@@ -69,10 +116,11 @@ Gom theo thư mục; các file hàng loạt (jobs, BEA, size_seed) gộp thành 
 | `_claude_feasibility/out/07_ffiec_ag_bank_year.parquet` |  | outcome nông nghiệp của panel_v3, P2 (⚠ hỏng, 4.0 CODE_MAP) |
 | `_claude_feasibility/out/12_ffiec_ri_rce_bank_year.parquet` | có | lãi suất, tiền gửi (P2; đóng băng ở p2) |
 | `CODE_MAP.md` |  | tài liệu hiện hành (bản đồ code, đối chiếu) |
+| `FILE_STATUS.md` |  | tài liệu hiện hành (danh sách này) |
 | `PAP_v3.md` | có | kế hoạch C1–C5 (đóng băng) |
 | `POST_FREEZE_ADDENDUM_v3.md` |  | quy tắc và kết quả E1–E4 (mẫu cân bằng, placebo C3, Bảng B1, CECL) |
 | `RESULTS_RQ3_v3.md` |  | báo cáo kết quả v3 mà bài chép số (có lỗi F3-1 ở dòng 39) |
-| `fill_pap.py` |  | [không chắc] điền số từ results_sizetest vào PAP_v3.md trước khi đóng băng |
+| `fill_pap.py` |  | bằng chứng cho §4.4 'thử nghiệm trên dữ liệu giả cho thấy C1 không thể đạt tương đương ngay cả khi tác động thật bằng 0': sd hoán vị TB của C1 = 0,0247 qua 20 seed giả (R = 99) → cần Δ ≥ 0,0406 > Δ = 0,0129; ghi 12–13/11, commit e1ac4b7 trước đóng băng 13/11 13:35 (điền 0,0247 và câu 'TOST không thể đạt' vào PAP_v3.md §6.2) |
 | `freeze_v3.py` |  | RUN_v3.sh gọi (đóng băng và --verify) |
 | `hashes_frozen_v3.json` | có | guard_real (_v3_spec.py:194–208) đọc trước mọi lần chạy thật v3, R, B, P2 |
 | `out/bank_panel.parquet` |  | symlink tới dữ liệu đầu vào (data_inputs/OneDrive) |
@@ -80,12 +128,16 @@ Gom theo thư mục; các file hàng loạt (jobs, BEA, size_seed) gộp thành 
 | `out/county_panel.parquet` |  | symlink tới dữ liệu đầu vào (data_inputs/OneDrive) |
 | `out/county_scales.json` |  | σ nhiệt hạt 234,1 (bài ghi 232,7) |
 | `out/results/familyABE.csv` |  | RQ-0 (§5.1), E1 cũ |
+| `out/results/familyC.csv` |  | 30_robustness.py:11 đọc (chuỗi tạo '24 trên 26') |
+| `out/results/first_stage_usd.json` |  | 21_family_C_D.py:14 đọc (chuỗi 20 → 21 → 30) |
 | `out/results/robustness.csv` |  | RQ-0 '24 trên 26' |
 | `out/rma_coverage_ratio.csv` | có | mức bảo hiểm 2001–05 (P3, đóng băng ở p3) |
 | `rq3_b/RULES_B1_B4.md` | có | quy tắc B1–B4 (đóng băng) |
 | `rq3_b/checks_a3.py` |  | tự tương quan 0,07–0,08 (§4.1) |
 | `rq3_b/freeze_b.py` |  | tạo hash mà guard_b kiểm |
 | `rq3_b/hashes_frozen_b.json` | có | guard_b của run_b đọc |
+| `rq3_b/results_fake_s7/` (3 file) |  | bằng chứng cho Phụ lục A và RULES_B1_B4.md:55–56: lần kiểm code bằng outcome hoán vị (--fake 7, R = 20) ngày 21/11 lúc 12:31, trước đóng băng 12:32:25 (giờ VN); b3_trend.json giống hệt bản thật (B3 không dùng outcome, nên kết quả B3 thật đã lộ trước đóng băng); MAIN tái lập θ v3 bản giả |
+| `rq3_b/results_fake_s7/jobs/` (46 file) |  | bằng chứng cho Phụ lục A và RULES_B1_B4.md:55–56: lần kiểm code bằng outcome hoán vị (--fake 7, R = 20) ngày 21/11 lúc 12:31, trước đóng băng 12:32:25 (giờ VN); b3_trend.json giống hệt bản thật (B3 không dùng outcome, nên kết quả B3 thật đã lộ trước đóng băng); MAIN tái lập θ v3 bản giả |
 | `rq3_b/results_real/a3_autocorr.json` |  | Bảng D3, A3 |
 | `rq3_b/results_real/b3_trend.json` |  | Bảng D3, A3 |
 | `rq3_b/results_real/b_results.csv` |  | Bảng D3, A3 |
@@ -158,6 +210,12 @@ Gom theo thư mục; các file hàng loạt (jobs, BEA, size_seed) gộp thành 
 | `rq3_p2/PAP_P2.md` | có | kế hoạch P2 (đóng băng) |
 | `rq3_p2/freeze_p2.py` |  | tạo hash mà guard_real của run_p2 kiểm |
 | `rq3_p2/hashes_frozen_p2.json` | có | guard_real của run_p2 đọc |
+| `rq3_p2/results_fake_s0/jobs/` (2 file) |  | bằng chứng cho §4.5 'thống kê thứ ba (P3) bị bỏ trước khi chạy, vì thử trên dữ liệu giả cho thấy nó gần như chắc chắn không đạt kết luận' (PAP_P2.md:107): sd hoán vị của P3 = 0,024–0,027 ở 6 seed giả (R = 200) → cần Δ ≥ 0,039–0,045 > Δ neo theo C1 = 0,0129; ghi 13/11 20:05–20:11, trước đóng băng P2 21:49 (giờ VN) |
+| `rq3_p2/results_fake_s1/jobs/` (2 file) |  | bằng chứng cho §4.5 'thống kê thứ ba (P3) bị bỏ trước khi chạy, vì thử trên dữ liệu giả cho thấy nó gần như chắc chắn không đạt kết luận' (PAP_P2.md:107): sd hoán vị của P3 = 0,024–0,027 ở 6 seed giả (R = 200) → cần Δ ≥ 0,039–0,045 > Δ neo theo C1 = 0,0129; ghi 13/11 20:05–20:11, trước đóng băng P2 21:49 (giờ VN) |
+| `rq3_p2/results_fake_s2/jobs/` (2 file) |  | bằng chứng cho §4.5 'thống kê thứ ba (P3) bị bỏ trước khi chạy, vì thử trên dữ liệu giả cho thấy nó gần như chắc chắn không đạt kết luận' (PAP_P2.md:107): sd hoán vị của P3 = 0,024–0,027 ở 6 seed giả (R = 200) → cần Δ ≥ 0,039–0,045 > Δ neo theo C1 = 0,0129; ghi 13/11 20:05–20:11, trước đóng băng P2 21:49 (giờ VN) |
+| `rq3_p2/results_fake_s3/jobs/` (2 file) |  | bằng chứng cho §4.5 'thống kê thứ ba (P3) bị bỏ trước khi chạy, vì thử trên dữ liệu giả cho thấy nó gần như chắc chắn không đạt kết luận' (PAP_P2.md:107): sd hoán vị của P3 = 0,024–0,027 ở 6 seed giả (R = 200) → cần Δ ≥ 0,039–0,045 > Δ neo theo C1 = 0,0129; ghi 13/11 20:05–20:11, trước đóng băng P2 21:49 (giờ VN) |
+| `rq3_p2/results_fake_s4/jobs/` (2 file) |  | bằng chứng cho §4.5 'thống kê thứ ba (P3) bị bỏ trước khi chạy, vì thử trên dữ liệu giả cho thấy nó gần như chắc chắn không đạt kết luận' (PAP_P2.md:107): sd hoán vị của P3 = 0,024–0,027 ở 6 seed giả (R = 200) → cần Δ ≥ 0,039–0,045 > Δ neo theo C1 = 0,0129; ghi 13/11 20:05–20:11, trước đóng băng P2 21:49 (giờ VN) |
+| `rq3_p2/results_fake_s5/jobs/` (2 file) |  | bằng chứng cho §4.5 'thống kê thứ ba (P3) bị bỏ trước khi chạy, vì thử trên dữ liệu giả cho thấy nó gần như chắc chắn không đạt kết luận' (PAP_P2.md:107): sd hoán vị của P3 = 0,024–0,027 ở 6 seed giả (R = 200) → cần Δ ≥ 0,039–0,045 > Δ neo theo C1 = 0,0129; ghi 13/11 20:05–20:11, trước đóng băng P2 21:49 (giờ VN) |
 | `rq3_p2/results_real/jobs/` (13 file) |  | Bảng 5.2 |
 | `rq3_p2/results_real/p2_results.csv` |  | Bảng 5.2 |
 | `rq3_p2/run_p2.py` | có | Bảng 5.2 (P1, P2), §5.4 tiền gửi; panel() dùng lại ở P3, rob |
@@ -218,6 +276,7 @@ Gom theo thư mục; các file hàng loạt (jobs, BEA, size_seed) gộp thành 
 | `rq3_v3/results_explore/e3_wy.csv` |  | E1–E4, Bảng B1; jobs/ được wy_e3.py đọc |
 | `rq3_v3/results_explore/explore_results.csv` |  | E1–E4, Bảng B1; jobs/ được wy_e3.py đọc |
 | `rq3_v3/results_explore/jobs/` (37 file) |  | E1–E4, Bảng B1; jobs/ được wy_e3.py đọc |
+| `rq3_v3/results_fake_s7/` (1 file) |  | bằng chứng cho RULES_B1_B4.md:55 và Phụ lục A ('code được kiểm bằng biến kết quả hoán vị'): run_b.py --fake 7 so MAIN với θ v3 bản giả trong file này (sai khác ≤ 1,9e−15) |
 | `rq3_v3/results_real/collect_summary.json` |  | Bảng 5.1, C1, 5.4; jobs/ được collect đọc lại; mtime là bằng chứng mốc đóng băng (F4-1) |
 | `rq3_v3/results_real/designs.csv` |  | Bảng 5.1, C1, 5.4; jobs/ được collect đọc lại; mtime là bằng chứng mốc đóng băng (F4-1) |
 | `rq3_v3/results_real/jobs/` (145 file) |  | Bảng 5.1, C1, 5.4; jobs/ được collect đọc lại; mtime là bằng chứng mốc đóng băng (F4-1) |
@@ -232,20 +291,21 @@ Gom theo thư mục; các file hàng loạt (jobs, BEA, size_seed) gộp thành 
 | `rq3_v3/results_real_dr/v3_confirmatory.csv` |  | R1 hạn hán (Bảng 5.4) |
 | `rq3_v3/results_real_dr/v3_lp_long.csv` |  | R1 hạn hán (Bảng 5.4) |
 | `rq3_v3/results_real_dr/v3_robust.csv` |  | R1 hạn hán (Bảng 5.4) |
-| `rq3_v3/results_sizetest/mde_from_size.json` |  | [không chắc] số kiểm kích cỡ điền vào PAP (fill_pap.py) |
-| `rq3_v3/results_sizetest/report.json` |  | [không chắc] số kiểm kích cỡ điền vào PAP (fill_pap.py) |
-| `rq3_v3/results_sizetest/size_by_seed.csv` |  | [không chắc] số kiểm kích cỡ điền vào PAP (fill_pap.py) |
-| `rq3_v3/results_sizetest/size_seed*.json` (20 file) |  | [không chắc] số kiểm kích cỡ điền vào PAP (fill_pap.py) |
+| `rq3_v3/results_sizetest/mde_from_size.json` |  | bằng chứng cho §4.4 'thử nghiệm trên dữ liệu giả cho thấy C1 không thể đạt tương đương ngay cả khi tác động thật bằng 0': sd hoán vị TB của C1 = 0,0247 qua 20 seed giả (R = 99) → cần Δ ≥ 0,0406 > Δ = 0,0129; ghi 12–13/11, commit e1ac4b7 trước đóng băng 13/11 13:35 |
+| `rq3_v3/results_sizetest/report.json` |  | bằng chứng cho §4.4 'thử nghiệm trên dữ liệu giả cho thấy C1 không thể đạt tương đương ngay cả khi tác động thật bằng 0': sd hoán vị TB của C1 = 0,0247 qua 20 seed giả (R = 99) → cần Δ ≥ 0,0406 > Δ = 0,0129; ghi 12–13/11, commit e1ac4b7 trước đóng băng 13/11 13:35 |
+| `rq3_v3/results_sizetest/size_by_seed.csv` |  | bằng chứng cho §4.4 'thử nghiệm trên dữ liệu giả cho thấy C1 không thể đạt tương đương ngay cả khi tác động thật bằng 0': sd hoán vị TB của C1 = 0,0247 qua 20 seed giả (R = 99) → cần Δ ≥ 0,0406 > Δ = 0,0129; ghi 12–13/11, commit e1ac4b7 trước đóng băng 13/11 13:35 |
+| `rq3_v3/results_sizetest/size_seed*.json` (20 file) |  | bằng chứng cho §4.4 'thử nghiệm trên dữ liệu giả cho thấy C1 không thể đạt tương đương ngay cả khi tác động thật bằng 0': sd hoán vị TB của C1 = 0,0247 qua 20 seed giả (R = 99) → cần Δ ≥ 0,0406 > Δ = 0,0129; ghi 12–13/11, commit e1ac4b7 trước đóng băng 13/11 13:35 |
 | `rq3_v3/run_v3.py` | có | Bảng 5.1, C1, 5.4 (R1–R4), placebo, hao hụt, Hình 5.2/5.3 |
 | `rq3_v3/sesoi_v3.json` | có | Δ của C1–C5 (Bảng 4.2, 5.1, 6.1) |
 | `rq3_v3/sesoi_v3.py` | có | Δ (Bảng 4.2) |
-| `rq3_v3/sizetest_v3.py` |  | [không chắc] kiểm kích cỡ trên dữ liệu giả; số điền vào PAP §6.2/§10 (qua fill_pap.py), bài §4.4 dựa vào ('C1 không thể đạt tương đương') |
+| `rq3_v3/sizetest_v3.py` |  | bằng chứng cho §4.4 'thử nghiệm trên dữ liệu giả cho thấy C1 không thể đạt tương đương ngay cả khi tác động thật bằng 0': sd hoán vị TB của C1 = 0,0247 qua 20 seed giả (R = 99) → cần Δ ≥ 0,0406 > Δ = 0,0129; ghi 12–13/11, commit e1ac4b7 trước đóng băng 13/11 13:35 (script tạo) |
 | `rq3_v3/wy_e3.py` |  | p Westfall–Young của Bảng B1 |
 | `scripts/03_download_rma.py` | có | tải RMA thô → 10_process_rma (chuỗi dữ liệu bảo hiểm: Bảng 5.3, D1) |
 | `scripts/10_build_county_panel.py` | có | county_panel.parquet → RQ-0, Hình 5.1, R1, Bảng D1 |
 | `scripts/10_process_rma.py` | có | rma_county_year, rma_coverage_ratio → county_panel, P3 (Bảng 5.3), D1 |
 | `scripts/11_build_bank_panel.py` | có | bank_panel.parquet, bank_scales.json (σ 234,8) → panel_v3 → mọi kết quả ngân hàng |
 | `scripts/20_family_A_B_E.py` | có | RQ-0: −0,125, −11,7%, hai nửa (out/results/familyABE.csv) |
+| `scripts/21_family_C_D.py` | có | tạo out/results/familyC.csv mà 30_robustness.py:11 đọc (cột sesoi_y cho họ C); cần để 30_robustness chạy được, dù dòng RQ-0 không dùng giá trị này |
 | `scripts/30_robustness.py` | có | RQ-0 '24 trên 26 đặc tả' (out/results/robustness.csv) |
 | `scripts/_pap_common.py` | có | module dùng chung (absorb, Conley, đường dẫn): mọi kết quả v1/v2/v3 và nhánh |
 | `scripts/_pap_est.py` | có | fit_lp, bank_frame, dữ liệu giả: mọi hồi quy v1/v3, RQ-0, ins, rep |
@@ -298,7 +358,6 @@ Gom theo thư mục; các file hàng loạt (jobs, BEA, size_seed) gộp thành 
 | `scripts/02_conley_validate.py` | đóng băng (hashes_frozen.json) |
 | `scripts/15_mde.py` | đóng băng (hashes_frozen.json) |
 | `scripts/16_size_check.py` | đóng băng (hashes_frozen.json) |
-| `scripts/21_family_C_D.py` | đóng băng (hashes_frozen.json) |
 | `scripts/22_pass_through.py` | đóng băng (hashes_frozen.json) |
 | `scripts/23_H5.py` | đóng băng (hashes_frozen.json) |
 | `scripts/24_failures.py` | đóng băng (hashes_frozen.json) |
@@ -316,7 +375,7 @@ Gom theo thư mục.
 | `_claude_feasibility/external/bea/extracted` | 8 | `CAINC45_CSA_1969_2022.csv`, `CAINC45_MDIV_1969_2022.csv`, `CAINC45_MIC_1969_2022.csv`, `CAINC45_MSA_1969_2022.csv`, `CAINC45_PORT_1969_2022.csv`, `CAINC45__ALL_AREAS_1969_2022.csv`, `CAINC45__Footnotes.html`, `CAINC45__definition.xml` | file BEA không phải theo bang; code không đọc (giữ nguyên gói nếu muốn) |
 | `_claude_pap` | 13 | `FREEZE_NOTE.md`, `HANDOFF_COWORK.md`, `POST_FREEZE_ADDENDUM.md`, `RESULTS_REPORT.md`, `RESULTS_RQ3_v2.md`, `freeze.py`, `freeze_v2.py`, `freeze_v21.py`, `freeze_v22.py`, `freeze_v23.py`, `freeze_v24.py`, `run_log.md`, `specs_run.csv` | tài liệu và nhật ký v1/v2, script đóng băng các vòng cũ, specs_run.csv của v1 |
 | `out` | 15 | `01_rcc_coverage_by_size.csv`, `01_rcc_coverage_by_year.csv`, `02_conley_validation.csv`, `bank_sample_flow.csv`, `county_sample_flow.csv`, `mde_table.csv`, `report_number_check.csv`, `rma_cause_codes.csv`, `rma_crosscheck_col_vs_sob.csv`, `rma_dropped_other_counties.csv`, `run_all_real.txt`, `run_all_real2.txt`, `size_check.csv`, `size_check_stdout.txt`, `specs_run_run1.csv` | phụ phẩm của chuỗi v1 không dùng trong bài (đếm mẫu, MDE, log) |
-| `out/results` | 9 | `H3_decision.json`, `H5.csv`, `failures.csv`, `familyC.csv`, `familyD.csv`, `first_stage_usd.json`, `numbers_registry.json`, `pass_through.csv`, `romano_wolf.csv` | kết quả v1 họ C, D, H5, … không có trong bài v4 |
+| `out/results` | 7 | `H3_decision.json`, `H5.csv`, `failures.csv`, `familyD.csv`, `numbers_registry.json`, `pass_through.csv`, `romano_wolf.csv` | kết quả v1 họ C, D, H5, … không có trong bài v4 |
 | `out/results/tables` | 26 | `T01_sample_flow_bank.csv`, `T01_sample_flow_bank.md`, `T01_sample_flow_county.csv`, `T01_sample_flow_county.md`, `T02_family_A_B_E.csv`, `T02_family_A_B_E.md`, `T03_family_C_main.csv`, `T03_family_C_main.md`, `T03b_family_C_three_columns.csv`, `T03b_family_C_three_columns.md`, `T04_family_D.csv`, `T04_family_D.md`, `T05_pass_through.csv`, `T05_pass_through.md`, `T06_H5.csv`, `T06_H5.md`, `T07_failures.csv`, `T07_failures.md`, `T08_robustness_summary.csv`, `T08_robustness_summary.md`, `T08b_robustness_full.csv`, `T08b_robustness_full.md`, `T09_romano_wolf.csv`, `T09_romano_wolf.md`, `T10_mde.csv`, `T10_mde.md` | bảng của báo cáo v1 |
 | `out/results_post_freeze` | 1 | `E_by_crop.csv` | thăm dò sau đóng băng v1 |
 | `out/results_run1` | 11 | `H3_decision.json`, `H5.csv`, `failures.csv`, `familyABE.csv`, `familyC.csv`, `familyD.csv`, `first_stage_usd.json`, `numbers_registry.json`, `pass_through.csv`, `robustness.csv`, `romano_wolf.csv` | lần chạy v1 trước |
@@ -349,8 +408,6 @@ Gom theo thư mục.
 |---|---|---|
 | `out/results_fake/` | 37 | chạy thử trên dữ liệu giả |
 | `out/run_all_fake.txt` | 1 | chạy thử trên dữ liệu giả |
-| `rq3_b/results_fake_s7/` | 3 | chạy thử trên dữ liệu giả |
-| `rq3_b/results_fake_s7/jobs/` | 46 | chạy thử trên dữ liệu giả |
 | `rq3_b/results_real/DONE` | 1 | file đánh dấu đã chạy xong |
 | `rq3_e41/__pycache__/` | 2 | bộ đệm Python / file hệ thống |
 | `rq3_e41/results_fake_s1/` | 2 | chạy thử trên dữ liệu giả |
@@ -359,9 +416,9 @@ Gom theo thư mục.
 | `rq3_p2/__pycache__/` | 2 | bộ đệm Python / file hệ thống |
 | `rq3_p2/fake0_w0.log` | 1 | log chạy thử dữ liệu giả |
 | `rq3_p2/fake0_w1.log` | 1 | log chạy thử dữ liệu giả |
-| `rq3_p2/results_fake_s0/jobs/` | 13 | chạy thử trên dữ liệu giả |
+| `rq3_p2/results_fake_s0/jobs/` | 11 | chạy thử trên dữ liệu giả |
 | `rq3_p2/results_fake_s0/` | 1 | chạy thử trên dữ liệu giả |
-| `rq3_p2/results_fake_s1/jobs/` | 13 | chạy thử trên dữ liệu giả |
+| `rq3_p2/results_fake_s1/jobs/` | 11 | chạy thử trên dữ liệu giả |
 | `rq3_p2/results_fake_s1/` | 1 | chạy thử trên dữ liệu giả |
 | `rq3_p2/results_fake_s10/jobs/` | 13 | chạy thử trên dữ liệu giả |
 | `rq3_p2/results_fake_s10/` | 1 | chạy thử trên dữ liệu giả |
@@ -371,13 +428,13 @@ Gom theo thư mục.
 | `rq3_p2/results_fake_s12/` | 1 | chạy thử trên dữ liệu giả |
 | `rq3_p2/results_fake_s13/jobs/` | 9 | chạy thử trên dữ liệu giả |
 | `rq3_p2/results_fake_s13/` | 1 | chạy thử trên dữ liệu giả |
-| `rq3_p2/results_fake_s2/jobs/` | 13 | chạy thử trên dữ liệu giả |
+| `rq3_p2/results_fake_s2/jobs/` | 11 | chạy thử trên dữ liệu giả |
 | `rq3_p2/results_fake_s2/` | 1 | chạy thử trên dữ liệu giả |
-| `rq3_p2/results_fake_s3/jobs/` | 13 | chạy thử trên dữ liệu giả |
+| `rq3_p2/results_fake_s3/jobs/` | 11 | chạy thử trên dữ liệu giả |
 | `rq3_p2/results_fake_s3/` | 1 | chạy thử trên dữ liệu giả |
-| `rq3_p2/results_fake_s4/jobs/` | 13 | chạy thử trên dữ liệu giả |
+| `rq3_p2/results_fake_s4/jobs/` | 11 | chạy thử trên dữ liệu giả |
 | `rq3_p2/results_fake_s4/` | 1 | chạy thử trên dữ liệu giả |
-| `rq3_p2/results_fake_s5/jobs/` | 15 | chạy thử trên dữ liệu giả |
+| `rq3_p2/results_fake_s5/jobs/` | 13 | chạy thử trên dữ liệu giả |
 | `rq3_p2/results_fake_s5/` | 1 | chạy thử trên dữ liệu giả |
 | `rq3_p2/results_fake_s6/jobs/` | 13 | chạy thử trên dữ liệu giả |
 | `rq3_p2/results_fake_s6/` | 1 | chạy thử trên dữ liệu giả |
@@ -420,7 +477,7 @@ Gom theo thư mục.
 | `rq3_v3/results_fake_s0/jobs/` | 111 | chạy thử trên dữ liệu giả |
 | `rq3_v3/results_fake_s0_dr/` | 6 | chạy thử trên dữ liệu giả |
 | `rq3_v3/results_fake_s0_dr/jobs/` | 12 | chạy thử trên dữ liệu giả |
-| `rq3_v3/results_fake_s7/` | 7 | chạy thử trên dữ liệu giả |
+| `rq3_v3/results_fake_s7/` | 6 | chạy thử trên dữ liệu giả |
 | `rq3_v3/results_fake_s7/jobs/` | 100 | chạy thử trên dữ liệu giả |
 | `rq3_v3/results_fake_s7_dr/` | 6 | chạy thử trên dữ liệu giả |
 | `rq3_v3/results_fake_s7_dr/jobs/` | 12 | chạy thử trên dữ liệu giả |
@@ -440,7 +497,6 @@ B	F	symlink→data_inputs	_claude_eda/PRE_ANALYSIS_PLAN_v1.docx
 B	F	symlink→data_inputs	_claude_eda/PRE_ANALYSIS_PLAN_v1.md
 A	-	symlink→data_inputs	_claude_eda/out/tab/_geo_cache.pkl
 A	-	symlink→data_inputs	_claude_eda/out/tab/heat_county_year.parquet
-A	-	symlink→data_inputs	_claude_eda/out/tab/ppt_county_year.parquet
 A	-	symlink→data_inputs	_claude_eda/out/tab/state_split.csv
 A	-	ignored	_claude_feasibility
 A	-	symlink→data_inputs	_claude_feasibility/external/bea/extracted/CAINC45_AK_1969_2022.csv
@@ -507,6 +563,7 @@ A	-	symlink→data_inputs	_claude_feasibility/out/02_bank_exposure_group.parquet
 A	-	symlink→data_inputs	_claude_feasibility/out/07_ffiec_ag_bank_year.parquet
 A	F	symlink→data_inputs	_claude_feasibility/out/12_ffiec_ri_rce_bank_year.parquet
 A	-	git	_claude_pap/CODE_MAP.md
+A	-	git	_claude_pap/FILE_STATUS.md
 C	-	git	_claude_pap/FREEZE_NOTE.md
 C	-	git	_claude_pap/HANDOFF_COWORK.md
 B	F	git	_claude_pap/PAP_v2.1.md
@@ -551,9 +608,9 @@ C	-	ignored	_claude_pap/out/results/H3_decision.json
 C	-	ignored	_claude_pap/out/results/H5.csv
 C	-	ignored	_claude_pap/out/results/failures.csv
 A	-	ignored	_claude_pap/out/results/familyABE.csv
-C	-	ignored	_claude_pap/out/results/familyC.csv
+A	-	ignored	_claude_pap/out/results/familyC.csv
 C	-	ignored	_claude_pap/out/results/familyD.csv
-C	-	ignored	_claude_pap/out/results/first_stage_usd.json
+A	-	ignored	_claude_pap/out/results/first_stage_usd.json
 C	-	ignored	_claude_pap/out/results/numbers_registry.json
 C	-	ignored	_claude_pap/out/results/pass_through.csv
 A	-	ignored	_claude_pap/out/results/robustness.csv
@@ -673,55 +730,55 @@ A	F	git	_claude_pap/rq3_b/RULES_B1_B4.md
 A	-	git	_claude_pap/rq3_b/checks_a3.py
 A	-	git	_claude_pap/rq3_b/freeze_b.py
 A	F	git	_claude_pap/rq3_b/hashes_frozen_b.json
-D	-	untracked	_claude_pap/rq3_b/results_fake_s7/b3_trend.json
-D	-	untracked	_claude_pap/rq3_b/results_fake_s7/b_results.csv
-D	-	untracked	_claude_pap/rq3_b/results_fake_s7/est.log
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B1_C1_ag_h6.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B1o_C1_h6.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2_C1_h6.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2_C2_h0.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2_C2_h1.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2_C2_h3.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2_C2_h4.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2_C2_h5.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2_C2_h6.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2_C3_h0.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2_C3_h1.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2_C4_h0.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2_C5_h2.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2o_C1_h6.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2o_C2_h0.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2o_C2_h1.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2o_C2_h3.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2o_C2_h4.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2o_C2_h5.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2o_C2_h6.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2o_C3_h0.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2o_C3_h1.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2o_C4_h0.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2o_C5_h2.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B4_C1_h6.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B4_C2_h0.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B4_C2_h1.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B4_C2_h3.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B4_C2_h4.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B4_C2_h5.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B4_C2_h6.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B4_C3_h0.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B4_C3_h1.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B4_C4_h0.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B4_C5_h2.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/MAIN_C1_h6.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/MAIN_C2_h0.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/MAIN_C2_h1.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/MAIN_C2_h3.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/MAIN_C2_h4.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/MAIN_C2_h5.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/MAIN_C2_h6.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/MAIN_C3_h0.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/MAIN_C3_h1.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/MAIN_C4_h0.json
-D	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/MAIN_C5_h2.json
+A	-	untracked	_claude_pap/rq3_b/results_fake_s7/b3_trend.json
+A	-	untracked	_claude_pap/rq3_b/results_fake_s7/b_results.csv
+A	-	untracked	_claude_pap/rq3_b/results_fake_s7/est.log
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B1_C1_ag_h6.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B1o_C1_h6.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2_C1_h6.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2_C2_h0.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2_C2_h1.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2_C2_h3.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2_C2_h4.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2_C2_h5.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2_C2_h6.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2_C3_h0.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2_C3_h1.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2_C4_h0.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2_C5_h2.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2o_C1_h6.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2o_C2_h0.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2o_C2_h1.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2o_C2_h3.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2o_C2_h4.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2o_C2_h5.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2o_C2_h6.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2o_C3_h0.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2o_C3_h1.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2o_C4_h0.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B2o_C5_h2.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B4_C1_h6.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B4_C2_h0.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B4_C2_h1.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B4_C2_h3.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B4_C2_h4.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B4_C2_h5.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B4_C2_h6.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B4_C3_h0.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B4_C3_h1.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B4_C4_h0.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/B4_C5_h2.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/MAIN_C1_h6.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/MAIN_C2_h0.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/MAIN_C2_h1.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/MAIN_C2_h3.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/MAIN_C2_h4.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/MAIN_C2_h5.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/MAIN_C2_h6.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/MAIN_C3_h0.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/MAIN_C3_h1.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/MAIN_C4_h0.json
+A	-	ignored	_claude_pap/rq3_b/results_fake_s7/jobs/MAIN_C5_h2.json
 D	-	untracked	_claude_pap/rq3_b/results_real/DONE
 A	-	git	_claude_pap/rq3_b/results_real/a3_autocorr.json
 C	-	untracked	_claude_pap/rq3_b/results_real/b3.log
@@ -950,8 +1007,8 @@ D	-	ignored	_claude_pap/rq3_p2/results_fake_s0/jobs/P1_h0.json
 D	-	ignored	_claude_pap/rq3_p2/results_fake_s0/jobs/P1_pl.json
 D	-	ignored	_claude_pap/rq3_p2/results_fake_s0/jobs/P2.json
 D	-	ignored	_claude_pap/rq3_p2/results_fake_s0/jobs/P2_pl.json
-D	-	ignored	_claude_pap/rq3_p2/results_fake_s0/jobs/P3.json
-D	-	ignored	_claude_pap/rq3_p2/results_fake_s0/jobs/P3_pl.json
+A	-	ignored	_claude_pap/rq3_p2/results_fake_s0/jobs/P3.json
+A	-	ignored	_claude_pap/rq3_p2/results_fake_s0/jobs/P3_pl.json
 D	-	ignored	_claude_pap/rq3_p2/results_fake_s0/jobs/Q1.json
 D	-	ignored	_claude_pap/rq3_p2/results_fake_s0/jobs/S1_nontr.json
 D	-	ignored	_claude_pap/rq3_p2/results_fake_s0/jobs/S1_trans.json
@@ -964,8 +1021,8 @@ D	-	ignored	_claude_pap/rq3_p2/results_fake_s1/jobs/P1_h0.json
 D	-	ignored	_claude_pap/rq3_p2/results_fake_s1/jobs/P1_pl.json
 D	-	ignored	_claude_pap/rq3_p2/results_fake_s1/jobs/P2.json
 D	-	ignored	_claude_pap/rq3_p2/results_fake_s1/jobs/P2_pl.json
-D	-	ignored	_claude_pap/rq3_p2/results_fake_s1/jobs/P3.json
-D	-	ignored	_claude_pap/rq3_p2/results_fake_s1/jobs/P3_pl.json
+A	-	ignored	_claude_pap/rq3_p2/results_fake_s1/jobs/P3.json
+A	-	ignored	_claude_pap/rq3_p2/results_fake_s1/jobs/P3_pl.json
 D	-	ignored	_claude_pap/rq3_p2/results_fake_s1/jobs/Q1.json
 D	-	ignored	_claude_pap/rq3_p2/results_fake_s1/jobs/S1_nontr.json
 D	-	ignored	_claude_pap/rq3_p2/results_fake_s1/jobs/S1_trans.json
@@ -1030,8 +1087,8 @@ D	-	ignored	_claude_pap/rq3_p2/results_fake_s2/jobs/P1_h0.json
 D	-	ignored	_claude_pap/rq3_p2/results_fake_s2/jobs/P1_pl.json
 D	-	ignored	_claude_pap/rq3_p2/results_fake_s2/jobs/P2.json
 D	-	ignored	_claude_pap/rq3_p2/results_fake_s2/jobs/P2_pl.json
-D	-	ignored	_claude_pap/rq3_p2/results_fake_s2/jobs/P3.json
-D	-	ignored	_claude_pap/rq3_p2/results_fake_s2/jobs/P3_pl.json
+A	-	ignored	_claude_pap/rq3_p2/results_fake_s2/jobs/P3.json
+A	-	ignored	_claude_pap/rq3_p2/results_fake_s2/jobs/P3_pl.json
 D	-	ignored	_claude_pap/rq3_p2/results_fake_s2/jobs/Q1.json
 D	-	ignored	_claude_pap/rq3_p2/results_fake_s2/jobs/S1_nontr.json
 D	-	ignored	_claude_pap/rq3_p2/results_fake_s2/jobs/S1_trans.json
@@ -1044,8 +1101,8 @@ D	-	ignored	_claude_pap/rq3_p2/results_fake_s3/jobs/P1_h0.json
 D	-	ignored	_claude_pap/rq3_p2/results_fake_s3/jobs/P1_pl.json
 D	-	ignored	_claude_pap/rq3_p2/results_fake_s3/jobs/P2.json
 D	-	ignored	_claude_pap/rq3_p2/results_fake_s3/jobs/P2_pl.json
-D	-	ignored	_claude_pap/rq3_p2/results_fake_s3/jobs/P3.json
-D	-	ignored	_claude_pap/rq3_p2/results_fake_s3/jobs/P3_pl.json
+A	-	ignored	_claude_pap/rq3_p2/results_fake_s3/jobs/P3.json
+A	-	ignored	_claude_pap/rq3_p2/results_fake_s3/jobs/P3_pl.json
 D	-	ignored	_claude_pap/rq3_p2/results_fake_s3/jobs/Q1.json
 D	-	ignored	_claude_pap/rq3_p2/results_fake_s3/jobs/S1_nontr.json
 D	-	ignored	_claude_pap/rq3_p2/results_fake_s3/jobs/S1_trans.json
@@ -1058,8 +1115,8 @@ D	-	ignored	_claude_pap/rq3_p2/results_fake_s4/jobs/P1_h0.json
 D	-	ignored	_claude_pap/rq3_p2/results_fake_s4/jobs/P1_pl.json
 D	-	ignored	_claude_pap/rq3_p2/results_fake_s4/jobs/P2.json
 D	-	ignored	_claude_pap/rq3_p2/results_fake_s4/jobs/P2_pl.json
-D	-	ignored	_claude_pap/rq3_p2/results_fake_s4/jobs/P3.json
-D	-	ignored	_claude_pap/rq3_p2/results_fake_s4/jobs/P3_pl.json
+A	-	ignored	_claude_pap/rq3_p2/results_fake_s4/jobs/P3.json
+A	-	ignored	_claude_pap/rq3_p2/results_fake_s4/jobs/P3_pl.json
 D	-	ignored	_claude_pap/rq3_p2/results_fake_s4/jobs/Q1.json
 D	-	ignored	_claude_pap/rq3_p2/results_fake_s4/jobs/S1_nontr.json
 D	-	ignored	_claude_pap/rq3_p2/results_fake_s4/jobs/S1_trans.json
@@ -1074,8 +1131,8 @@ D	-	ignored	_claude_pap/rq3_p2/results_fake_s5/jobs/P1_pl.json
 D	-	ignored	_claude_pap/rq3_p2/results_fake_s5/jobs/P2.json
 D	-	ignored	_claude_pap/rq3_p2/results_fake_s5/jobs/P2_one.json
 D	-	ignored	_claude_pap/rq3_p2/results_fake_s5/jobs/P2_pl.json
-D	-	ignored	_claude_pap/rq3_p2/results_fake_s5/jobs/P3.json
-D	-	ignored	_claude_pap/rq3_p2/results_fake_s5/jobs/P3_pl.json
+A	-	ignored	_claude_pap/rq3_p2/results_fake_s5/jobs/P3.json
+A	-	ignored	_claude_pap/rq3_p2/results_fake_s5/jobs/P3_pl.json
 D	-	ignored	_claude_pap/rq3_p2/results_fake_s5/jobs/Q1.json
 D	-	ignored	_claude_pap/rq3_p2/results_fake_s5/jobs/S1_nontr.json
 D	-	ignored	_claude_pap/rq3_p2/results_fake_s5/jobs/S1_trans.json
@@ -2355,7 +2412,7 @@ D	-	ignored	_claude_pap/rq3_v3/results_fake_s7/jobs/RI_TH_C5_2.json
 D	-	ignored	_claude_pap/rq3_v3/results_fake_s7/jobs/RI_TH_C5_ag_2.json
 D	-	ignored	_claude_pap/rq3_v3/results_fake_s7/jobs/SE_TH_C1_6.json
 D	-	git	_claude_pap/rq3_v3/results_fake_s7/perm_theta.npz
-D	-	git	_claude_pap/rq3_v3/results_fake_s7/v3_confirmatory.csv
+A	-	git	_claude_pap/rq3_v3/results_fake_s7/v3_confirmatory.csv
 D	-	git	_claude_pap/rq3_v3/results_fake_s7/v3_lp_long.csv
 D	-	git	_claude_pap/rq3_v3/results_fake_s7/v3_robust.csv
 D	-	untracked	_claude_pap/rq3_v3/results_fake_s7_dr/collect_summary.json
@@ -2583,7 +2640,7 @@ A	F	git	_claude_pap/scripts/11_build_bank_panel.py
 B	F	git	_claude_pap/scripts/15_mde.py
 B	F	git	_claude_pap/scripts/16_size_check.py
 A	F	git	_claude_pap/scripts/20_family_A_B_E.py
-B	F	git	_claude_pap/scripts/21_family_C_D.py
+A	F	git	_claude_pap/scripts/21_family_C_D.py
 B	F	git	_claude_pap/scripts/22_pass_through.py
 B	F	git	_claude_pap/scripts/23_H5.py
 B	F	git	_claude_pap/scripts/24_failures.py
