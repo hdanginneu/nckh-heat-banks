@@ -1,0 +1,13 @@
+{
+ "pis_trung_run_v3": true,
+ "W_trung_cache_goc": 0.0,
+ "G_trung_cache_goc": 0.0,
+ "G_thieu_o_hat_co_trong_so": {},
+ "max_D5_minus_V3Design": {
+  "C1": 0.0,
+  "C2": 7.979727989493313e-17,
+  "C3": 1.734723475976807e-17,
+  "C4": 0.0,
+  "C5": 0.0
+ }
+}
