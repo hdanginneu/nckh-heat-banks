@@ -21,9 +21,10 @@ Tên tệp nguồn viết tắt; đường dẫn đầy đủ ở Phần 2.0.
 **Câu hỏi.** Khi một mùa nóng làm vùng nông nghiệp Mỹ mất doanh thu, **khoản mất đó rơi vào ai**: nông dân, bảo hiểm cây trồng (Nhà nước trợ cấp phí), hay ngân hàng cộng đồng cho vay nông nghiệp? Và ngân hàng **phản ứng thế nào**?
 
 **Câu trả lời đến hôm nay:**
-1. **Ngân hàng gần như không chịu lỗ tín dụng.** NCO, nợ xấu và quá hạn không tăng; dự phòng còn giảm.
-2. **Bảo hiểm bù một phần đáng kể**, chủ yếu trong năm xảy ra cú sốc. Phần bù nhỏ dần khi tính khung thời gian dài hơn, vì doanh thu tiếp tục giảm thêm 2–3 năm sau.
-3. **Dư nợ cho vay NN của ngân hàng giảm ngay trong năm nóng**, chủ yếu ở vay sản xuất NN, rồi phục hồi khoảng một nửa vào năm sau. Đồng thời thanh khoản tăng.
+1. **Nắng nóng làm doanh thu trồng trọt giảm, và giảm kéo dài 3–4 năm**, trong khi bồi thường bảo hiểm gần như chỉ trả trong năm đầu.
+2. **Ngân hàng gần như không chịu lỗ tín dụng.** NCO, nợ xấu và quá hạn không tăng; dự phòng còn giảm.
+3. **Bảo hiểm bù một phần đáng kể**, chủ yếu trong năm xảy ra cú sốc. Phần bù nhỏ dần khi tính khung thời gian dài hơn, vì doanh thu tiếp tục giảm thêm 2–3 năm sau.
+4. **Dư nợ cho vay NN của ngân hàng giảm ngay trong năm nóng**, chủ yếu ở vay sản xuất NN, rồi phục hồi khoảng một nửa vào năm sau. Đồng thời thanh khoản tăng.
 
 **Điều chưa trả lời được, và là điều quyết định bài "có ích" đến đâu:** dư nợ NN giảm là do **ngân hàng siết (cung)** hay do **nông dân vay ít đi (cầu)**? Ví dụ, nông dân có tiền bảo hiểm, hoặc mùa màng kém nên cần ít vốn lưu động hơn. Hai cách giải thích này dẫn tới hai thông điệp chính sách khác hẳn nhau (mục 1.5, Q7).
 
@@ -52,7 +53,22 @@ Tên tệp nguồn viết tắt; đường dẫn đầy đủ ở Phần 2.0.
 - **β2:** hệ số tương tác Nhiệt × FS10, đo "ngân hàng càng nông nghiệp thì phản ứng thêm bao nhiêu".
 - **Suy luận:** hoán vị năm thời tiết (derangement, R = 1000, seed 20261115). p_RI là p hoán vị. Không dùng sai số chuẩn cụm làm suy luận chính, vì chúng quá hẹp; lý do xem mục 1.4.
 
-## 1.4 Ba phát hiện chính
+## 1.4 Bốn phát hiện chính
+
+### F0. Nắng nóng làm mất doanh thu trồng trọt, và khoản mất kéo dài. Độ chắc: **cao**
+
+- [SỐ] Cấp hạt, mẫu chung 2006–2019, có cân trọng số theo doanh thu gốc, tính theo +1σ thô nhiệt hạt. Đơn vị: phần của doanh thu gốc một năm (round4 L07, `L07_rho.csv`):
+
+| Khung thời gian | t | t..t+1 | t..t+2 | t..t+3 |
+|---|---|---|---|---|
+| Doanh thu mất, cộng dồn | 16% | 34% | 44% | 55% |
+| Bồi thường hạn/nóng, cộng dồn | 15% | 17% | 17% | 14% |
+
+- [SỐ] Theo σ phần dư (một mùa nóng điển hình, khoảng 40 ngày–độ ở cấp hạt): doanh thu hai năm giảm **6,5% doanh thu gốc** (reframe2 J01).
+- [SỐ] Theo footprint của ngân hàng: log doanh thu trồng trọt hai năm giảm 0,11–0,14 cho +1σ thô (p hoán vị 0,002–0,003; F hoán vị 9,7–12,9), gần mức −0,125 cấp hạt của v4 (posthoc REPORT bước 3).
+- [DIỄN GIẢI] Doanh thu tiếp tục giảm thêm 2–3 năm sau cú sốc, trong khi bồi thường dừng ở năm t. Đây là lý do tỷ lệ bù (F3) giảm dần khi tính khung thời gian dài hơn: **phần mất kéo dài về sau gần như không ai bù, nên rơi vào nông dân**.
+- [CHỜ] L01: dựng biến nhiệt theo trọng số doanh thu cây trồng thay cho trọng số tiền gửi, có kết quả sáng 21/12.
+- Lưu ý đơn vị: +1σ thô là ngoại suy (mục 1.3). Muốn đọc theo một mùa nóng điển hình thì nhân các con số trong bảng với khoảng 0,17.
 
 ### F1. Ngân hàng gánh rất ít. Độ chắc: **cao** (kết quả 0 với cận hẹp)
 
@@ -130,7 +146,7 @@ Tên tệp nguồn viết tắt; đường dẫn đầy đủ ở Phần 2.0.
 | 2. Tổng quan tài liệu | 2.1 Sốc thời tiết và tín dụng NN; 2.2 Ghi nhận tổn thất trễ; **2.3 Bảo hiểm cây trồng như người gánh rủi ro** (mới); **2.4 Tín dụng sau sốc: cung hay cầu** (mới); 2.5 Giả thuyết | Mai |
 | 3. Dữ liệu | Ngân hàng (Call Report; tệp 07 đã khôi phục); nhiệt và hai đơn vị σ; outcome; **bảo hiểm RMA và BEA** (mới); Bảng 1 | Hữu Anh |
 | 4. Phương pháp | Đặc tả v4; hoán vị năm; WY, TOST; CI Fieller cho ρ; tập Anderson–Rubin cho pass-through; **J07, L05 viết trước**; **tách xác nhận và làm sau** | Thịnh |
-| 5. Kết quả | 5.1 Sốc phía nông trại; 5.2 F1; 5.3 F2 (+ Q7); 5.4 Thanh khoản, bảng cân đối; 5.5 F3, ai gánh 100 USD; 5.6 Dị biệt (L05); 5.7 Nợ xấu NN (M07) [CHỜ]; 5.8 Độ vững | Khánh (bảng/hình), Thịnh (kiểm số) |
+| 5. Kết quả | **5.1 F0: sốc phía nông trại** (doanh thu mất và kéo dài, bồi thường chỉ ở năm t); 5.2 F1; 5.3 F2 (+ Q7); 5.4 Thanh khoản, bảng cân đối; 5.5 F3, ai gánh 100 USD; 5.6 Dị biệt (L05); 5.7 Nợ xấu NN (M07) [CHỜ]; 5.8 Độ vững | Khánh (bảng/hình), Thịnh (kiểm số) |
 | 6. Thảo luận · 7. Hạn chế · 8. Kết luận | Theo 1.4–1.6 | Hdang (+ Thịnh cho mục 7) |
 | Phụ lục | Hash và thời điểm khoá; sổ cái PAP (đăng ký / làm sau); bảng theo h; σ thô; hướng dẫn tái lập | Thịnh, Khánh |
 
@@ -185,7 +201,7 @@ Tên tệp nguồn viết tắt; đường dẫn đầy đủ ở Phần 2.0.
 
 **Cần hiểu rõ:**
 - Vì sao bài chuyển từ "tổn thất lớn nhất" sang "ai gánh".
-- F1–F3 đứng trên bằng chứng nào, đâu là xác nhận và đâu là làm sau.
+- F0–F3 đứng trên bằng chứng nào, đâu là xác nhận và đâu là làm sau.
 - Q7 (cung/cầu) quyết định thông điệp như thế nào.
 
 **Cần đánh giá:**
