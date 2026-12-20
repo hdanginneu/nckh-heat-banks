@@ -2,15 +2,29 @@
 
 **Họp nhóm tối 20/12/2026 · Hạn đọc hiểu: tối thứ Ba 22/12/2026**
 
-Người soạn: Claude Code, theo yêu cầu của Hdang. Trạng thái: **[ĐỀ XUẤT]**. Hướng bài và phân công chờ Hdang và nhóm chốt ngày 23/12.
+- **Người soạn:** Claude Code, theo yêu cầu của Hdang.
+- **Trạng thái:** [ĐỀ XUẤT]. Khung bài theo đề xuất của đội agent ngày 18/12 (`r5/synthesis.md`): **KB-B dựng trên khung KB-A**. Hdang và nhóm chốt ngày 23/12.
+- **Nhãn:**
+  - [SỐ] = kết quả đã chạy, có nguồn;
+  - [DIỄN GIẢI] = suy ra từ số;
+  - [CHỜ] = đang chạy, có số khoảng sáng 21/12;
+  - [CẦN NGUỒN] = chưa có trích dẫn.
+- **Tên nguồn viết tắt:**
+  - "R1", "J07", "L05"… là các mục trong các tệp `REPORT.md` trên nhánh GitHub;
+  - "synthesis", "bank_axis"… là sáu báo cáo của đội agent ngày 17–18/12.
 
-**Cách đọc nhãn trong tài liệu:**
-- **[SỐ]**: kết quả đã chạy ra, có tệp nguồn ghi trong ngoặc.
-- **[DIỄN GIẢI]**: điều nhóm suy ra từ số, còn tranh luận được.
-- **[CHỜ]**: đang chạy, có số khoảng sáng 21/12.
-- **[CẦN NGUỒN]**: con số chưa có trích dẫn.
+  Đường dẫn đầy đủ ở Phần 2.0.
 
-Tên tệp nguồn viết tắt; đường dẫn đầy đủ ở Phần 2.0.
+---
+
+# PHẦN 0. HAI QUYẾT ĐỊNH PHẢI CHỐT (đọc trước)
+
+| Mã | Quyết định | Phương án | Đề xuất (đội agent và Claude) | Căn cứ mới (Mac, 17–20/12) |
+|---|---|---|---|---|
+| **D1** | Chọn kịch bản bài | **KB-A** Xương sống ngân hàng · **KB-B** "Null vỡ ở đâu?" · **KB-C** Ai trả hoá đơn · **KB-D** Data science (rải, không đứng riêng) | **KB-B trên khung KB-A**; KB-C thành mục mô tả; KB-D rải vào | Có một kết quả ngân hàng lặp lại ngoài mẫu với kế hoạch viết trước (J07). Trục "ai trả" đã kích hoạt quy tắc lùi (xem D2) |
+| **D2** | Quy tắc lùi của bản thảo (§5.2): sổ cái chỉ là kết quả chính nếu CI90 chung của tỷ lệ bù rộng ≤ 30 điểm % | **A (S0+)**: làm theo quy tắc · **B (S1′)**: đổi quy tắc sau khi thấy kết quả, ghi công khai | **A**, khớp với D1 = KB-B trên KB-A | [SỐ] CI90 thật đã có: **rộng 38 điểm %** (J01, cân, hạn–nhiệt; L07 cho 51 điểm %) → **quy tắc chắc chắn kích hoạt** |
+
+**Điều kiện lùi của D1 (synthesis):** nếu phân tầng theo mức phủ (K2) và chu kỳ (L03) đều không có công suất, bài lùi về **KB-A thuần**: chuỗi cận trên + một kết quả lượng tín dụng lặp lại được. K2 cho 0; L03 [CHỜ] sáng 21/12.
 
 ---
 
@@ -18,137 +32,173 @@ Tên tệp nguồn viết tắt; đường dẫn đầy đủ ở Phần 2.0.
 
 ## 1.1 Bài hỏi gì, trả lời gì (đọc mục này là đủ nắm ý)
 
-**Câu hỏi.** Khi một mùa nóng làm vùng nông nghiệp Mỹ mất doanh thu, **khoản mất đó rơi vào ai**: nông dân, bảo hiểm cây trồng (Nhà nước trợ cấp phí), hay ngân hàng cộng đồng cho vay nông nghiệp? Và ngân hàng **phản ứng thế nào**?
+**Câu hỏi (KB-B trên KB-A).** Ngân hàng cộng đồng cho vay nông nghiệp Mỹ có bị ảnh hưởng khi một mùa nóng làm vùng nông nghiệp mất doanh thu không? Nếu trung bình là không:
+- **trong điều kiện nào thì bắt đầu bị ảnh hưởng** ("null vỡ ở đâu");
+- **vì sao không**: bảo hiểm cây trồng đã đỡ, hay ngân hàng tự điều chỉnh?
+
+**Tiêu đề gợi ý (bank_axis):** "Hot Seasons and Agricultural Banks: Insured Away or Lent Away?"
 
 **Câu trả lời đến hôm nay:**
-1. **Nắng nóng làm doanh thu trồng trọt giảm, và giảm kéo dài 3–4 năm**, trong khi bồi thường bảo hiểm gần như chỉ trả trong năm đầu.
-2. **Ngân hàng gần như không chịu lỗ tín dụng.** NCO, nợ xấu và quá hạn không tăng; dự phòng còn giảm.
-3. **Bảo hiểm bù một phần đáng kể**, chủ yếu trong năm xảy ra cú sốc. Phần bù nhỏ dần khi tính khung thời gian dài hơn, vì doanh thu tiếp tục giảm thêm 2–3 năm sau.
-4. **Dư nợ cho vay NN của ngân hàng giảm ngay trong năm nóng**, chủ yếu ở vay sản xuất NN, rồi phục hồi khoảng một nửa vào năm sau. Đồng thời thanh khoản tăng.
-
-**Điều chưa trả lời được, và là điều quyết định bài "có ích" đến đâu:** dư nợ NN giảm là do **ngân hàng siết (cung)** hay do **nông dân vay ít đi (cầu)**? Ví dụ, nông dân có tiền bảo hiểm, hoặc mùa màng kém nên cần ít vốn lưu động hơn. Hai cách giải thích này dẫn tới hai thông điệp chính sách khác hẳn nhau (mục 1.5, Q7).
+1. **Cú sốc là thật và kéo dài (Q0).** Nắng nóng làm doanh thu trồng trọt giảm, và giảm kéo dài 3–4 năm; bồi thường bảo hiểm gần như chỉ trả trong năm đầu.
+2. **Ngân hàng không ghi nhận lỗ đo được (Q1).** NCO, nợ xấu, quá hạn không tăng; dự phòng còn giảm.
+3. **Ngân hàng điều chỉnh bằng lượng, không bằng giá (Q3).** Dư nợ NN giảm ngay năm nóng, lãi suất không tăng. Kết quả lượng **được xác nhận ngoài mẫu với kế hoạch viết trước** (J07).
+4. **"Null" chưa vỡ ở điều kiện nào đã thử (KB-B).** Ít bảo hiểm, năm NN suy thoái, nhiệt cực đoan, đồng cỏ/PRF: họ thống kê viết trước (L05) không tìm thấy chỗ vỡ.
+5. **Vì sao (Q5) chưa trả lời được.** Bảo hiểm bù một phần (sổ cái cấp hạt), nhưng phép phân biệt "bảo hiểm đỡ" với "ngân hàng tự siết" chưa đủ công suất.
 
 ## 1.2 Đi từ đâu đến đây
 
-- **v3/v4 (PAP v3 đóng băng 13/11/2026):** câu hỏi "nhiệt có gây tổn thất tín dụng không".
-  - Kết quả xác nhận: C1 (NCO) **?**, C2 **0**, C3 **0**, C4 thanh khoản **+**, C5 **?**.
-  - Bản thảo v4: "tác động lớn nhất có thể là bao nhiêu" (`RESULTS_RQ3_v3.md`, `BAI_BAO_RQ3_v4.md`).
-- **v5 (17–20/12/2026):** dùng lại đúng đặc tả v4.
-  - Câu hỏi được mở rộng thành "ai gánh khoản mất".
-  - Thêm dữ liệu bảo hiểm (RMA), thu nhập nông trại (BEA), và các thành phần dư nợ.
-- **Hầu hết phân tích v5 là LÀM SAU (post hoc).** Chỉ hai phần có kế hoạch viết trước và khoá hash SHA-256 trước khi chạy:
-  - **J07:** xác nhận trên mẫu ngoài 1995–2006;
-  - **L05:** 5 thống kê dị biệt.
-- **Kiểm chứng:**
-  - v4 tái lập trùng tuyệt đối (145/145 job).
-  - Tệp dữ liệu nợ xấu NN (tệp 07) bị hỏng ngày 15/10 đã được khôi phục ngày 20/12, khớp panel_v3 trên 54.337/54.337 dòng.
-  - Toàn bộ v5 đang được chạy lại từ đầu để so khớp.
+- **v3/v4 (PAP v3 đóng băng 13/11/2026):** câu hỏi "nhiệt có gây tổn thất tín dụng không". Kết quả xác nhận: C1 (NCO) **?**, C2 **0**, C3 **0**, C4 thanh khoản **+**, C5 **?** (`RESULTS_RQ3_v3.md`).
+- **Bản thảo v5 (17/12, đội agent)** theo kịch bản "Hoá đơn của một mùa nóng" (sổ cái ai trả):
+  - đã có tổng quan tài liệu, bối cảnh bảo hiểm, mục Việt Nam, mục "Minh bạch";
+  - phản biện giả lập chấm khoảng 57/100 và nêu 4 lỗi FATAL (`review_referees`).
+- **18/12:** đội agent đề xuất bốn kịch bản KB-A…KB-D và chọn KB-B trên KB-A (`synthesis`), kèm danh sách việc L00–L09 cho máy Mac.
+- **18–20/12 (Mac):** đã chạy các đợt R, J, K, L, và khôi phục tệp 07 (nợ xấu NN), khớp panel_v3 54.337/54.337 dòng. Toàn bộ đang được chạy lại từ đầu để so khớp.
+- **Chỉ hai phần có kế hoạch viết trước và khoá hash trước khi chạy:**
+  - **J07:** xác nhận lượng tín dụng trên mẫu 1995–2006;
+  - **L05:** 5 thống kê "null vỡ ở đâu".
+
+  Ngoài ra còn hai kế hoạch nội bộ (15/10 và 13/11) **không đăng ký công khai**. Mọi phân tích khác là **làm sau**.
 
 ## 1.3 Đơn vị: đọc mọi con số cho đúng
 
-- **Nhiệt (H):** số ngày–độ trên 29°C, Tmax, tháng 4–9 (PRISM). Lấy trung bình theo trọng số tiền gửi của các hạt ngân hàng hoạt động, năm t−1. **1σ thô = 234,8 ngày–độ.** [SỐ] (posthoc REPORT, bước 2)
-- **σ phần dư:** sau khi trừ FE ngân hàng và FE division×năm, nhiệt chỉ còn dao động **0,21σ thô (≈ 49 ngày–độ)**, tương ứng một mùa nóng "1 trong 4 năm". Cú +1σ thô tương đương sự kiện khoảng 1 trong 1.300 năm, tức ngoại suy khoảng 5 lần. [SỐ] (posthoc bước 2)
-  - → **Bài v5 báo cáo theo σ phần dư; σ thô để ở phụ lục.** Để đổi từ σ thô sang σ phần dư, nhân với khoảng 0,2.
-- **FS10:** tỷ trọng cho vay NN trước kỳ / 10 điểm %. "Ngân hàng FS25" là ngân hàng có 25% dư nợ cho vay NN.
-- **β2:** hệ số tương tác Nhiệt × FS10, đo "ngân hàng càng nông nghiệp thì phản ứng thêm bao nhiêu".
-- **Suy luận:** hoán vị năm thời tiết (derangement, R = 1000, seed 20261115). p_RI là p hoán vị. Không dùng sai số chuẩn cụm làm suy luận chính, vì chúng quá hẹp; lý do xem mục 1.4.
+- **Nhiệt (H):** ngày–độ trên 29°C, Tmax, tháng 4–9 (PRISM), trung bình theo trọng số tiền gửi của địa bàn chi nhánh, năm t−1. **1σ thô = 234,8 ngày–độ.**
+- **σ phần dư:**
+  - Sau FE ngân hàng + division×năm, nhiệt chỉ còn dao động **0,21σ thô (≈ 49 ngày–độ)**, tương ứng một mùa nóng "1 trong 4 năm".
+  - Ở cấp hạt là **0,174σ (≈ 40 ngày–độ)**.
+  - +1σ thô là ngoại suy khoảng 5 lần.
+  - Bài báo cáo theo σ phần dư (posthoc bước 2; J01).
+- **FS10:** tỷ trọng cho vay NN trước kỳ / 10 điểm %. **β2** = hệ số Nhiệt × FS10: chênh lệch giữa ngân hàng nhiều và ít nông nghiệp trong cùng vùng–năm, **không phải tác động tuyệt đối**. Tác động tuyệt đối ở FS25 = β1 + 2,5·β2.
+- **Suy luận:** hoán vị năm thời tiết (R = 1000). Sai số chuẩn cụm quá hẹp với cú sốc tương quan không gian (J05).
 
-## 1.4 Bốn phát hiện chính
+## 1.4 Chuỗi Q0–Q5 (khung KB-A): mỗi câu đã trả lời đến đâu
 
-### F0. Nắng nóng làm mất doanh thu trồng trọt, và khoản mất kéo dài. Độ chắc: **cao**
+| | Câu hỏi | Trả lời đến hôm nay | Trạng thái |
+|---|---|---|---|
+| **Q0** | Cú sốc có tới địa bàn ngân hàng? | **Có, và kéo dài** (chi tiết dưới) | ✅ (L01 đo nhiệt mới [CHỜ]) |
+| **Q1** | Ngân hàng có lỗ? | **Không phát hiện**, cận trên hẹp | ✅ (M07 nợ xấu NN [CHỜ]) |
+| **Q2** | Lỗ có bị hoãn ("ngăn kéo")? | Gợi ý yếu; TDR không có dữ liệu | ⚠️ |
+| **Q3** | Giá hay lượng? | **Lượng giảm, giá không tăng**; lượng lặp lại ngoài mẫu | ✅ **mạnh nhất** |
+| **Q4** | Sức chống chịu? | Thanh khoản tăng, lợi nhuận và vốn không đổi | ✅ (mô tả) |
+| **Q5** | Vì sao: bảo hiểm đỡ, ngân hàng đóng cổng, hay nước không tới? | Bảo hiểm bù một phần; phân biệt hai giả thuyết chưa đủ công suất | ❌ còn mở |
 
-- [SỐ] Cấp hạt, mẫu chung 2006–2019, có cân trọng số theo doanh thu gốc, tính theo +1σ thô nhiệt hạt. Đơn vị: phần của doanh thu gốc một năm (round4 L07, `L07_rho.csv`):
+### Q0. Cú sốc ở phía nông trại. Độ chắc: **cao**
+
+- [SỐ] Cấp hạt, mẫu chung 2006–2019, có cân trọng số, theo +1σ thô; đơn vị: phần của doanh thu gốc một năm (L07):
 
 | Khung thời gian | t | t..t+1 | t..t+2 | t..t+3 |
 |---|---|---|---|---|
 | Doanh thu mất, cộng dồn | 16% | 34% | 44% | 55% |
 | Bồi thường hạn/nóng, cộng dồn | 15% | 17% | 17% | 14% |
 
-- [SỐ] Theo σ phần dư (một mùa nóng điển hình, khoảng 40 ngày–độ ở cấp hạt): doanh thu hai năm giảm **6,5% doanh thu gốc** (reframe2 J01).
-- [SỐ] Theo footprint của ngân hàng: log doanh thu trồng trọt hai năm giảm 0,11–0,14 cho +1σ thô (p hoán vị 0,002–0,003; F hoán vị 9,7–12,9), gần mức −0,125 cấp hạt của v4 (posthoc REPORT bước 3).
-- [DIỄN GIẢI] Doanh thu tiếp tục giảm thêm 2–3 năm sau cú sốc, trong khi bồi thường dừng ở năm t. Đây là lý do tỷ lệ bù (F3) giảm dần khi tính khung thời gian dài hơn: **phần mất kéo dài về sau gần như không ai bù, nên rơi vào nông dân**.
-- [CHỜ] L01: dựng biến nhiệt theo trọng số doanh thu cây trồng thay cho trọng số tiền gửi, có kết quả sáng 21/12.
-- Lưu ý đơn vị: +1σ thô là ngoại suy (mục 1.3). Muốn đọc theo một mùa nóng điển hình thì nhân các con số trong bảng với khoảng 0,17.
+- [SỐ] Theo σ phần dư: doanh thu hai năm giảm **6,5% doanh thu gốc** (J01).
+- [SỐ] Theo footprint ngân hàng: log doanh thu hai năm giảm 0,11–0,14 cho +1σ thô (F hoán vị 9,7–12,9). Cấp hạt của v4: −0,125 [−0,164; −0,086] (posthoc bước 3; bản thảo §6.1).
+- [DIỄN GIẢI] Khoản mất kéo dài về sau gần như không ai bù. Ngưỡng 29°C lấy từ Schlenker & Roberts (2009). Phần "nóng làm giảm năng suất" đã được biết; phần **kéo dài nhiều năm và lệch thời điểm với bồi thường** cần Mai kiểm tài liệu [CẦN NGUỒN].
 
-### F1. Ngân hàng gánh rất ít. Độ chắc: **cao** (kết quả 0 với cận hẹp)
+### Q1. Ngân hàng có lỗ? Độ chắc: **cao** (không phát hiện, cận hẹp)
 
-- [SỐ] NCO cộng dồn 7 năm: loại trừ mức tăng trên 0,047 điểm % dư nợ, ở FS25 với +1σ thô (`RESULTS_RQ3_v3.md` §2).
-- [SỐ] Quy ra tiền: ngân hàng chịu nhiều nhất **khoảng 1,1 USD NCO trên 100 USD doanh thu nông trại mất**.
-  - Khoảng 0,96–1,87 USD tuỳ cách lấy cận.
-  - Khoảng 0,5–3,7 USD theo hệ số doanh thu/dư nợ (k).
-  - Nguồn: reframe REPORT R3(C), reframe2 REPORT J02.
-- [SỐ] Dự phòng giảm trong năm nóng và không hồi lại về sau (`RESULTS_RQ3_v3.md`). NPL, ALLL và trích lập giảm; NIM, ROA, vốn Tier 1 không đổi (reframe3 REPORT K1).
-- [SỐ] Quá hạn và ngừng dồn tích của vay SX NN không tăng; cận trên CI90 ở h3 là 0,017 điểm % (reframe2 J04).
-- [CHỜ] Nợ xấu NN (≥ 90 ngày + ngừng dồn tích), nợ xấu vay SX NN (P2), quá hạn 30–89 ngày NN, nợ xấu phi NN: M07, có kết quả sáng 21/12.
+- [SỐ] C1 (NCO cộng dồn 7 năm): −0,0120 [−0,0426; 0,0186], p 0,54. Tuyệt đối ở FS25: +0,057 [−0,077; 0,191] (J03).
+- [SỐ] Quy ra tiền: **chênh lệch** tổn thất giữa ngân hàng nhiều và ít nông nghiệp không vượt khoảng **1,1 USD trên 100 USD doanh thu mất**:
+  - 0,96–1,87 USD tuỳ cận;
+  - 0,5–3,7 USD theo hệ số k.
 
-### F2. Dư nợ NN giảm ngay trong năm nóng. Độ chắc: **khá**, nhưng có giới hạn
+  Đây là cận của chênh lệch tương đối, **không phải phần ngân hàng gánh** (R3; J02).
+- [SỐ] NCO phi NN không đổi (kiểm âm tính, R5). Dự phòng giảm, không hồi lại; NPL, ALLL, trích lập giảm (K1).
+- [SỐ] Tái lập Vollmar & Wening: hệ số +0,020 chỉ có ý nghĩa với SE cụm (p < 0,001); p hoán vị 0,53; mất hẳn khi thêm FE division×năm (J05).
+- [CHỜ] Nợ xấu NN, nợ xấu vay SX NN (P2), nợ xấu phi NN (M07).
 
-- [SỐ] Mẫu chính 2007–2024, β2 theo +1σ thô × FS10 (reframe REPORT R1):
+### Q2. Lỗ có bị hoãn? Độ chắc: **thấp**
+
+- [SỐ] Vay SX NN −0,98% (p 0,019); vay đất NN không đổi; **tỷ phần vay đất trong sổ NN +0,14 điểm % (p 0,08)** (J04).
+  - Giả thuyết "hoãn" (H-H, bank_axis) dự đoán vay SX giảm và vay đất tăng: **khớp một nửa, tín hiệu yếu.**
+- [SỐ] Quá hạn + ngừng dồn tích của vay SX không tăng (cận trên CI90 0,017 điểm %).
+- TDR NN: **không làm được** (tệp 07 không có cột TDR). [CHỜ] Quá hạn 30–89 tách riêng (M07).
+
+### Q3. Giá hay lượng? Độ chắc: **khá cao**
+
+- [SỐ] **Giá:** lãi suất vay SX NN không tăng: +0,014 (p 0,40). Loại trừ mức tăng trên khoảng 10,5 điểm cơ bản ở FS25 theo σ thô (≈ 2,2 bp theo σ phần dư) (bản thảo §6.4; J03).
+- [SỐ] **Lượng (mẫu 2007–2024, R1):**
   - tỷ trọng cho vay NN **−0,118 điểm %** (p 0,001);
-  - tăng trưởng log dư nợ NN **−0,66%** (p 0,018), khoảng −1,7% ở ngân hàng FS25.
-- [SỐ] Mức giảm nằm ở **vay sản xuất NN** (−0,98%, p 0,019); vay đất NN không đổi (reframe2 J04). Giảm mạnh nhất ở quý 2–3; năm sau phục hồi khoảng một nửa.
-- [SỐ] **Xác nhận viết trước J07 (mẫu 1995–2006):** tỷ trọng cho vay NN **−0,102** (p 0,042) → XÁC NHẬN. Lưu ý: J07 xác nhận **tỷ trọng NN**, không phải tăng trưởng dư nợ NN (reframe2 J07).
-- [SỐ] Quy ra USD, theo 1σ phần dư (một mùa nóng điển hình), ở ngân hàng trung vị có FS ≥ 25%: dư nợ NN ít hơn khoảng **66–104 nghìn USD**, tức khoảng 0,3–0,5% sổ NN (round4 REPORT L08).
-  - Cảnh báo kèm theo: con số tuyệt đối gồm cả β1 (có xu hướng theo vùng); bản tỷ trọng NN không có ý nghĩa ở dạng tuyệt đối.
-- **Giới hạn [SỐ]:**
-  - Ba lead của tăng trưởng dư nợ NN đều âm (tổng −0,73, không có ý nghĩa), nên **chưa loại trừ được một xu hướng trước nhỏ**.
-  - Hệ số ở quý 1, trước mùa nóng, đã âm: −0,31 (p 0,04).
-  - Nguồn: reframe R1.
-- [DIỄN GIẢI] "Ngân hàng siết tín dụng" **chưa được chứng minh**; xem Q7.
+  - tăng trưởng log dư nợ NN **−0,66%** (p 0,018).
 
-### F3. Bảo hiểm bù một phần, giảm dần theo thời gian. Độ chắc: **trung bình** (CI rộng, nhạy với định nghĩa)
+  Giảm mạnh ở quý 2–3; năm sau phục hồi khoảng một nửa.
+- [SỐ] **Xác nhận viết trước J07 (1995–2006):** tỷ trọng NN **−0,102** (p 0,042) → XÁC NHẬN. J07 xác nhận **tỷ trọng**, không phải tăng trưởng dư nợ.
+- [SỐ] USD, theo σ phần dư: ngân hàng trung vị có FS ≥ 25% cho vay NN ít hơn khoảng **66–104 nghìn USD** (0,3–0,5% sổ NN) (L08).
+- **Giới hạn:**
+  - Ba lead của tăng trưởng dư nợ NN đều âm (tổng −0,73), nên chưa loại trừ được xu hướng trước nhỏ.
+  - Tổng dư nợ có xu hướng trước ở phần phi NN; xu hướng này biến mất khi kiểm soát tốc độ ấm lên dài hạn, và kết quả NN không đổi (J06).
+- [DIỄN GIẢI] Lượng giảm mà giá không tăng thì **không** phù hợp với siết bằng lãi suất; phù hợp với **cầu giảm** hoặc **siết bằng điều kiện ngoài lãi suất**. Không viết "ngân hàng cắt tín dụng".
 
-- [SỐ] Tỷ lệ bù ρ = bồi thường / doanh thu mất, trên mẫu chung 2006–2019, có cân trọng số, nguyên nhân hạn/nóng: **94% (năm t) → 50% (t..t+1) → 40% (t..t+2) → 25% (t..t+3, CI95 7–52%)** (round4 REPORT L07, hình `L07_rho.png`).
-- [SỐ] Trên mẫu dài hơn 2006–2021: t..t+1 là **41% (CI95 24–76%)**. Giả thuyết "bù đủ 100%" bị bác (p 0,007). Trợ cấp trực tiếp (BEA dòng 130) không bù gì: CI [−15%; 10%] (reframe R3).
-- **Giới hạn [SỐ]:** ρ **nhạy với cách định nghĩa**. Bản không cân, tính mọi nguyên nhân bồi thường, cho 118–128% với CI rất rộng (reframe R3; reframe2 J01).
-- [CẦN NGUỒN] "Nhà nước trợ cấp khoảng 60% phí bảo hiểm": hiện chưa có trích dẫn.
-- [DIỄN GIẢI] Phần doanh thu mất không được bảo hiểm bù và không rơi vào ngân hàng thì **nông dân gánh**.
+### Q4. Sức chống chịu. Độ chắc: **mô tả**
 
-## 1.5 Kết quả xấu và giới hạn (bắt buộc viết trong bài)
+- [SỐ] Thanh khoản tăng trong năm nóng: C4 +0,175, p_WY 0,002. Nhưng **không lặp lại ở 1995–2006** (z −2,17) và yếu khi bỏ West South Central.
+- [SỐ] NIM, ROA, vốn Tier 1 không đổi; tiền gửi có xu hướng trước. Rời mẫu không liên quan nhiệt × FarmShare (K1; bản thảo §6.6).
 
-1. **Tổng dư nợ và tiền gửi có xu hướng trước cú sốc.**
-   - Lead của tổng dư nợ là −0,32 (p 0,027), nằm ở phần phi NN.
-   - Xu hướng này giảm còn −0,13 (p 0,38) khi kiểm soát tốc độ ấm lên dài hạn của từng vùng. Kiểm soát này không làm đổi kết quả NN.
-   - → Chỉ dư nợ NN dùng được làm kết quả (reframe2 J06).
-2. **Đuôi phân phối:** xác suất NCO NN vượt p90/p95 giảm ở h0. Nhưng lead h = −3 cũng âm cỡ tương đương (−0,70, p 0,034), nên không đọc là tác động (round4 L02).
-3. **L05 (viết trước): không có phát hiện sau hiệu chỉnh Westfall–Young.**
-   - 4/5 thống kê "tương đương 0". Nhưng biên tương đương của S1 và S5 khoảng 1,3%, **rộng gấp đôi hiệu ứng F2**, nên chỉ loại trừ được các hiệu ứng lớn.
-   - Không thấy tác động mạnh hơn ở: vùng ít bảo hiểm; năm NN suy thoái; nhiệt cực đoan top 5%; sau khi mở rộng PRF (round4 L05).
-4. **Không thấy dị biệt** theo độ phủ bảo hiểm (K2), quy mô ngân hàng (K3), hay theo DML (K4). Nhiệt không cải thiện dự báo NCO NN: ΔAUC +0,003 [−0,004; 0,009] (K5) (reframe3 REPORT).
-5. **Tái lập kiểu Vollmar & Wening:**
-   - Đặc tả gốc ra +0,020 trên 10 ngày nóng: có ý nghĩa với sai số chuẩn cụm (p < 0,001), nhưng **p hoán vị = 0,53**.
-   - Khi thêm FE division×năm thì mất hẳn.
-   - Kiểu Heil–Pogach–Polson (sốc doanh thu, sai số chuẩn cụm bang) cho hệ số "có ý nghĩa" nhưng rất nhỏ: +0,004, t 3 (reframe2 J05; round4 L06).
-6. **Từ v3:**
-   - C2 "tương đương 0" chỉ đạt với biên khoảng 1e−6.
-   - C3 bị cờ placebo.
-   - C4 (thanh khoản +0,175, p 0,002) có ý nghĩa nhưng nhỏ hơn ngưỡng đáng kể 0,213.
-   - Bỏ FE ngân hàng thì C1 đổi dấu, vì khi đó nhiệt đo khí hậu nền chứ không còn là cú sốc (`RESULTS_RQ3_v3.md`; reframe R5).
-7. **Không làm được:** TDR NN (nợ cơ cấu lại), vì tệp 07 không có cột TDR.
+### Q5. Vì sao? Độ chắc: **còn mở**
 
-## 1.6 Câu hỏi mở (nhóm thảo luận, Hdang chốt 23/12)
+- [SỐ] **Sổ cái cấp hạt (KB-C, nay là mục mô tả):**
+  - tỷ lệ bồi thường / doanh thu mất giảm theo khung thời gian: **94% → 50% → 40% → 25%** (L07, mẫu 2006–2019; CI95 ở t..t+3 là [7%; 52%]);
+  - trên mẫu 2006–2021, t..t+1 là **41% [24%; 76%]** (R3);
+  - bác "bù đủ 100%" (p 0,007);
+  - trợ cấp trực tiếp không bù (CI [−15%; 10%]);
+  - bản không cân, mọi nguyên nhân cho 118–128% với CI rất rộng.
+- [SỐ] **Phép phân biệt "bảo hiểm đỡ" (H-Đ) với "ngân hàng tự siết" (H-T)** theo bank_axis §2.3 là dấu của tương tác mức phủ bảo hiểm trên **lượng tín dụng**:
+  - nếu bảo hiểm đỡ: dư nợ giảm nhiều hơn ở nơi phủ cao;
+  - nếu ngân hàng tự siết: dư nợ giảm nhiều hơn ở nơi phủ thấp.
 
-| Mã | Câu hỏi | Đề xuất của Claude |
+  Kết quả: K2 và L05-S1 cho 0 với CI rộng → **chưa phân biệt được**, đúng như công suất dự báo (6–34%).
+- **Chưa chạy:**
+  - tiền gửi quý 1 năm sau theo mức phủ (dấu hiệu của "bảo hiểm đỡ");
+  - tương tác vốn thấp (dấu hiệu của "tự siết");
+  - số khoản vay nông trại nhỏ.
+
+## 1.5 KB-B: "null vỡ ở đâu?"
+
+| Trục điều kiện | Phép | Kết quả |
 |---|---|---|
-| Q1 | Trục bài: "ai gánh + phản ứng tín dụng" thay cho "tổn thất lớn nhất là bao nhiêu"? | Đổi |
-| Q2 | Báo cáo theo σ phần dư làm chính? | Có |
-| Q3 | F2 có làm kết quả chính được không, khi phần lớn là làm sau và chỉ J07 xác nhận tỷ trọng NN? | Được, nếu viết rõ giới hạn |
-| Q4 | Trình bày ρ thế nào: một con số (41%) hay cả đường theo khung thời gian (94→25%)? | Cả đường, kèm bản không cân |
-| Q5 | M07 vào bài chính hay phụ lục? | Quyết khi có số (21/12) |
-| Q6 | Chia sẻ code/kết quả v5: nhánh GitHub đã tạo (Phần 2.0). Có gộp vào nhánh chính không? | Hdang quyết |
-| **Q7** | **Dư nợ NN giảm là cung (ngân hàng siết) hay cầu (nông dân vay ít)?** Cần thêm phân tích: (a) lãi suất cho vay theo h (biến P1 đã dựng lại); (b) dư nợ giảm có mạnh hơn ở nơi được bồi thường nhiều không; (c) quy mô toàn quốc so với tổng bồi thường | **Làm trước khi viết.** Kết quả quyết định thông điệp của bài |
+| (a) Ít bảo hiểm | L05-S1 (viết trước); K2 | **0** (biên tương đương ≈ 1,3%, rộng gấp đôi hiệu ứng chính) |
+| (a) Đồng cỏ / PRF sau 2016 | L05-S5 (viết trước); L04 | **0**; L04 [CHỜ] |
+| (b) Chu kỳ NN xấu | L05-S2 (viết trước); L03 | **0**; L03 [CHỜ] |
+| (c) Đuôi: NCO NN > p95 | L05-S3 (viết trước) | −0,57 điểm %, p 0,047 nhưng p_WY 0,39 → **?** |
+| (c) Nhiệt cực đoan top 5% | L05-S4 (viết trước) | **0** |
+| (c) Đuôi, phân tích làm sau | L02 | Không đọc được: lead h = −3 cũng âm (xu hướng trước) |
+| ML phân tầng (KB-D) | K4 DML | Không có phân tầng đáng tin (khớp mô phỏng của ds_hte: forest không có công suất ở cỡ tín hiệu này) |
+| Cảnh báo sớm (KB-D) | K5 | Nhiệt không thêm thông tin dự báo: ΔAUC +0,003 [−0,004; 0,009] |
 
-## 1.7 Dàn ý bài v5 (đề xuất)
+**Kết luận theo quy tắc của synthesis:** họ viết trước **không thấy chỗ vỡ ở cả ba trục**, nghĩa là null bền và cận trên mạnh hơn. Đây là kết quả có nghĩa, không phải thất bại. Nhưng biên tương đương rộng: nó chỉ loại trừ được các hiệu ứng lớn.
+
+## 1.6 Kết quả xấu và giới hạn (bắt buộc viết)
+
+1. **Đo phơi nhiễm là hạn chế số một:** dùng FarmShare t−1 làm C1 dịch từ −0,012 sang −0,064; bỏ quan sát rò rỉ làm C1 dịch khoảng 1Δ (bản thảo §6.6, §8).
+2. C2 "tương đương 0" chỉ giữ ở 52,6% lần lặp hoán vị → không kết luận. C3 bị cờ placebo. C4 không lặp lại ở 1995–2006.
+3. Tổng dư nợ, tiền gửi và đuôi phân phối có xu hướng trước. Chỉ dư nợ NN dùng được.
+4. Bỏ FE ngân hàng làm C1 đổi dấu, vì khi đó nhiệt đo khí hậu nền (R5).
+5. Phần lớn là phân tích làm sau. Chỉ J07, L05 viết trước có khoá hash.
+6. Không có TDR. Hệ thống Tín dụng Nông nghiệp (Farm Credit System) không nằm trong mẫu.
+
+## 1.7 Câu hỏi mở và việc còn thiếu
+
+| Mã | Câu hỏi / việc | Ai |
+|---|---|---|
+| D1, D2 | Phần 0 | Cả nhóm, Hdang chốt |
+| Q-a | Q5 (vì sao) chưa trả lời được: chấp nhận báo "chưa phân biệt được, kèm MDE", hay chạy thêm tiền gửi quý 1 theo mức phủ và tương tác vốn thấp? | Thịnh đề xuất, Hdang chốt |
+| Q-b | Phản biện giả lập đòi kiểm β₂ khi thêm H × quy mô, H × vốn, H × nông thôn: **chưa chạy** | Thịnh thiết kế, máy Mac chạy |
+| Q-c | Nếu L03, L04 (sáng 21/12) cũng 0: lùi về KB-A thuần? | Cả nhóm |
+| Q-d | Bốn lỗi FATAL của phản biện giả lập: (1) headline 22/19/59 (xử lý bằng D2 = A); (2) định nghĩa s; (3) câu "1,1 USD" phải viết là chênh lệch tương đối (đã có tác động tuyệt đối J03); (4) mục "Minh bạch" phải báo đủ các phép định trước | Hdang, Thịnh, Khánh |
+| Q-e | Khoảng 70–87 chỗ [CHỜ] và số [Mac] trong bản thảo: phần lớn đã có số, xem `DOI_CHIEU_BAN_THAO_v5_VOI_KET_QUA_MAC_20261220.md` mục 3 | Thịnh, Khánh |
+| Q-f | [CẦN NGUỒN]: "doanh thu mất kéo dài nhiều năm" đã có ai đo chưa; các dòng [chưa kiểm] trong agree_clash | Mai |
+
+## 1.8 Dàn ý bài theo KB-B trên KB-A (đề xuất)
 
 | Mục | Nội dung | Người viết (theo HANDOFF_v3, S10) |
 |---|---|---|
-| Tóm tắt, 1. Giới thiệu | Câu hỏi "ai gánh"; đóng góp: (i) cận trên chặt cho tổn thất ngân hàng; (ii) dư nợ NN giảm và câu hỏi cung/cầu; (iii) suy luận hoán vị năm thời tiết, cho thấy các kết quả kiểu sai số chuẩn cụm không đứng vững | Hdang |
-| 2. Tổng quan tài liệu | 2.1 Sốc thời tiết và tín dụng NN; 2.2 Ghi nhận tổn thất trễ; **2.3 Bảo hiểm cây trồng như người gánh rủi ro** (mới); **2.4 Tín dụng sau sốc: cung hay cầu** (mới); 2.5 Giả thuyết | Mai |
-| 3. Dữ liệu | Ngân hàng (Call Report; tệp 07 đã khôi phục); nhiệt và hai đơn vị σ; outcome; **bảo hiểm RMA và BEA** (mới); Bảng 1 | Hữu Anh |
-| 4. Phương pháp | Đặc tả v4; hoán vị năm; WY, TOST; CI Fieller cho ρ; tập Anderson–Rubin cho pass-through; **J07, L05 viết trước**; **tách xác nhận và làm sau** | Thịnh |
-| 5. Kết quả | **5.1 F0: sốc phía nông trại** (doanh thu mất và kéo dài, bồi thường chỉ ở năm t); 5.2 F1; 5.3 F2 (+ Q7); 5.4 Thanh khoản, bảng cân đối; 5.5 F3, ai gánh 100 USD; 5.6 Dị biệt (L05); 5.7 Nợ xấu NN (M07) [CHỜ]; 5.8 Độ vững | Khánh (bảng/hình), Thịnh (kiểm số) |
-| 6. Thảo luận · 7. Hạn chế · 8. Kết luận | Theo 1.4–1.6 | Hdang (+ Thịnh cho mục 7) |
-| Phụ lục | Hash và thời điểm khoá; sổ cái PAP (đăng ký / làm sau); bảng theo h; σ thô; hướng dẫn tái lập | Thịnh, Khánh |
+| Tóm tắt, 1. Giới thiệu | Câu hỏi 1.1. Mở bằng Basel/ECB (tổn thất trước và sau bảo hiểm) + FDIC, không mở bằng "giám sát Mỹ ngày càng quan tâm" (Mỹ đã rút năm 2025). Đóng góp: (i) chuỗi cận trên cho tổn thất ngân hàng; (ii) lượng tín dụng giảm, xác nhận ngoài mẫu; (iii) null bền qua các điều kiện viết trước; (iv) suy luận hoán vị cho thấy kết quả kiểu SE cụm không đứng vững | Hdang |
+| 2. Tổng quan tài liệu | Theo bản thảo §2 + bảng đồng ý / xung đột (agree_clash): Jaromczyk, Heil–Pogach–Polson, FDIC 2022-03 đồng ý; Vollmar & Wening, CEPR DP22128 xung đột bề mặt; Islam & Singh, Liu cùng chiều với kết quả lượng. Lỗi bad control khi kiểm soát bồi thường | Mai |
+| 3. Bối cảnh thể chế | Bảo hiểm cây trồng (cơ chế "đê"), ngân hàng cộng đồng, vay SX và vay đất | Mai + Hữu Anh |
+| 4. Dữ liệu | Call Report, tệp 07 đã khôi phục, PRISM và hai đơn vị σ, RMA, BEA (bồi thường ở dòng 140), Bảng 1 | Hữu Anh |
+| 5. Thiết kế | Đặc tả v4; hoán vị năm; Δ và TOST; J07, L05 viết trước; giả thuyết H-Đ / H-T / H-K / H-H và dự đoán có thể bác bỏ (bank_axis §2.3); công suất (bank_axis §3) | Thịnh |
+| 6. Kết quả | 6.1 Q0; 6.2 Q1; 6.3 Q2; 6.4 Q3 (+ J07); 6.5 Q4; 6.6 KB-B: null vỡ ở đâu; 6.7 Q5 và sổ cái cấp hạt (mô tả); 6.8 Độ vững | Khánh (bảng/hình), Thịnh (kiểm số) |
+| 7. Thảo luận · 8. Hạn chế · 9. Kết luận | Theo 1.4–1.6; mục Việt Nam giữ từ bản thảo §7.3 | Hdang (+ Thịnh cho mục 8) |
+| Phụ lục | Hash và thời điểm khoá; sổ cái làm trước / làm sau; bảng theo h; σ thô; tái lập | Thịnh, Khánh |
 
 ---
 
@@ -159,169 +209,185 @@ Tên tệp nguồn viết tắt; đường dẫn đầy đủ ở Phần 2.0.
 | Tài nguyên | Ở đâu | Cách vào |
 |---|---|---|
 | **Tài liệu này** | Google Drive › NCKH - NEU › **RQ3 v5 — Họp 20-12-2026 (ĐỌC TRƯỚC)** | https://drive.google.com/drive/folders/1wna81XtM8TF9BtHAWSTetegHXByYXE6o |
-| **Code + báo cáo kết quả v5** (REPORT.md từng đợt, bảng csv, hình) | GitHub, nhánh **`rq3-v5-hop-20261220`** | https://github.com/hdanginneu/nckh-heat-banks/tree/rq3-v5-hop-20261220 · đọc trên web, hoặc `git fetch origin && git checkout rq3-v5-hop-20261220` |
+| **Bản thảo v5** (`BAI_BAO_RQ3_v5_draft.docx`) và **sáu báo cáo của đội agent** (synthesis, review_referees, bank_axis, ds_hte, agree_clash, 04_tai_lieu_hop_19_12) | Thư mục Drive của tài liệu này › `tai_lieu_agent_18_12` | Hdang tải lên trước họp |
+| **Code + báo cáo kết quả Mac** (REPORT.md từng đợt, bảng csv, hình) | GitHub, nhánh **`rq3-v5-hop-20261220`** | https://github.com/hdanginneu/nckh-heat-banks/tree/rq3-v5-hop-20261220 |
+| **Bảng đối chiếu** bản thảo ↔ kết quả Mac (chỗ [CHỜ] nào đã có số, ở tệp nào) | cùng nhánh: `docs/DOI_CHIEU_BAN_THAO_v5_VOI_KET_QUA_MAC_20261220.md` | như trên |
 | Code v3 đóng băng, PAP v3, kết quả xác nhận v3 | cùng repo: `_claude_pap/rq3_v3/`, `_claude_pap/PAP_v3.md`, `_claude_pap/RESULTS_RQ3_v3.md` | như trên |
 | Dữ liệu đầu vào (407 MB, có MANIFEST) | Google Drive › NCKH - NEU › HANDOFF v3 (07-11-2026) › `_handoff_v3` › `data_inputs` | tải về, đặt theo README §2–4 của repo |
-| **Tệp 07 đã khôi phục** (`07_ffiec_ag_bank_year.parquet`, 936.780 byte, SHA-256 `3c180ab2…6112d9bf7c`) | Thư mục Drive của tài liệu này › `du_lieu_bo_sung` | **Bản 07 trong `data_inputs` cũ là bản HỎNG (6 KB)**: dùng bản này thay thế |
-| Dữ liệu bảo hiểm RMA (sobcov, sobtpu) đã tải | Thư mục Drive của tài liệu này › `du_lieu_bo_sung/rma_download` | đặt vào `_claude_pap/rq3_v5_reframe/rma_download/` và `_claude_pap/rq3_v5_reframe2/rma_download/` |
-| Bản thảo v4 | Google Drive › NCKH - NEU › `_TEAM_DRIVE_RQ3_2026-11-16` › `01_Bai_bao` › `BAI_BAO_RQ3_v4.md` / `.docx` | |
-| Tài liệu tham khảo | Google Drive › NCKH - NEU › `Danh sách bài báo mới`; danh mục `DANH_MUC_TAI_LIEU_THAM_KHAO_2026-11-04.xlsx` | |
-| Quyết định của nhóm | repo: `DECISIONS.md` | |
-| Quy ước làm việc | repo: `docs/QUY_UOC_HE_THONG.md`, `HANDOFF_v3.md` | |
+| **Tệp 07 đã khôi phục** (936.780 byte, SHA-256 `3c180ab2…6112d9bf7c`) và dữ liệu RMA đã tải | Thư mục Drive của tài liệu này › `du_lieu_bo_sung` | **Bản 07 trong `data_inputs` cũ là bản HỎNG (6 KB)** |
+| Bản thảo v4 (cũ) | Google Drive › NCKH - NEU › `_TEAM_DRIVE_RQ3_2026-11-16` › `01_Bai_bao` | |
+| Tài liệu tham khảo | Google Drive › NCKH - NEU › `Danh sách bài báo mới`; `DANH_MUC_TAI_LIEU_THAM_KHAO_2026-11-04.xlsx` | |
+| Quyết định, quy ước | repo: `DECISIONS.md`, `docs/QUY_UOC_HE_THONG.md`, `HANDOFF_v3.md` | |
 
-**Bản đồ thư mục v5 trên nhánh GitHub.** Đọc theo thứ tự; mỗi thư mục có `REPORT.md`:
+**Bản đồ thư mục kết quả Mac** (trong `_claude_pap/` trên nhánh GitHub; mỗi thư mục có `REPORT.md`):
 
-| Thư mục (trong `_claude_pap/`) | Đợt | Nội dung |
+| Thư mục | Đợt | Phục vụ câu nào |
 |---|---|---|
-| `rq3_v5/audit/` | Kiểm tra dữ liệu | `BAO_CAO_DU_LIEU_20261217.md`: tệp hỏng, tệp dataless |
-| `rq3_v5/repro_v4/` | Tái lập v4 | `out_20261217/compare.json`: trùng 145/145 |
-| `rq3_v5_posthoc/` | Bước 0–7 | `out/REPORT.md`: đơn vị σ, cận trên, pass-through |
-| `rq3_v5_reframe/` | R1–R5 | `REFRAME_FEASIBILITY.md` (vì sao hỏi "ai gánh"), `REPORT.md` (R1 dư nợ NN, R3 tỷ lệ bù, R5 vì sao C1 đổi dấu) |
-| `rq3_v5_reframe2/` | J01–J09 | `REPORT.md`: J01 ρ, J02 USD, J04 thành phần dư nợ, J05 V&W, J06 xu hướng trước, **J07 xác nhận**, J08 RMA, J09 bảng; `J07_plan.md` |
-| `rq3_v5_reframe3/` | K1–K5 | `REPORT.md`: trục ngân hàng, dị biệt, DML, cảnh báo sớm |
-| `rq3_v5_round4/` | L, M07 | `REPORT.md`: **L05 viết trước**, L07 ρ, L08 USD, L06, L02, M07; `L05_PLAN.md` |
-| `_claude_pap/` (gốc) | Chạy lại | `RUN_V5_FULL.sh`, `verify_v5.py`, `MANIFEST_V5.sha256` |
+| `rq3_v5/audit/`, `rq3_v5/repro_v4/` | Kiểm tra dữ liệu; tái lập v4 (145/145) | Tái lập |
+| `rq3_v5_posthoc/` (`out/REPORT.md`) | Bước 0–7: đơn vị σ, cận trên, pass-through | Q0, Q1 |
+| `rq3_v5_reframe/` | R1 dư nợ NN; R2 RMA; R3 sổ cái; R4 nóng lên dài hạn; R5 kiểm âm tính | Q3, Q5 |
+| `rq3_v5_reframe2/` | J01 ρ; J02 USD; J03 tuyệt đối; J04 ngăn kéo; J05 V&W; J06 xu hướng trước; **J07 xác nhận**; J08 RMA; J09 bảng | Q1–Q3, Q5 |
+| `rq3_v5_reframe3/` | K1 trục ngân hàng; K2–K3 dị biệt; K4 DML; K5 cảnh báo sớm | Q4, KB-B, KB-D |
+| `rq3_v5_round4/` | **L05 viết trước**; L02 đuôi; L06 HPP; L07 ρ; L08 USD; M07; L01, L03, L04, L09 [CHỜ] | KB-B, Q5 |
 
-## 2.1 Phần chung: ai cũng đọc trước (~1,5 giờ)
+## 2.1 Phần chung: ai cũng đọc trước (~2 giờ)
 
-1. Tài liệu này, Phần 1.
-2. `_claude_pap/RESULTS_RQ3_v3.md`: kết quả xác nhận v3 và các câu được phép viết.
-3. `_claude_pap/rq3_v5_reframe/REFRAME_FEASIBILITY.md`.
-4. `_claude_pap/rq3_v5_reframe2/REPORT.md`, mục **J07**.
-5. Bản thảo v4 (Drive), lướt mục 1, 5, 6 để thấy cái gì thay đổi.
+1. Tài liệu này: Phần 0 và Phần 1.
+2. `synthesis.md` (đội agent, 18/12): mục 0–3 (bốn kịch bản, đề xuất, danh sách cắt).
+3. `04_tai_lieu_hop_19_12.md`: kết quả đáng tin nhất / yếu nhất, hai lựa chọn A/B.
+4. Bản thảo `BAI_BAO_RQ3_v5_draft.docx`: Tóm tắt, mục 1, 6.4–6.5, 7. Đọc để biết văn bản hiện có; khung sẽ đổi theo D1.
+5. `review_referees.md`: mục 0 và mục 3 (việc phải làm trước khi nộp).
 
 ---
 
-## 2.2 Hdang: trưởng nhóm; Giới thiệu, Thảo luận, Kết luận
-
-**Đầu mục việc (20–22/12):**
-- Chủ trì họp, giao phần.
-- Đọc đủ phần chung + phần dưới đây.
-- Chuẩn bị quyết định Q1–Q7.
-
-**Cần hiểu rõ:**
-- Vì sao bài chuyển từ "tổn thất lớn nhất" sang "ai gánh".
-- F0–F3 đứng trên bằng chứng nào, đâu là xác nhận và đâu là làm sau.
-- Q7 (cung/cầu) quyết định thông điệp như thế nào.
-
-**Cần đánh giá:**
-- Đóng góp của bài viết được trong 3 câu không?
-- Có đủ chất cho cuộc thi NCKH khi kết quả chính thức chủ yếu là 0 không?
-- Có nên chờ phân tích Q7 rồi mới viết không?
-
-**Đọc ở đâu:**
-1. `_claude_pap/rq3_v5_posthoc/out/REPORT.md`: bước 2 (đơn vị), bước 3 (pass-through).
-2. `_claude_pap/rq3_v5_reframe/REPORT.md`: R1, R3.
-3. `_claude_pap/rq3_v5_round4/REPORT.md`: L05, L07, L08.
-4. `DECISIONS.md`.
-
-**Nộp trước 22/12:** phiếu phản hồi (mục 2.8) + ý kiến sơ bộ về Q1–Q7.
-
-## 2.3 Mai: Tổng quan tài liệu, giả thuyết, tài liệu tham khảo
+## 2.2 Hdang: trưởng nhóm; Giới thiệu, Thảo luận, Kết luận; chốt D1, D2
 
 **Đầu mục việc:**
-- Hiểu khung "ai gánh".
-- Rà xem tài liệu hiện có đã đủ dựng mục 2.3 (bảo hiểm cây trồng) và 2.4 (tín dụng sau sốc: cung hay cầu) chưa.
-- Tìm nguồn cho các con số [CẦN NGUỒN].
+- Chủ trì họp.
+- Chuẩn bị quyết định D1, D2 và Q-a…Q-c.
+- Hỏi giảng viên: "đổi trục sau khi quy tắc tự đặt kích hoạt có chấp nhận được không, nếu công khai?". Câu này chỉ cần hỏi nếu nhóm nghiêng về B.
 
 **Cần hiểu rõ:**
-- Tỷ lệ bù ρ là gì, vì sao giảm theo khung thời gian.
-- Vì sao kết quả kiểu Vollmar & Wening không đứng vững với hoán vị.
-- Hai mốc chính sách bảo hiểm: ARPA 2000 và enterprise unit 2008–09.
+- Vì sao đội agent chọn KB-B trên KB-A.
+- Vì sao quy tắc lùi kích hoạt (CI90 rộng 38 điểm %).
+- Q3 và J07 là xương sống.
+- Q5 còn mở.
 
 **Cần đánh giá:**
-- Có bài nào đã đo tỷ lệ bù của bảo hiểm cây trồng để so với 41% / 25%?
-- Có bài nào tách cung/cầu tín dụng NN sau thiên tai, để làm phương pháp cho Q7?
-- Nguồn cho "trợ cấp phí khoảng 60%"?
-- Giả thuyết H1–H4 cũ cần viết lại thế nào?
+- Câu hỏi 1.1 viết thành 3 câu đóng góp được không?
+- Nếu L03, L04 cũng 0, bài KB-A thuần có đủ chất cho NEU không (phản biện ước 67–72)?
+- Kế hoạch kỷ yếu để lấy điểm Công bố.
 
 **Đọc ở đâu:**
-1. `_claude_pap/rq3_v5_reframe/REFRAME_FEASIBILITY.md`.
-2. `_claude_pap/rq3_v5_reframe/REPORT.md`, R3 (tỷ lệ bù, BEA dòng 140).
-3. `_claude_pap/rq3_v5_reframe2/REPORT.md`, J05 (V&W), J08 (RMA, ARPA, enterprise unit).
-4. `_claude_pap/rq3_v5_round4/REPORT.md`, L06 (kiểu Heil–Pogach–Polson), L07.
-5. Drive "Danh sách bài báo mới" + bảng danh mục tài liệu.
+1. `synthesis.md` toàn bộ.
+2. `bank_axis.md` mục 0 và 4 (chuỗi Q0–Q5, tiêu đề).
+3. `review_referees.md` mục 0, 2.4 ("điều gì làm tôi đổi ý"), 3.
+4. `_claude_pap/rq3_v5_reframe2/REPORT.md` mục J07.
+5. `_claude_pap/rq3_v5_round4/REPORT.md` mục L05.
 
-**Nộp trước 22/12:** phiếu phản hồi + danh sách nguồn đề xuất cho 2.3, 2.4 (mỗi nguồn 1 dòng: tác giả–năm–ý dùng).
+**Nộp trước 22/12:** phiếu phản hồi + ý kiến sơ bộ D1, D2.
+
+## 2.3 Mai: Tổng quan tài liệu, bối cảnh thể chế, tài liệu tham khảo
+
+**Đầu mục việc:**
+- Hiểu bảng đồng ý / xung đột.
+- Kiểm các nguồn [chưa kiểm].
+- Rà tài liệu cho Q0 (khoản mất kéo dài) và Q5 (bảo hiểm như "đê", cung/cầu tín dụng sau sốc).
+
+**Cần hiểu rõ:**
+- Vì sao kết quả của Vollmar & Wening không đứng vững với hoán vị (J05).
+- Lỗi bad control khi kiểm soát bồi thường (Heil–Pogach–Polson; L06).
+- Khác biệt estimand giữa các bài.
+
+**Cần đánh giá:**
+- Các dòng [chưa kiểm] trong agree_clash: số 309/353 FDIC, Basel RMA60, con số của Islam & Singh, FDIC 2022-03 "~6% doanh thu".
+- Li et al. (2024) bản sửa 01/12/2026, Bảng 2A (mốc Δ của C1).
+- Jaromczyk et al. (2026) Bảng 7 và Hình 5.
+- Có bài nào đo "doanh thu mất kéo dài nhiều năm sau mùa nóng"?
+- So tỷ lệ bù của bài với Jaromczyk (khoảng 30% cấp bang).
+
+**Đọc ở đâu:**
+1. `agree_clash.md` toàn bộ.
+2. Bản thảo mục 2, 3.
+3. `review_referees.md` R1-4, R2-2.
+4. `_claude_pap/rq3_v5_reframe2/REPORT.md` J05, J08.
+5. `_claude_pap/rq3_v5_round4/REPORT.md` L06, L07.
+6. Drive "Danh sách bài báo mới".
+
+**Nộp trước 22/12:** phiếu phản hồi + danh sách nguồn đã kiểm / chưa kiểm (mỗi dòng: tác giả–năm–trang–ý dùng).
 
 ## 2.4 Hữu Anh: Dữ liệu
 
 **Đầu mục việc:**
-- Hiểu mọi nguồn dữ liệu v5 và đơn vị.
-- Kiểm định nghĩa các biến mới.
-- Kiểm bản tệp 07 trên Drive phát hành.
+- Hiểu mọi nguồn dữ liệu và mã Call Report của các kênh ngân hàng.
+- Kiểm định nghĩa outcome M07.
+- Điền Bảng 1.
 
 **Cần hiểu rõ:**
-- Cách dựng nhiệt và hai đơn vị σ.
+- Bảng "mọi kênh ngân hàng" (bank_axis §1): kênh nào đã có, kênh nào thiếu mã.
 - Tệp 07: hỏng ra sao, đã khôi phục và kiểm khớp thế nào.
-- RMA: `sobcov`/`sobtpu`. Từ 2012, các ô nhỏ bị gộp vào mã hạt 999, nên chỉ còn khoảng 2.300 hạt. Tỷ lệ enterprise unit giảm từ 0,416 (2016) xuống 0,266 (2023).
-- BEA CAINC45: bồi thường bảo hiểm nằm ở dòng 140, không ở dòng 60.
+- RMA: mã 999 từ 2012; tỷ lệ EU giảm từ 0,416 xuống 0,266.
+- Hai đơn vị σ.
 
 **Cần đánh giá:**
-- Định nghĩa outcome M07 (nợ xấu = quá hạn ≥ 90 ngày + ngừng dồn tích, mẫu số = dư nợ NN t−1) có đúng mã Call Report không?
-- Có lấy được TDR NN từ nguồn khác không?
-- Bảng 1 (`J09_bang1_mo_ta.csv`) còn thiếu gì?
-- Có cách nào dễ hiểu để giải thích "σ phần dư" cho người đọc không?
+- Định nghĩa outcome M07 (nợ xấu = quá hạn ≥ 90 ngày + ngừng dồn tích; mẫu số = dư nợ NN t−1) có đúng mã không?
+- Lấy TDR NN và số khoản vay nông trại nhỏ (RC-C Part II) ở đâu?
+- Bảng 1 còn thiếu ô nào?
 
 **Đọc ở đâu:**
-1. `_claude_pap/rq3_v5/audit/BAO_CAO_DU_LIEU_20261217.md`.
-2. `_claude_pap/rq3_v5_round4/REPORT.md`, M07 (khôi phục tệp 07, cách kiểm khớp); code `_claude_pap/rq3_v5_round4/M07_ag_npl.py`.
-3. `_claude_pap/rq3_v5_reframe2/REPORT.md`, J04, J08.
-4. `_claude_pap/rq3_v3/DATA_DICTIONARY_v3.md`, `_claude_pap/rq3_v3/data/codebook_v3.csv`.
-5. `_claude_pap/rq3_v5_reframe2/out/J09/`.
+1. `bank_axis.md` mục 1.
+2. `_claude_pap/rq3_v5/audit/BAO_CAO_DU_LIEU_20261217.md`.
+3. `_claude_pap/rq3_v5_round4/REPORT.md` M07 + `M07_ag_npl.py`.
+4. `_claude_pap/rq3_v5_reframe2/REPORT.md` J04, J08, J09.
+5. Bản thảo mục 4.
 
-**Nộp trước 22/12:** phiếu phản hồi + danh sách biến cần sửa hoặc bổ sung.
+**Nộp trước 22/12:** phiếu phản hồi + danh sách biến / mã cần sửa hoặc bổ sung.
 
-## 2.5 Thịnh: Phương pháp, sổ cái PAP, kiểm số
+## 2.5 Thịnh: Phương pháp, công suất, kiểm số
 
 **Đầu mục việc:**
-- Hiểu đủ bộ suy luận.
-- Lập danh sách: cái gì đã đăng ký trước, cái gì làm sau.
-- Kiểm 3–5 con số chính bằng cách đọc code.
+- Hiểu thiết kế, các giả thuyết có thể bác bỏ và công suất.
+- Đối chiếu số [Mac] của dòng ngân hàng trong bản thảo với `REPORT.md`.
+- Đề xuất cách xử lý Q-a, Q-b.
 
 **Cần hiểu rõ:**
-- Đặc tả v4 (FWL, các FE, khối nhiệt [H·FS10, H·z, H]).
-- Hoán vị năm thời tiết và κ.
-- Westfall–Young, TOST.
-- CI Fieller theo hoán vị cho ρ: tương quan hoán vị −0,34, không phải −0,82 như bản cũ.
-- Tập Anderson–Rubin cho pass-through.
-- Cơ chế khoá hash của J07 và L05.
+- Đặc tả v4, hoán vị năm, κ, Westfall–Young, TOST.
+- CI Fieller theo hoán vị cho ρ.
+- Tập Anderson–Rubin.
+- Năm giả thuyết H-Đ, H-T, H-ĐT, H-K, H-H và bảng dự đoán (bank_axis §2.3).
+- MDE (bank_axis §3).
+- Cơ chế khoá hash J07, L05.
+- Vì sao forest không có công suất (ds_hte).
 
 **Cần đánh giá:**
-- Viết mục "tách xác nhận và làm sau" thế nào cho trung thực?
-- F2 có đủ làm kết quả chính không (Q3)?
-- Thiết kế kiểm định cho Q7 (cung/cầu)?
+- Mục "Minh bạch" viết thế nào cho trung thực (FATAL 4)?
+- Có cần chạy β₂ với H × quy mô / vốn / nông thôn (Q-b) không?
+- Thiết kế phép phân biệt Q5 còn lại.
 - Biên tương đương của L05 có hợp lý không?
 
 **Đọc ở đâu:**
-1. `_claude_pap/PAP_v3.md` §6–8.
-2. `_claude_pap/rq3_v5_posthoc/out/REPORT.md`, bước 1–5.
-3. `_claude_pap/rq3_v5_reframe2/J07_plan.md` + `J07_run.py`; `_claude_pap/rq3_v5_round4/L05_PLAN.md` + `L05_run.py`.
-4. Code lõi: `_claude_pap/rq3_v5_posthoc/v5_core.py`, `_claude_pap/rq3_v5_reframe2/rf2.py`, `_claude_pap/rq3_v5_reframe3/rf3.py`.
+1. `review_referees.md` mục 2 (phản biện phương pháp).
+2. `bank_axis.md` mục 2–3.
+3. `ds_hte.md`.
+4. `_claude_pap/rq3_v5_round4/L05_PLAN.md`, `_claude_pap/rq3_v5_reframe2/J07_plan.md`.
+5. `docs/DOI_CHIEU_BAN_THAO_v5_VOI_KET_QUA_MAC_20261220.md`.
+6. Code lõi `v5_core.py`, `rf2.py`, `rf3.py`.
 
-**Nộp trước 22/12:** phiếu phản hồi + bản nháp danh sách kiểm định cho sổ cái (đăng ký / làm sau).
+**Nộp trước 22/12:** phiếu phản hồi + bảng đối chiếu các số [Mac] dòng ngân hàng (khớp / lệch, ghi tệp nguồn).
 
 ## 2.6 Khánh: Bảng/hình, tái lập, độ vững
 
 **Đầu mục việc:**
-- Hiểu toàn bộ chuỗi chạy.
-- Thử chạy lại trên máy mình (ít nhất bước kiểm tra).
-- Đề xuất bộ bảng/hình cuối.
+- Hiểu chuỗi chạy.
+- Đọc báo cáo so khớp lần chạy lại.
+- Đề xuất bộ bảng/hình theo khung Q0–Q5 + KB-B.
 
 **Cần hiểu rõ:**
-- Thứ tự và phụ thuộc giữa các đợt (posthoc → reframe → reframe2 → reframe3 → round4).
-- Cách kiểm bản bằng `verify_v5.py`.
-- Đọc báo cáo so khớp `SO_SANH_VOI_BAN_CU.md` (Hdang gửi sau khi lần chạy lại xong).
+- Thứ tự và phụ thuộc giữa các đợt.
+- `verify_v5.py`.
+- `SO_SANH_VOI_BAN_CU.md` (Hdang gửi sau khi chạy xong).
+- Thiết kế K5 và kiểm rò rỉ (ds_hte §5).
 
 **Cần đánh giá:**
-- Bộ bảng đề xuất (B1 mô tả; B2 tổn thất ngân hàng; B3 dư nợ NN theo h + J07; B4 ai gánh 100 USD; B5 L05; B6 M07) và hình (H1 dư nợ NN h = −3..6; H2 ρ theo khung thời gian; H3 phân bổ khoản mất) có đủ và gọn không?
+- Bộ bảng/hình đề xuất có đủ và gọn không:
+  - B1 mô tả;
+  - B2 Q1 tổn thất (C1–C3, NPL, tuyệt đối);
+  - B3 Q3 giá và lượng theo h, kèm J07;
+  - B4 Q2 ngăn kéo;
+  - B5 KB-B (L05);
+  - B6 sổ cái mô tả;
+  - H1 dư nợ NN h = −3..6;
+  - H2 CI trên thang Δ (bản thảo Hình 2);
+  - H3 ρ theo khung thời gian.
 - Tệp nào báo "KHÁC" khi chạy lại?
 
 **Đọc ở đâu:**
-1. `_claude_pap/rq3_v5_reframe3/REPORT.md`.
-2. `_claude_pap/rq3_v5_round4/REPORT.md`: L02, L06, L08.
-3. `_claude_pap/rq3_v5_reframe2/out/J09/`, `_claude_pap/rq3_v5_round4/out/L07/L07_rho.png`.
-4. `_claude_pap/RUN_V5_FULL.sh` (phần chú thích đầu tệp), `_claude_pap/RUN_V5_ALL.sh`, `_claude_pap/verify_v5.py`.
+1. `review_referees.md` mục 3.
+2. Bản thảo các Bảng 2–7, Hình 2.
+3. `_claude_pap/rq3_v5_reframe3/REPORT.md`.
+4. `_claude_pap/rq3_v5_round4/REPORT.md` L02, L06–L08.
+5. `ds_hte.md` mục 5.
+6. `_claude_pap/RUN_V5_FULL.sh`, `verify_v5.py`.
 
 **Nộp trước 22/12:** phiếu phản hồi + phác thảo danh sách bảng/hình (tên, nội dung, nguồn số).
 
@@ -329,11 +395,11 @@ Tên tệp nguồn viết tắt; đường dẫn đầy đủ ở Phần 2.0.
 
 | Thời điểm | Việc |
 |---|---|
-| Tối 20/12 | Họp: Hdang trình bày Phần 1 (15 phút), giao Phần 2 |
-| Sáng 21/12 | Lần chạy lại toàn bộ xong; cập nhật [CHỜ] (M07…), gửi lại nhóm |
+| Tối 20/12 | Họp: Hdang trình bày Phần 0–1 (15 phút), giao Phần 2 |
+| Sáng 21/12 | Lần chạy lại toàn bộ xong; có số L01, L03, L04, L09, M07; cập nhật tài liệu này |
 | 21–22/12 | Mỗi người đọc phần mình |
-| **Tối 22/12** | **Hạn nộp phiếu phản hồi** (dán vào cuối tài liệu này hoặc gửi Hdang) |
-| 23/12 | Hdang tổng hợp, chốt Q1–Q7, giao việc viết |
+| **Tối 22/12** | **Hạn nộp phiếu phản hồi** |
+| 23/12 | Hdang chốt D1, D2, Q-a…Q-f; giao việc viết |
 
 ## 2.8 Phiếu phản hồi (mỗi người một phiếu)
 
@@ -342,7 +408,7 @@ Người: …                 Phần phụ trách: …
 1. Đã đọc: …
 2. Tóm tắt phần của tôi trong 3 câu, bằng lời của mình: …
 3. Quyết định:  [ ] Chốt như đề xuất   [ ] Chốt có sửa   [ ] Không đồng ý
-4. Đề xuất cải tiến (mỗi dòng: đề xuất + lý do + cần thêm số/phân tích gì): …
-5. Chỗ chưa hiểu / số nghi ngờ (ghi tệp + mục): …
-6. Ý kiến về Q1–Q7: …
+4. Ý kiến về D1 (KB-A / KB-B / KB-C) và D2 (A / B), kèm lý do: …
+5. Đề xuất cải tiến (mỗi dòng: đề xuất + lý do + cần thêm số/phân tích gì): …
+6. Chỗ chưa hiểu / số nghi ngờ (ghi tệp + mục): …
 ```
