@@ -1,0 +1,43 @@
+{
+ "s1": [
+  "Ở ngân hàng không cho vay nông nghiệp (f = 0), không thống kê nào khác 0: C1 +0,087 (p 0,42), C2 +0,044 (p 0,15), C4 +0,121 (p 0,53), C5 −0,005 (p 0,98). Ở FarmShare 25% (f = 2,5), chỉ thanh khoản tăng rõ: +0,559 điểm % tài sản (CI90 [0,266; 0,851]; p 0,001). C1 là +0,057 [−0,077; 0,191] và C5 là −0,365 [−1,083; 0,353], đều không kết luận được.",
+  "Tác động tuyệt đối kém chính xác hơn β2 nhiều: sd lớn gấp khoảng 1,5–5 lần sd của β2 (ví dụ C1: 0,075–0,094 so với 0,019; C4: 0,16–0,18 so với 0,046). κ của các tổ hợp có β1 là 0,99–1,08, cao hơn κ của β2 (0,88–0,97), nên CI bị nới thêm tới 8%. Ngoài C4, không có câu nào về mức tác động tuyệt đối được dữ liệu ủng hộ."
+ ],
+ "s2": [
+  "Biến thiên dùng để nhận dạng rất hẹp. Sau khi khử FE ngân hàng và division×năm, phần dư của H có SD 0,21σ (49 ngày–độ), và chỉ 109–177 dòng (khoảng 0,2%) có phần dư ≥ +1σ. So với khí hậu 1981–2005 của chính footprint, mức +1σ (234,8 ngày–độ) chưa từng xảy ra ở 87% ngân hàng–năm. Xấp xỉ chuẩn cho chu kỳ trung vị khoảng 1-trong-1.300 năm. Trong khi đó, 0,21σ ứng với mùa nóng 1-trong-4 năm và 0,5σ ứng với 1-trong-12,5 năm.",
+  "Mọi θ tính 'cho +1 SD nhiệt' vì vậy là ngoại suy tuyến tính khoảng 5 lần biên độ biến thiên điển hình. Quy về một cú sốc 1-trong-4 năm thì phải nhân θ với khoảng 0,2. Spline không cho thấy độ dốc khác nhau giữa hai đoạn: đoạn trên của C1, C3, C5 có p ≥ 0,60. Riêng C4, đoạn trên là 0,29 (p 0,006) so với đoạn dưới 0,11 (p 0,16), nhưng hiệu 0,18 không có ý nghĩa (p 0,11; bản liên tục p 0,22)."
+ ],
+ "s3": [
+  "First stage mạnh theo hoán vị. Vì D = FS10·R, π2 là độ nhạy của R (log doanh thu trồng trọt hai năm của footprint) với nhiệt: −0,11 đến −0,14 log-điểm cho +1σ (p 0,002–0,003; F hoán vị 9,7–12,9, riêng C2 dưới 10), gần mức −0,125 của RQ-0 cấp hạt trong v4. Tập AR 90% cho b: C1 [−0,125; 0,435], C2 [−0,065; 0,085], C3 [−0,070; 0,045]. Tập của C5 chạm biên lưới [−1; 1]; trên lưới rộng là [−0,30; 7,2].",
+  "Đọc cho ngân hàng 100% nông nghiệp (FS10 = 10): doanh thu mất 10% (ΔR = −0,1) cho Δy = −b. Khi đó NCO cộng dồn 7 năm nằm trong [−0,435; +0,125] điểm % dư nợ, dự phòng (C2) trong [−0,085; +0,065], quá hạn sớm (C3) trong [−0,045; +0,070]. Mọi tập đều chứa 0. Mức tăng tổn thất lớn nhất còn tương thích với dữ liệu là khoảng 0,13 điểm % dư nợ cho mỗi 10% doanh thu mất ở một ngân hàng thuần nông."
+ ],
+ "s4": [
+  "CI đảo kiểm định rộng hơn CI kiểu v4 khoảng 2–9% nhưng không đổi kết luận. C2 [−0,0113; 0,0084] và C3 [−0,0060; 0,0042] vẫn nằm trong ±Δ; C1, C4, C5 vẫn không. Với C2, CI mới lệch sang phải nên cận dưới cách Δ xa hơn (−0,0113 so với −0,0120 của v4; Δ = 0,0120).",
+  "Sai số Monte Carlo: cận dưới kiểu v4 của C2 (−0,0119948, cách Δ chỉ 1·10⁻⁶) có SD Monte Carlo khoảng 2·10⁻⁴. Bootstrap trên 1000 hoán vị của v4 cho 'tương đương' ở 52,6% số lần; 10 tập rời 1000 hoán vị cho 9/10. Như vậy phân loại '0' của C2 trong v4 chỉ ngang một lần tung đồng xu theo sai số mô phỏng. Bản đảo kiểm định R = 2000 cho 'tương đương' ở 99,7% số lần bootstrap và 5/5 tập rời (SD cận dưới 0,0002)."
+ ],
+ "s5": [
+  "Tổng hệ số trễ θ_DL = +0,0023 (sd 0,0137; κ 0,86; CI90 [−0,020; 0,025]; p 0,88). Không hệ số trễ nào khác 0 (p ≥ 0,23); dấu dương ở k = 0–1 và k = 6, âm ở k = 2–3.",
+  "θ_DL tương ứng NCO cộng dồn 7 năm sau cú sốc nhưng dùng mọi năm NCO 2007–2024 và mọi cú sốc 2001–2024. CI hẹp hơn C1 khoảng 26% và tâm gần 0 hơn (+0,002 so với −0,012), nhưng vẫn vượt Δ = 0,0129 ở cả hai phía, nên vẫn 'không kết luận'. Giả định cần nêu: trọng số footprint năm s được áp cho nhiệt năm s−k."
+ ],
+ "s6": [
+  "Bỏ FE ngân hàng làm θ đổi mạnh: C1 từ −0,012 thành +0,027 (+3,0Δ), C2 thành −0,017 (−1,2Δ), C4 thành 0,075 (−0,47Δ). Nhưng ở đặc tả này, nhiệt hoán vị gần trùng nhiệt thật theo mặt cắt (tương quan 0,85–0,88), nên phép hoán vị năm không kiểm định được gì; phần dịch chuyển phản ánh khác biệt cắt ngang giữa vùng nóng và vùng mát. Đây là lý do FE ngân hàng là cần thiết, không phải bằng chứng mới về tác động.",
+  "Split-panel jackknife: C4 0,202 (p 0,002), C1 −0,006, C2 −0,007, C3 +0,002, C5 −0,246. Mọi mức dịch đều dưới nửa Δ (lớn nhất 0,48Δ ở C1), nên không thấy thiên lệch của FE ngân hàng trong panel ngắn đủ lớn để đổi kết luận. Tuy vậy, hai nửa mẫu khác nhau rõ ở C2 (−0,008 so với +0,013) và C3 (+0,003 so với −0,010)."
+ ],
+ "s7": [
+  "FS sạch 2002–04 tương quan 0,98 với FarmShare_pre. Trên cùng tập ngân hàng, đổi FS chỉ dịch θ ít: C1 +0,007 (0,55Δ), C2 +0,002 (0,19Δ), C3 +0,0003, C4 −0,015 (−0,07Δ), C5 +0,069 (0,22Δ). So với v4, C1 dịch tổng cộng +1,78Δ, nhưng phần lớn là do đổi mẫu: riêng việc giới hạn vào 5.226 ngân hàng có số liệu 2002–04 đã dịch C1 +1,23Δ.",
+  "Bỏ 8,7% dòng có cửa sổ FarmShare_pre chứa năm sốc (80% trong số đó là năm 2007): C1 từ −0,012 thành +0,001 (+0,98Δ), C3 thành −0,002 (−0,18Δ); C2, C4, C5 dịch ≤ 0,13Δ. C4 có ý nghĩa ở mọi bản (p ≤ 0,003). C1 nhạy với năm 2007 và với tập ngân hàng, cùng hướng với v4 (C1 nhạy khi bỏ vùng hay năm), nhưng mọi bản đều vẫn 'không kết luận'."
+ ],
+ "loi": [
+  "52/52 job chạy xong, không có lỗi chương trình. Selftest đạt: π, W, G và D5 đều trùng v3.",
+  "Bước 6a: suy luận hoán vị không hợp lệ khi bỏ FE ngân hàng (xem cảnh báo ở Bảng 6a); chỉ đọc ước lượng điểm.",
+  "Bước 3: θ được ước lượng lại trên mẫu có R (t ≤ 2021) và winsor lại trong mẫu đó, nên khác v4 (C1 −0,0158 so với −0,0120). Lưới AR rộng có bước 0,05, kém mịn hơn lưới hẹp (bước 0,005). Tập của C5 chạm biên lưới hẹp.",
+  "Bước 2: cơ sở 'lit' gián đoạn tại nút. Chu kỳ 1-trong-N kinh nghiệm bị chặn ở 25 năm (chuỗi 1981–2005), nên hiện 'inf' khi mức chưa từng xảy ra. N theo xấp xỉ chuẩn vô hạn ở các footprint có SD khí hậu bằng 0 (cảnh báo chia 0 trong log, không ảnh hưởng trung vị).",
+  "Bước 4: thống kê đảo kiểm định không chuẩn hoá và không nhân κ; y được winsor trước khi trừ θ0·H×FS10.",
+  "Bước 5: footprint năm s được áp cho nhiệt năm s−k, vì footprint không có trước 2005.",
+  "Dữ liệu: 07_ffiec_ag_bank_year.parquet hỏng (6.346 byte, không phải parquet), nên run_p2 và mọi phép dựa vào lookup không chạy được. 12_ffiec_ri_rce_extract.py thiếu ở ~/mnt. Thư mục RMA thô đã dời lúc 21:57 ngày 17/12, trong khi _pap_common.py:19 vẫn trỏ đường cũ. Không phép nào ở trên dùng các tệp này."
+ ],
+ "s0": [
+  "Năm đầu vào (panel_v3, county_panel, footprint weights, heat_county_year, phase1) đều cục bộ và khớp hash đóng băng hoặc MANIFEST. Bản tái lập v4 chạy bằng chính code v3 (guard_real đạt) vào thư mục mới cho kết quả trùng tuyệt đối: 145/145 job có sai khác 0, cả 4 bảng kết quả và Bảng 5.1 khớp, 157 tệp gốc không đổi.",
+  "Kết quả chính của v4 vì vậy tái lập được hoàn toàn từ panel_v3, dù tệp 07 bị hỏng. Kết quả cũ chưa vào v4 (INVENTORY.md §3) đáng chú ý nhất ở mảng theo quý và cơ chế: placebo Q1 của mức giảm dư nợ âm và có ý nghĩa (v2.1 M3) và lead hỏng của dư nợ tổng. Không có kết quả giá đất nào cục bộ; 199 tệp cũ trên OneDrive đang dataless, chưa đối chiếu."
+ ]
+}
