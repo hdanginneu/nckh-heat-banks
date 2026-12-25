@@ -12,6 +12,7 @@ Mục tiêu: tìm chỗ code làm **khác** điều bài viết nói, và chỗ 
 | 4 | `3_hoi_quy_chinh/code/phep1.py`, `phep6.py`, `phep8.py`, `phep2.py`, `phep7.py` | Mẫu A, B, C; log tỷ số; bỏ từng năm; nền đo lúc khác |
 | 5 | `1_bang_30_nam/code/1_ngan_hang.py` đến `6_bang.py` | Có dòng nào dùng thông tin của năm sau không? Các bước loại dòng có khớp Bảng 3? |
 | 6 | `4_ban_do_1152/code/ban_do.py`, `bd_core.py` | Đủ 1.152 tổ hợp, không trùng, không sót? |
+| 7 | `6_dung_lai_hai_bai/THIET_KE.md`, `SUA_DOI.md`, rồi `code/4_dung_VW.py`, `5_dung_JIO.py`, `6_trao_nam.py`, `7_duong_di.py` | Dựng lại có đúng mẫu, biến và cách tính sai số của hai bài gốc không? |
 
 Lượt 1 đến 3 quan trọng nhất. Chỉ có ít thời gian thì làm ba lượt đó.
 
@@ -47,4 +48,4 @@ Không chắc vẫn ghi, đánh dấu "cần hỏi". Đọc xong một lượt m
 - Không sửa thẳng nhánh `rq3-code-20261226`. Muốn sửa thì tạo nhánh riêng từ nhánh này và mở Pull Request **vào nhánh này**, không vào `main`.
 - Repo công khai: không đưa số liệu gốc, tệp kết quả, PDF hay bản thảo lên đây, và **không ghi con số kết quả của bài vào Issue**. Lỗi nào cần dẫn số thật thì nhắn riêng trưởng nhóm.
 - Dùng AI đọc giúp được, nhưng tự mở dòng code trước khi ghi lỗi.
-- Khánh nộp phiếu soát 9 bài trước rồi mới xem phần dựng lại hai nghiên cứu, nên thư mục 6 chưa có ở đây.
+- Thư mục `6_dung_lai_hai_bai` ghi sẵn cách làm của hai bài có trong phiếu soát 9 bài. Khánh **nộp phiếu soát trước rồi hãy mở thư mục này**.
