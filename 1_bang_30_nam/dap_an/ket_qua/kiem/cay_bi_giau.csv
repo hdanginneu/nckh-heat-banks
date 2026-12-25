@@ -1,0 +1,43 @@
+ba_nam,muc,so
+1991–1993,hạt–năm biết cả ngô và đậu tương,479.0
+1991–1993,"… có cây khác bị giấu, chặn trên > 0",52.0
+1991–1993,… cách tính cũ ra đúng 1 mà có cây khác bị giấu,6.0
+1991–1993,"… bỏ vì hai đầu của C cách nhau quá 0,1",21.0
+1991–1993,… bỏ vì cây chỉ có số bang chiếm quá 5% của bang,9.0
+1991–1993,… tính được C,449.0
+1991–1993,"nếu mức là 0,05: hạt–năm tính được C",438.0
+1991–1993,"nếu mức là 0,2: hạt–năm tính được C",454.0
+1991–1993,"C cao nhất trừ C, trung bình các hạt",0.001555108324358419
+1991–1993,"C cao nhất trừ C, lớn nhất",0.02834628805449335
+1991–1993,"C khác C_gop bao nhiêu, trung bình các hạt có cả hai",0.0037852680350420388
+1991–1993,"C khác C_gop bao nhiêu, phân vị 95",0.025318501510369892
+1991–1993,độ lệch chuẩn của C giữa các hạt,0.22469668890849728
+1991–1993,"phương sai sai số tối đa / phương sai của C, %",4.951612642554487
+1997–1999,hạt–năm biết cả ngô và đậu tương,495.0
+1997–1999,"… có cây khác bị giấu, chặn trên > 0",54.0
+1997–1999,… cách tính cũ ra đúng 1 mà có cây khác bị giấu,6.0
+1997–1999,"… bỏ vì hai đầu của C cách nhau quá 0,1",18.0
+1997–1999,… bỏ vì cây chỉ có số bang chiếm quá 5% của bang,9.0
+1997–1999,… tính được C,468.0
+1997–1999,"nếu mức là 0,05: hạt–năm tính được C",462.0
+1997–1999,"nếu mức là 0,2: hạt–năm tính được C",471.0
+1997–1999,"C cao nhất trừ C, trung bình các hạt",0.0013038558432721138
+1997–1999,"C cao nhất trừ C, lớn nhất",0.02687840252748297
+1997–1999,"C khác C_gop bao nhiêu, trung bình các hạt có cả hai",0.001241901045492575
+1997–1999,"C khác C_gop bao nhiêu, phân vị 95",0.008397504960038632
+1997–1999,độ lệch chuẩn của C giữa các hạt,0.224439999656478
+1997–1999,"phương sai sai số tối đa / phương sai của C, %",4.962945315657912
+2006–2008,hạt–năm biết cả ngô và đậu tương,495.0
+2006–2008,"… có cây khác bị giấu, chặn trên > 0",54.0
+2006–2008,… cách tính cũ ra đúng 1 mà có cây khác bị giấu,6.0
+2006–2008,"… bỏ vì hai đầu của C cách nhau quá 0,1",18.0
+2006–2008,… bỏ vì cây chỉ có số bang chiếm quá 5% của bang,9.0
+2006–2008,… tính được C,468.0
+2006–2008,"nếu mức là 0,05: hạt–năm tính được C",462.0
+2006–2008,"nếu mức là 0,2: hạt–năm tính được C",471.0
+2006–2008,"C cao nhất trừ C, trung bình các hạt",0.0012660800246350442
+2006–2008,"C cao nhất trừ C, lớn nhất",0.02778382739426688
+2006–2008,"C khác C_gop bao nhiêu, trung bình các hạt có cả hai",0.0012041252268555022
+2006–2008,"C khác C_gop bao nhiêu, phân vị 95",0.007848440558232216
+2006–2008,độ lệch chuẩn của C giữa các hạt,0.22396384133371483
+2006–2008,"phương sai sai số tối đa / phương sai của C, %",4.9840706882937145

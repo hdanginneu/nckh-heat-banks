@@ -1,0 +1,19 @@
+luat,dat
+không trùng khoá ngân hàng–năm,True
+đúng các cột cố định,True
+"đủ 30 năm 1995–2024, không năm nào khác",True
+W khớp số dòng và số hạt,True
+"trọng số không âm; tổng bằng 1 ở mọi dòng trong mẫu, bằng 0 hoặc 1 ở dòng khác",True
+"mẫu: ba báo cáo nền liền nhau, đều trước năm t−1, không sớm hơn 1991",True
+mẫu: cờ cộng đồng ở t−1 bằng 1,True
+mẫu: không có Connecticut,True
+mẫu: đủ mọi biến cần cho hồi quy chính,True
+"dòng trong mẫu không có lý do loại, dòng ngoài mẫu có đúng một",True
+A + O = TL,True
+ΔSHR = SHR − SHR(t−1),True
+Δlog(A/O) = ΔlogA − ΔlogO,True
+số trễ bằng đúng số của dòng năm trước,True
+"ở năm đầu tiên được vào mẫu, tỷ trọng ba năm gần bằng đúng tỷ trọng nền",True
+"FS trong 0–1, tỷ trọng trong 0–100",True
+"C0 trong 0–1, chỉ có khi tỷ phần tiền gửi có số > 0",True
+mỗi ngân hàng một bộ biến nền,True

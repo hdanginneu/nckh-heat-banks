@@ -1,0 +1,38 @@
+{
+ "do_ngay_1C": 68.83794373771947,
+ "ngay_gt30_1C": 9.774764041379754,
+ "nam_dau": 1981,
+ "nam_cuoi": 1994,
+ "so_ngan_hang": 128,
+ "don_vi": {
+  "do_ngay_1C": "độ–ngày Tmax trên 29°C, tháng 4–9",
+  "ngay_gt30_1C": "ngày có Tmax trên 30°C, cả năm"
+ },
+ "cach_tinh": "Với từng hạt và từng năm 1981–1994: cộng 1°C vào Tmax của mọi ngày (tháng 4–9 với độ–ngày, cả năm với số ngày trên 30°C), tính lại, trừ số ban đầu. Gán cho ngân hàng bằng tiền gửi 30/6/1994. Trung bình các ngân hàng của nhóm gốc (đủ điều kiện vào mẫu 1995 theo thông tin tới 31/12/1994, nền 1991–1993), trọng số là vay nông nghiệp bình quân 1991–1993, rồi trung bình 14 năm.",
+ "de_so": {
+  "moi_ngan_hang_nhu_nhau": {
+   "do_ngay_1C": 59.44028273302904,
+   "ngay_gt30_1C": 9.965649528919899
+  },
+  "moi_hat_nhu_nhau": {
+   "do_ngay_1C": 64.38311904534362,
+   "ngay_gt30_1C": 10.408407382091593
+  },
+  "nam_thap_nhat": {
+   "do_ngay_1C": 51.323046354111405,
+   "ngay_gt30_1C": 8.047466065746015
+  },
+  "nam_cao_nhat": {
+   "do_ngay_1C": 88.04314498362456,
+   "ngay_gt30_1C": 11.530307774279935
+  }
+ },
+ "nam_nong_p90": {
+  "cach_tinh": "phân vị 90 của độ lệch so với mức thường 1981–1994, trên ngân hàng × năm 1981–1994 của nhóm gốc, cùng trọng số; chỉ in cạnh",
+  "do_ngay": 91.39811393192838,
+  "ngay_gt30": 14.5,
+  "do_ngay_tinh_theo_1C": 1.3277287055546831
+ },
+ "ma_lan_chay": "5b2bc0b4fd48",
+ "du_lieu_gia": true
+}

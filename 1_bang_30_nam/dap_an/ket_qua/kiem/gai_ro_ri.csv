@@ -1,0 +1,19 @@
+dong,ro_ri_co_y_gai,bat_duoc,cac_dong_bao_hong
+1,"bản chính lấy nền 1992–1994, chạm năm gốc 1994",True,1
+1,nhãn ghi 1991–1993 nhưng số có trộn năm 1994,True,1
+1,năm cuối của nền trùng năm gốc,True,1
+1,nửa sau cho vào sớm một năm,True,1
+1,tỷ trọng ba năm gần có chứa năm gốc t−1,True,1
+1,ngô–đậu tương lấy 1997–1999 thay cho 1991–1993,True,1
+1,trọng số lấy tiền gửi 30/6 của chính năm t,True,"1, 2, 4, CT"
+1,bỏ vài dòng khỏi mẫu theo kết quả của năm t,True,1
+2,mưa trừ trung bình của cả 1981–2025,True,2
+2,+1°C tính trên các năm từ 1995,True,"2, 4"
+2,chuẩn hoá biến nền trên mọi ngân hàng từng vào mẫu,True,2
+2,đổi thước chính sang 30°C,True,2
+2,mức thường của hạt lấy cả các năm sau 1994,True,"2, 4"
+5,sửa quán tính của nhiệt,True,5
+6,thêm dòng năm 2025 vào bảng chính,True,"1, 6"
+6,mở vay nông nghiệp 2025 ở bảng số tuyệt đối,True,6
+6,quán tính của nhiệt có dùng năm 2025,True,6
+CT,một ngân hàng trong mẫu có tiền gửi ở mã cũ của Connecticut,True,"1, 2, CT"

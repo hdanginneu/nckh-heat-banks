@@ -1,0 +1,21 @@
+nhom,muc,gia_tri
+"tỷ phần tiền gửi, trung bình các ngân hàng, %",có số,81.71311218748201
+"tỷ phần tiền gửi, trung bình các ngân hàng, %",chỉ có trong nhóm gộp,9.842018639609837
+"tỷ phần tiền gửi, trung bình các ngân hàng, %",không có dòng,3.5502958579881656
+"tỷ phần tiền gửi, trung bình các ngân hàng, %",sổ USDA không khép,1.9495999098167989
+"tỷ phần tiền gửi, trung bình các ngân hàng, %",cây khác bị giấu quá nhiều,1.881739692201547
+"tỷ phần tiền gửi, trung bình các ngân hàng, %",bị ẩn,0.8265473223690987
+"tỷ phần tiền gửi, trung bình các ngân hàng, %",hạt ngoài bảng nhiệt,0.23668639053254437
+tỷ trọng chính (C0),ngân hàng–năm có ít nhất một phần tiền gửi ở hạt có số,3016.0
+tỷ trọng chính (C0),ngân hàng–năm có từ 50% tiền gửi ở hạt có số,2980.0
+tỷ trọng chính (C0),ngân hàng–năm không có hạt nào có số,480.0
+"bản để so, có chia nhóm gộp (C0_gop)",ngân hàng–năm có ít nhất một phần tiền gửi ở hạt có số,3314.0
+"bản để so, có chia nhóm gộp (C0_gop)",ngân hàng–năm có từ 50% tiền gửi ở hạt có số,3314.0
+"bản để so, có chia nhóm gộp (C0_gop)",ngân hàng–năm không có hạt nào có số,182.0
+"hai đầu, mọi hạt biết cả ngô và đậu tương (C0_thap, C0_cao)",ngân hàng–năm có ít nhất một phần tiền gửi ở hạt có số,3067.0
+"hai đầu, mọi hạt biết cả ngô và đậu tương (C0_thap, C0_cao)",ngân hàng–năm có từ 50% tiền gửi ở hạt có số,3039.0
+"hai đầu, mọi hạt biết cả ngô và đậu tương (C0_thap, C0_cao)",ngân hàng–năm không có hạt nào có số,429.0
+"chênh giữa hai cách, trung bình các ngân hàng có cả hai",C0_gop − C0,-0.002549425524195081
+"chênh giữa hai cách, trị tuyệt đối, phân vị 95",C0_gop − C0,0.02981216547159938
+"chênh giữa hai cách, trung bình các ngân hàng có cả hai",C0_cao − C0_thap,0.008236121104605401
+"chênh giữa hai cách, trị tuyệt đối, phân vị 95",C0_cao − C0_thap,0.01574407695565269

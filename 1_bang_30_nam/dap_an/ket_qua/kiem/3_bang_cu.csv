@@ -1,0 +1,46 @@
+bang,muc,so_dong
+panel_v3,dòng ở bảng cũ,2789
+panel_v3,có ở cả hai bảng,2495
+panel_v3,"… SHR(t−1) trùng trong 0,1 điểm %",2442
+panel_v3,"… lệch quá 0,1 điểm %",53
+panel_v3,"     lệch: tổng dư nợ khác quá 0,1%, vay nông nghiệp như nhau",30
+panel_v3,"     lệch: vay nông nghiệp khác quá 0,1%, tổng dư nợ như nhau",23
+panel_v3,     lệch: cả hai cùng khác,0
+panel_v3,     lệch: không rõ,0
+panel_v3,… bảng cũ trống SHR(t−1),0
+panel_v3,… bảng mới trống SHR(t−1),0
+panel_v3,… cả hai trống,0
+panel_v3,"có ở cả hai, bảng mới cho vào mẫu",2127
+panel_v3,"có ở cả hai, bảng mới loại vì: năm t−1 không phải ngân hàng cộng đồng",221
+panel_v3,"có ở cả hai, bảng mới loại vì: chưa đủ ba báo cáo nền trước năm t−1",75
+panel_v3,"có ở cả hai, bảng mới loại vì: Connecticut",33
+panel_v3,"có ở cả hai, bảng mới loại vì: tiền gửi không ghép được với hạt nào có nhiệt và mưa",19
+panel_v3,"có ở cả hai, bảng mới loại vì: thiếu biến nền",19
+panel_v3,"có ở cả hai, bảng mới loại vì: thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1",1
+panel_v3,"chỉ có ở bảng cũ (không phải ngân hàng thương mại ở t hay t−1, trụ sở ngoài 48 bang, hoặc không có báo cáo cuối năm t)",294
+panel_v3,"chỉ có ở bảng mới, trong các năm của bảng cũ",49
+panel_v3,     trong đó bảng mới cho vào mẫu,0
+panel_e41,dòng ở bảng cũ,1762
+panel_e41,có ở cả hai bảng,1720
+panel_e41,"… SHR(t−1) trùng trong 0,1 điểm %",1720
+panel_e41,"… lệch quá 0,1 điểm %",0
+panel_e41,"     lệch: tổng dư nợ khác quá 0,1%, vay nông nghiệp như nhau",0
+panel_e41,"     lệch: vay nông nghiệp khác quá 0,1%, tổng dư nợ như nhau",0
+panel_e41,     lệch: cả hai cùng khác,0
+panel_e41,     lệch: không rõ,0
+panel_e41,… bảng cũ trống SHR(t−1),0
+panel_e41,… bảng mới trống SHR(t−1),0
+panel_e41,… cả hai trống,0
+panel_e41,"có ở cả hai, bảng mới cho vào mẫu",1489
+panel_e41,"có ở cả hai, bảng mới loại vì: năm t−1 không phải ngân hàng cộng đồng",128
+panel_e41,"có ở cả hai, bảng mới loại vì: chưa đủ ba báo cáo nền trước năm t−1",63
+panel_e41,"có ở cả hai, bảng mới loại vì: Connecticut",12
+panel_e41,"có ở cả hai, bảng mới loại vì: tiền gửi không ghép được với hạt nào có nhiệt và mưa",12
+panel_e41,"có ở cả hai, bảng mới loại vì: thiếu biến nền",12
+panel_e41,"có ở cả hai, bảng mới loại vì: thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1",2
+panel_e41,"có ở cả hai, bảng mới loại vì: không có tiền gửi chi nhánh ngày 30/6 năm t−1",1
+panel_e41,"có ở cả hai, bảng mới loại vì: tổng dư nợ không dương ở t hay t−1",1
+panel_e41,"chỉ có ở bảng cũ (không phải ngân hàng thương mại ở t hay t−1, trụ sở ngoài 48 bang, hoặc không có báo cáo cuối năm t)",42
+panel_e41,"chỉ có ở bảng mới, trong các năm của bảng cũ",38
+panel_e41,     trong đó bảng mới cho vào mẫu,0
+bảng mới,dòng không so được vì trống hoặc trùng mã rssdid,0

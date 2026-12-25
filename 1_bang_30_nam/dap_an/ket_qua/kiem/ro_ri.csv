@@ -1,0 +1,27 @@
+dong,phep,ket_qua,ghi_chu
+1,bản chính: năm cuối của nền nhỏ hơn năm gốc đầu tiên của từng ngân hàng,ĐẠT,"169 ngân hàng, 0 phạm; nền muộn nhất 2021"
+1,bản chính: tính lại biến nền chỉ từ báo cáo trước năm gốc thì ra đúng số trong bảng,ĐẠT,
+1,mẫu từ 2001: năm cuối của nền nhỏ hơn năm gốc đầu tiên của từng ngân hàng,ĐẠT,"156 ngân hàng, 0 phạm; nền muộn nhất 2021"
+1,mẫu từ 2001: tính lại biến nền chỉ từ báo cáo trước năm gốc thì ra đúng số trong bảng,ĐẠT,
+1,nửa sau 2010–2024: năm cuối của nền nhỏ hơn năm gốc đầu tiên của từng ngân hàng,ĐẠT,"140 ngân hàng, 0 phạm; nền muộn nhất 2021"
+1,nửa sau 2010–2024: tính lại biến nền chỉ từ báo cáo trước năm gốc thì ra đúng số trong bảng,ĐẠT,
+1,"tỷ trọng ba năm gần chỉ gồm t−4, t−3, t−2 (không có năm gốc t−1)",ĐẠT,
+1,ngô–đậu tương chỉ từ 1991–1993,ĐẠT,
+1,ngô–đậu tương chỉ từ 1997–1999,ĐẠT,
+1,ngô–đậu tương chỉ từ 2006–2008,ĐẠT,
+1,trọng số tiền gửi của năm t lấy ở 30/6 năm t−1,ĐẠT,
+1,ai ở trong mẫu quyết bằng thông tin năm t−1; năm t chỉ có thể làm mất dòng vì không có số để đo,ĐẠT,
+2,"mưa = lệch so với trung bình 1981–1994 của hạt, đơn vị 100 mm",ĐẠT,
+2,mức thường của hạt tính lại chỉ từ 1981–1994 thì ra đúng số đã ghi,ĐẠT,
+2,nhóm gốc chọn lại chỉ từ số tới 31/12/1994 thì ra đúng nhóm đã dùng,ĐẠT,128 ngân hàng
+2,+1°C và năm nóng phân vị 90 tính lại chỉ từ 1981–1994 thì ra đúng số đã ghi,ĐẠT,
+2,thước chính là 29°C,ĐẠT,ngưỡng dùng khi dựng lại từ Tmax ngày: 29
+2,"chuẩn hoá biến nền: hằng số chỉ từ nhóm gốc của mỗi bản nền, áp nguyên cho ngân hàng khác",ĐẠT,
+3,không áp dụng: gói này không học và không chấm,không áp dụng,
+4,"thay nhiệt và mưa từ 1995 bằng số bịa: mức thường của hạt, +1°C, năm nóng phân vị 90 không đổi",ĐẠT,
+4,thay số ngân hàng từ 1995 bằng số bịa: hằng số chuẩn hoá của bản chính không đổi,ĐẠT,
+5,quán tính của nhiệt tính lại chỉ từ nhiệt và bảng hạt (không mở tệp ngân hàng nào) thì ra đúng số đã ghi,ĐẠT,
+6,bảng chính chỉ có 1995–2024,ĐẠT,1995–2024
+6,bảng số tuyệt đối để trống vay nông nghiệp năm 2025,ĐẠT,"109 dòng năm 2025, vẫn có nợ xấu và xoá nợ"
+6,số để chọn độ dài khối không dùng nhiệt 2025,ĐẠT,1981–2024
+CT,"Connecticut loại theo mã gốc của tiền gửi, trước mọi phép chuẩn hoá trọng số",ĐẠT,44 ngân hàng–năm có tiền gửi ở Connecticut trong tệp gốc

@@ -1,0 +1,1734 @@
+{
+ "ma_lan_chay": "5b2bc0b4fd48",
+ "du_lieu_gia": true,
+ "loai": "GIẢ",
+ "bat_dau": "24/12/2026 10:21:19",
+ "xong": "24/12/2026 10:21:29",
+ "may": {
+  "python": "3.13.7",
+  "numpy": "2.3.4",
+  "pandas": "2.3.3"
+ },
+ "code": {
+  "chay.sh": "599771109e88e1a9bf1c25a77de3180a2ec7bb91d91a8dc8fbf55c1cc05e32db",
+  "0_kiem_tep.py": "651f8af613c8b2deb7fe4915bd8ed0fde8666e05aaa7b7fde322ea6e70a69f70",
+  "1_ngan_hang.py": "bf417511af8db593642f1a1c4e427c2400b9bac75c3d5779e818636248ddd38a",
+  "2_nen.py": "579b96049054d64c8789cdc62df1ce26475b8e62da501b82ef73842457873cdd",
+  "3_dia_ban.py": "0b23d8b51c35c28a001b53fb3b00ad5e5d322661327dfebc3ea490a42dc8a920",
+  "4_nong_mua.py": "6253cc2261396b6160988198834d01ed8874135f2345e033e888c21a7b93f628",
+  "5_ngo_dau.py": "0f910d8fa5b750bb14963e4f0ce3434e33014521369ea378d54fa42e23cf9d91",
+  "6_bang.py": "97c1c2e9d8b7527ace376bde3c8f28294322056e7f8e73bb4988c278caae359d",
+  "7_kiem.py": "f7a1d9691ccd27141e4ccd5e3478d52a8a417dc243d82bb7b9c71463edf0941a",
+  "8_bao_cao.py": "8eece1d4191ff72a01bb0e1ea01937979a38b67acc66b777ecad5ed529c6f21e",
+  "chung.py": "514a101a2258e00d6ad2c140e832c70c7b2d37efb7d04c8aa69b446be85131ae",
+  "duong_dan.py": "ef9e3022fa2e966a40615aca3b2ae8168f19acb8f6a915aa2eca2efacc67c8fd",
+  "gai_ro_ri.py": "dd2b399dbf4a30e2ef1fe35137d08ebd8518f226cca4e5851cbb857b76a4c262",
+  "gia_tho.py": "8eda5ee9158f056c5775cb2d5284f2becdf7cc8d6a0dd6791f9e4167585b4e20",
+  "hang_so.py": "35905f074dbff24754c0a20bfd303ea307e9fe7767dad08addf8c384bcf79c38",
+  "khoa.py": "b259bca41c9a891ccfac9fbb70c93f8531ad48399572d11184f9bcceeede65d0",
+  "ro_ri.py": "de93587d8b41a07f8a8517a5f8916c877c303c5328dfb451f2df1e7b383a71c0"
+ },
+ "tep_vao": [
+  {
+   "nhom": "từ điển FDIC",
+   "ten": "tu_dien_risview_properties.yaml",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tu_dien_risview_properties.yaml",
+   "dung_luong": 2068,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "b87e25d5606a57e2a8132727f8540ab2b36377d22495be2bd183ab268383d90a"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "tong_19901231.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/tong_19901231.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "5a5c82ae5084ac2b6ebfefb09dde517fee227460bc7f009c63232ab758b8c7b5"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_19901231_00000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_19901231_00000.csv",
+   "dung_luong": 29566,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "d1fb843e9bb9b7a6cd6d6d5456eac8895c98eab735270a1e1148d68c780ce5f7"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_19901231_10000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_19901231_10000.csv",
+   "dung_luong": 30135,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "7e321f7192f5a982ebcc3897e2766bf1bf01ffd33d0c670fc30500e287fcb193"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "tong_19911231.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/tong_19911231.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "7bb3bd245ef84d83fba1a6aeb2e1ffdc71658c5b240617b3d390174a2fd85568"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_19911231_00000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_19911231_00000.csv",
+   "dung_luong": 30262,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "74ce8f44e42a15aa01d81b2b7474f03a5ffa90403187e2541a357c2a91a1f8d7"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_19911231_10000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_19911231_10000.csv",
+   "dung_luong": 30485,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "a7dd12a00b9d8958838ba254a82628a4eb819355a58b027c339966d785f91bd3"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "tong_19921231.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/tong_19921231.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "5a5c82ae5084ac2b6ebfefb09dde517fee227460bc7f009c63232ab758b8c7b5"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_19921231_00000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_19921231_00000.csv",
+   "dung_luong": 29583,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "9f15e64916ea97fcb929e3d5d5e92f4fd67aa2dd22f2b33fbf523602973de54f"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_19921231_10000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_19921231_10000.csv",
+   "dung_luong": 30142,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "cff2a3cc2d8d57abd5c8a1433862122fcfb5da4082e823866992693ced2ba08b"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "tong_19931231.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/tong_19931231.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "ad2db3471a7ecb5f46546f2bdb0d48cc3c36435d4cfb77d5a560a8738e0fd7f9"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_19931231_00000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_19931231_00000.csv",
+   "dung_luong": 29275,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "cd14df20a58d2e89df24c4f5c4b1f6780a314646a0734c67ee417bef82c24ed2"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_19931231_10000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_19931231_10000.csv",
+   "dung_luong": 29473,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "b6b2d4d31127c667d2ae08824b71f80befd410a88af03a1c8d36c53266d03e81"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "tong_19941231.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/tong_19941231.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "046fa1ec5d7c0f158d006440b8d14dfcd084620c220ec411adcf3af5cfa84685"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_19941231_00000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_19941231_00000.csv",
+   "dung_luong": 29612,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "100775afef969a754613852cab901f61792d441d2e9e8590855bf545e98b8254"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_19941231_10000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_19941231_10000.csv",
+   "dung_luong": 29801,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "e7497b1b45507505aaa51ce0be76b864794b2d658e7a1fea9e47f71cc7389dcf"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "tong_19951231.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/tong_19951231.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "046fa1ec5d7c0f158d006440b8d14dfcd084620c220ec411adcf3af5cfa84685"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_19951231_00000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_19951231_00000.csv",
+   "dung_luong": 29646,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "ca593af2aa61d607845e2907c0bda223fca87be3ff7372476276cd35da55a4f5"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_19951231_10000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_19951231_10000.csv",
+   "dung_luong": 29831,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "0f5826cddeadcd7b8d8adadc7637ecf1175d3a92b949c743611c0d192ffff5e4"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "tong_19961231.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/tong_19961231.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "709d7f111120a48ac24cd1a74b0e68da350952518f0ca9b12ce86eeee8a41b92"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_19961231_00000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_19961231_00000.csv",
+   "dung_luong": 29350,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "674c42132f66f41de33ed81b9f6e6bb6f45bdc5b0620438324f5d0ab7d4f1f8d"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_19961231_10000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_19961231_10000.csv",
+   "dung_luong": 29847,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "6a9b89ba33e04f7fbc124f70eb4fd1097abdbfb1f8d7bb835cfc510e13ccf7ff"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "tong_19971231.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/tong_19971231.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "046fa1ec5d7c0f158d006440b8d14dfcd084620c220ec411adcf3af5cfa84685"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_19971231_00000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_19971231_00000.csv",
+   "dung_luong": 29680,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "1d9a9bb2cbcddf214c46593bfe7879dc628add573db02312ab3d793bb00e4189"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_19971231_10000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_19971231_10000.csv",
+   "dung_luong": 30890,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "f59313d0cf4b549969c8aab108ab29fe1a04c3b3d8ddf03baad3250e04f3e6b1"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "tong_19981231.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/tong_19981231.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "7bb3bd245ef84d83fba1a6aeb2e1ffdc71658c5b240617b3d390174a2fd85568"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_19981231_00000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_19981231_00000.csv",
+   "dung_luong": 30344,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "fe31c5a3b8449c8b9e0058d04311022f0e253f78209ec1d9498b68e8b9826835"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_19981231_10000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_19981231_10000.csv",
+   "dung_luong": 30547,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "f89268dbde011842799800f510ffd163684bf16f81524aea5c4cc9b983350189"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "tong_19991231.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/tong_19991231.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "5a5c82ae5084ac2b6ebfefb09dde517fee227460bc7f009c63232ab758b8c7b5"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_19991231_00000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_19991231_00000.csv",
+   "dung_luong": 29700,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "65590fbfef1825e71c2f426add04e1cc7bd4ceeff68acf9d80d926fc94b76033"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_19991231_10000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_19991231_10000.csv",
+   "dung_luong": 30226,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "f31f3bcdfdec05477ce4ed293429340630032411492ca8bad29d8ce409000ab3"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "tong_20001231.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/tong_20001231.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "ad2db3471a7ecb5f46546f2bdb0d48cc3c36435d4cfb77d5a560a8738e0fd7f9"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20001231_00000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20001231_00000.csv",
+   "dung_luong": 29389,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "e88edec53c829fcb6af978e2bb70ba7e68e29fb6ef5b5f6f40b3377aeee8b766"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20001231_10000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20001231_10000.csv",
+   "dung_luong": 29540,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "61539c9490d8b046fe64ba06f531d5507cd1de983a6c6848a246c78a0c25e2cc"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "tong_20011231.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/tong_20011231.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "fee532d25f5f1b81ddb99ce693a2f6752898b3c35a45e918005f5956e02947b1"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20011231_00000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20011231_00000.csv",
+   "dung_luong": 29052,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "8572cffb7f46be931ccd09c5631774896419a642a82f8aba5b00d229f1a57f87"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20011231_10000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20011231_10000.csv",
+   "dung_luong": 29228,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "2190059c3e5f49e208148d6816379a1769d5d227c825e5cf5880e6fd6e432e51"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "tong_20021231.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/tong_20021231.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "0c1a4dde07ab6e3bd9ea7342242de233b3fc575733f6c26e5a941175115a3099"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20021231_00000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20021231_00000.csv",
+   "dung_luong": 28769,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "19d9519fcc004155c274eaa330373eac4502f718ac329b55e2015b9d5cb49cb4"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20021231_10000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20021231_10000.csv",
+   "dung_luong": 29212,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "f259e519454ecfd6b2eca2300253c7961bfe4f3fed201bc964b7beb772048e8e"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "tong_20031231.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/tong_20031231.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "7f51aacf8dea35afffbe9554425033c1aac96f0019636e85d60e601c8546b60e"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20031231_00000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20031231_00000.csv",
+   "dung_luong": 28409,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "ae59caf793b6fa79766020b4fcca1c5b8f9be15b62fcf17c66bdf4cf6c15e120"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20031231_10000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20031231_10000.csv",
+   "dung_luong": 28531,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "93ef4c6470beac0b3fdf0a5ec06ad756f1e5da2c716d9a996747c032f2267e85"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "tong_20041231.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/tong_20041231.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "afbfdc2259985e0e4e0f85854c37ae118844dcb8b4a34394c0cbf6811dda3caa"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20041231_00000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20041231_00000.csv",
+   "dung_luong": 28056,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "1fa2202adabbf4dd02c20753ad3b04d633d77887616c349713531a5844ae6709"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20041231_10000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20041231_10000.csv",
+   "dung_luong": 28557,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "3c4792f52ad00b1cea925007aa539a0d83a370706595fdfed1d652c3decd8a04"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "tong_20051231.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/tong_20051231.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "eae9d291fd1665e51310c93cf2553440c0b826113adeea03008add16bb4caa6a"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20051231_00000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20051231_00000.csv",
+   "dung_luong": 27743,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "61fa79c2a7d039cb7ded5604fc41533afb12fe438beb67a59e56ada4919f4962"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20051231_10000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20051231_10000.csv",
+   "dung_luong": 28202,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "fa29437b5eb9e4a39d0135a88b49c7543b75fdb6f1e0027a570d8667c3a6e2ff"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "tong_20061231.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/tong_20061231.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "656b7bb91c3b431df0508fa8b70cc608b2868e321555c9797c9d333b6fff6ea9"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20061231_00000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20061231_00000.csv",
+   "dung_luong": 28067,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "e5fe34274418a1392b49980efc4360b85ae695cfee49fe79a8516f737d3e3b62"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20061231_10000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20061231_10000.csv",
+   "dung_luong": 28250,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "91edbe471c16b82313711410873a68c04015a61034cad2827732fe20253a5d40"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "tong_20071231.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/tong_20071231.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "656b7bb91c3b431df0508fa8b70cc608b2868e321555c9797c9d333b6fff6ea9"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20071231_00000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20071231_00000.csv",
+   "dung_luong": 28096,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "0b308f893898efcee33a9abff4dd2e745e7bec819bbf9ed6a64a123bd4328578"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20071231_10000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20071231_10000.csv",
+   "dung_luong": 28237,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "dc508a957330884eca95c75fe494e1d89f69e77d8bb4de96cbc959b07301a33b"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "tong_20081231.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/tong_20081231.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "df26946c5908133931c94c9b3121732e99ce0e58fd23966ecb17e91d6840f25c"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20081231_00000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20081231_00000.csv",
+   "dung_luong": 27447,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "cd0e0a45a6f235283286dbcdf19ad4c80a225aecc9a273b6c1ca1a6304dc57b4"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20081231_10000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20081231_10000.csv",
+   "dung_luong": 27934,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "57bd5e819a2d39f1ca784dc26b33e79f6f70bab786adab69369d2ea579c731d3"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "tong_20091231.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/tong_20091231.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "72a135f14dad5ad4e391bccadd4588cc33f6bc9e917259379dab178925dfbd37"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20091231_00000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20091231_00000.csv",
+   "dung_luong": 27781,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "1206b285a508780355d0f707b0ebbd1f5c25f5f04ee6d4c59d69d8d81ff6346a"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20091231_10000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20091231_10000.csv",
+   "dung_luong": 27945,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "3ba41c2e22b58cc3b2bdbd10d6daa39692613bb938c236d06812ada004ffe2f1"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "tong_20101231.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/tong_20101231.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "72a135f14dad5ad4e391bccadd4588cc33f6bc9e917259379dab178925dfbd37"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20101231_00000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20101231_00000.csv",
+   "dung_luong": 27768,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "93432e953e8d9f3ec8713bec7d393800337fe5d1393c56f5a2087b07effe85a8"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20101231_10000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20101231_10000.csv",
+   "dung_luong": 27954,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "e33203933da3d5335a57a7c162166238f8f73190d29195db00fe12fd9c2d0a11"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "tong_20111231.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/tong_20111231.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "eae9d291fd1665e51310c93cf2553440c0b826113adeea03008add16bb4caa6a"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20111231_00000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20111231_00000.csv",
+   "dung_luong": 27788,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "c6cd7e6cb19779bc1a24b1bb56512055f831dbc737b03275c3895674c1771a00"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20111231_10000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20111231_10000.csv",
+   "dung_luong": 28328,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "5096d7512c5d2f8d86f7ed411b4f76312f96f2ea106c6a1276363e6e0439b201"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "tong_20121231.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/tong_20121231.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "df26946c5908133931c94c9b3121732e99ce0e58fd23966ecb17e91d6840f25c"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20121231_00000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20121231_00000.csv",
+   "dung_luong": 27491,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "2ca906a1a67d8f7cbb103e6cd7ad4485de3b87bcc65742e4236e3760db8d615e"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20121231_10000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20121231_10000.csv",
+   "dung_luong": 27974,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "43156ab398cd4e1b169118f9ce019e0c00e505b12413b2c642370c2f8a3a5404"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "tong_20131231.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/tong_20131231.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "656b7bb91c3b431df0508fa8b70cc608b2868e321555c9797c9d333b6fff6ea9"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20131231_00000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20131231_00000.csv",
+   "dung_luong": 28201,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "b88773405f34bc97c446906794caaae1630983b94f428eed1f0579ac6291351f"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20131231_10000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20131231_10000.csv",
+   "dung_luong": 28343,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "af6dc6a0ee51676e71a5ddcc570226bdff4d6170881bb20f73248775da8106b6"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "tong_20141231.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/tong_20141231.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "656b7bb91c3b431df0508fa8b70cc608b2868e321555c9797c9d333b6fff6ea9"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20141231_00000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20141231_00000.csv",
+   "dung_luong": 28188,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "67abe73fba7d0aeeacc4601cc2cd8c517b95d4296a2eec2df343590a6e81b669"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20141231_10000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20141231_10000.csv",
+   "dung_luong": 28364,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "9c101e8c33f5ad2d399beb14ff9d3685cddec2801e9ebf458f073efdfa6812d2"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "tong_20151231.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/tong_20151231.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "eae9d291fd1665e51310c93cf2553440c0b826113adeea03008add16bb4caa6a"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20151231_00000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20151231_00000.csv",
+   "dung_luong": 27832,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "e230aadba315effa1c91f633b0fea756e3eb6d80faaa222d5087257e4bd4f712"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20151231_10000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20151231_10000.csv",
+   "dung_luong": 28381,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "b665bc6e772b81fe55724a10ca4269045ba9bef7adea41504abe747de80a8989"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "tong_20161231.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/tong_20161231.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "eae9d291fd1665e51310c93cf2553440c0b826113adeea03008add16bb4caa6a"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20161231_00000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20161231_00000.csv",
+   "dung_luong": 27867,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "2058e18147177c6259506b7a4edc0ccb7d32b72775c370e34452910e9d61a25b"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20161231_10000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20161231_10000.csv",
+   "dung_luong": 28404,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "1dd14d86436ef40868c706c2d4c2f3a547e020a4c906b66d9ab08671b7ef08a1"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "tong_20171231.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/tong_20171231.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "72a135f14dad5ad4e391bccadd4588cc33f6bc9e917259379dab178925dfbd37"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20171231_00000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20171231_00000.csv",
+   "dung_luong": 27873,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "67b582b7bbfabce83e014649c9278bf9b6cb595e390347181e92dd524cce572d"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20171231_10000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20171231_10000.csv",
+   "dung_luong": 28066,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "30f71c46e3877443b05fc0d5765f5646926933d7d5c66c1a96d30a368e79590b"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "tong_20181231.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/tong_20181231.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "d5343b7a4643629b0886ad33cf0bdc8bc47ad3b747169e30a8b70bec6685a8f5"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20181231_00000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20181231_00000.csv",
+   "dung_luong": 26845,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "52e01f55869b3911da8e1f880f61718073d59c2a26c140145e9e4e65849d135b"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20181231_10000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20181231_10000.csv",
+   "dung_luong": 27001,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "1b38887089af92132eed92a784d52cb5e408c16ec19ba59062d9f9a600f8d6fc"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "tong_20191231.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/tong_20191231.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "5847a40819d1a3de1dd57256e2c4bc58ef89666ab4bde6f24d7c35e4b4a490a4"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20191231_00000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20191231_00000.csv",
+   "dung_luong": 25835,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "34dad3be88307fff0185f48bd050a6155f738e98b1120044e8f5cf89d0a6661e"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20191231_10000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20191231_10000.csv",
+   "dung_luong": 25968,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "87586fba1d9a664f23067af7c9a65b139de6f72130da38d7d1984306e25ba0e1"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "tong_20201231.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/tong_20201231.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "7349d184f8a92c53e4647af5996e61cfbdd33aa88b94db6d50075d4bc73f0e9e"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20201231_00000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20201231_00000.csv",
+   "dung_luong": 25188,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "0a746691fe28e128e7587411dd01a5a8c9ef46320c34b9cc34da9f7ff2495460"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20201231_10000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20201231_10000.csv",
+   "dung_luong": 25671,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "471a767bea35540a7828c874f3dfab7539e049a4bbcffb1d97ff2fdb56c89235"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "tong_20211231.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/tong_20211231.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "69a274bd74480df124d2e5424bf8cc8cfff2e9003350080cc76d954f547db2a5"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20211231_00000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20211231_00000.csv",
+   "dung_luong": 24803,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "ce71d48e62de284b36f67a6019be6842d4c61ddbc76c7f1c11e6ce3fc795f09c"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20211231_10000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20211231_10000.csv",
+   "dung_luong": 25340,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "bed0b11ec33fc34bd863daa32760a8ebebecba63bc90647387d53c0e5269d967"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "tong_20221231.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/tong_20221231.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "bc2b1bfb80a63d6558e51193976884b0157640425bb83840c21df19fe59f41ba"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20221231_00000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20221231_00000.csv",
+   "dung_luong": 24486,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "dc77eef23fc93cad4e342e77f80d562e0e849cfe89009bf2f4f7924664a48427"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20221231_10000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20221231_10000.csv",
+   "dung_luong": 24666,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "17c8816127789c9117e694239ae8b2f1808a127bd2d3c287a2fd61b9481d3baa"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "tong_20231231.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/tong_20231231.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "260cef3e3abec51458d078e2d44e4abb36fe437408628ceb5522939c0b440255"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20231231_00000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20231231_00000.csv",
+   "dung_luong": 24144,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "4e08aaa566c123a6d33edb102cbea6dea2d70db06aaa3c4eee7d17be38c2011c"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20231231_10000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20231231_10000.csv",
+   "dung_luong": 24685,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "660c29ec0dcbb625a7991afb19033a655dea778ed76732623c7aefdfe3c888e4"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "tong_20241231.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/tong_20241231.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "8db7f0c4833e4a044b3ca52cbbda206b3e470bf62b3fceef61386f517bec41d7"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20241231_00000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20241231_00000.csv",
+   "dung_luong": 23141,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "a11b3f4f5ec113b2b807440f0a20e1a7b85b3702f57f143e05fdfc4b8e3bccca"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20241231_10000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20241231_10000.csv",
+   "dung_luong": 23645,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "394c5aac5b3f24c807f9add5ce4598176b76973bcb27a0959da634bf45e460a2"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "tong_20251231.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/tong_20251231.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "206439358cec89ad7bd7c75a3521fb7ec20e796947717c7fca1b8e379fe54e79"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20251231_00000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20251231_00000.csv",
+   "dung_luong": 22095,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "0a1f3dab980d23eae2710781d59c05ba16666656d0e68034756d41dccc3c8583"
+  },
+  {
+   "nhom": "FDIC",
+   "ten": "fin_20251231_10000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/fdic/tai_chinh/fin_20251231_10000.csv",
+   "dung_luong": 22303,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "3b71404248d342cfecdd10cc50ff4705c11d7650b34b4c5b5567ac78cb9afb6c"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "tong_1994.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/tong_1994.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "5d2a10853e3364c099ccb498a38d88ba5d08e6f14c16e35d4067a8cf20032114"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_1994_000000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_1994_000000.csv",
+   "dung_luong": 10716,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "67c1eb925c6cdcfcc83ce904d0a3c5fc0ee6c9d8d3211ab8842bdc799c7b4ffd"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_1994_010000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_1994_010000.csv",
+   "dung_luong": 10694,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "90b6b7f245b9978325e398091d367ef55b6d59df06518d4e92a62c1f5af7f8fd"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "tong_1995.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/tong_1995.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "609fe3f9780ca9badd1a3cdfa2bb14e7b9768e6b42470bccf089d0b50911f9a0"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_1995_000000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_1995_000000.csv",
+   "dung_luong": 10948,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "94f847154c23ea97621425cd9896b886827e4b15d3174c2780464c9dbf2647e9"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_1995_010000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_1995_010000.csv",
+   "dung_luong": 10826,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "e26658dac410c023616ee88ad17697cebb528509120fe877708924674a95bed2"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "tong_1996.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/tong_1996.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "ed2ad2a0dd379b571b2e95202a143944435bb70d97920152b2e84b65dc9bf3df"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_1996_000000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_1996_000000.csv",
+   "dung_luong": 10886,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "09f8ad095ba06eb2b768478b132c16dac2c28cc4609f3fc8ecdbbb7f12831cc5"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_1996_010000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_1996_010000.csv",
+   "dung_luong": 10750,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "af19222bc01c07c441e42fc60ca1bb593c6e7addddef3c56cd974a6e3c0c04c5"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "tong_1997.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/tong_1997.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "e950bfc48640b59f377bf253a4533f6969cebc79e677447c966ce967b3756e5e"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_1997_000000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_1997_000000.csv",
+   "dung_luong": 10885,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "e20a30ee84fa019648b22148951975be817fc4d798fabd1b9b713692d57e303c"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_1997_010000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_1997_010000.csv",
+   "dung_luong": 10700,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "3a201499299f9dcf13f4a406e9ba66f7be2152e22327ca6360fb1b35e8677538"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "tong_1998.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/tong_1998.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "8a9bec5349ba31b0801129a5fe4a19cdab4effd0d93c7f1b97487eaa4a289864"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_1998_000000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_1998_000000.csv",
+   "dung_luong": 11198,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "6c573b75415f4b6a5df134b4437f2fac48ed6a732c3aede2c65104c62ae627da"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_1998_010000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_1998_010000.csv",
+   "dung_luong": 11084,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "ff446907e8b3b38d6025c48b4abacd72e9cc324e66fdef8543e97f7019689484"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "tong_1999.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/tong_1999.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "612be508560ae7aeac1b24799e8e4119529572f6c9b555abe0f3ed4fcbe43a49"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_1999_000000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_1999_000000.csv",
+   "dung_luong": 10953,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "a4a79ff7809af3f316fda1b1019669a43e6053e12561ce915a9fd723adb20e9a"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_1999_010000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_1999_010000.csv",
+   "dung_luong": 10826,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "9c4ff29e16601f102e84a60a34d5801a0de838bafb775c1280d45c3f5df0cdba"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "tong_2000.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/tong_2000.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "c2fcd65ffe81f1e82d0a32ce332f137799396fa6b991218c02fa7808e310197c"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2000_000000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2000_000000.csv",
+   "dung_luong": 10783,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "bf6d36b91f07d82fc083ca3a678a0419137e6a6c7b3bcde566e0f734dcc290db"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2000_010000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2000_010000.csv",
+   "dung_luong": 10584,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "268bfcee65ffd77268c0f0f287de7c8cfdf75c8e7ea6426a16cc96c1208b08c7"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "tong_2001.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/tong_2001.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "612be508560ae7aeac1b24799e8e4119529572f6c9b555abe0f3ed4fcbe43a49"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2001_000000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2001_000000.csv",
+   "dung_luong": 10963,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "3318b024d5b708941f21d0ae4aefe9e923a40efd320a869a01e8b802b433d32b"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2001_010000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2001_010000.csv",
+   "dung_luong": 10833,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "e300714019993362aeffc241906e4a5f681345e5ebed8a9e4b68cb1cbbc5c5a9"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "tong_2002.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/tong_2002.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "c2fcd65ffe81f1e82d0a32ce332f137799396fa6b991218c02fa7808e310197c"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2002_000000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2002_000000.csv",
+   "dung_luong": 10777,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "7c6ab53470903f22f3993d2e39118eab99d85a920eed82f6d3ab10cb541b4c57"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2002_010000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2002_010000.csv",
+   "dung_luong": 10597,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "658ee980fd8d6090ab6ec46fb82334e8e7aa0ed6f9f35446f8f3f2661b311759"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "tong_2003.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/tong_2003.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "4e26ebbce73112477589b2a43e1d1e93c6718dc8404af4947b46270a34c30081"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2003_000000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2003_000000.csv",
+   "dung_luong": 10535,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "4b53f373934729c657123d09c814dc40b496560d76527a96131f54620f6428c8"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2003_010000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2003_010000.csv",
+   "dung_luong": 10407,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "10c28a22965439ca78bf7d9280ab838119a081aa9d1bba23f864287972b3f284"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "tong_2004.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/tong_2004.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "b9ada7b72258b25f0ebedf6e130ece9ede1e6124d4bded4de0fe4a7dd3ec0c95"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2004_000000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2004_000000.csv",
+   "dung_luong": 10475,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "743221144be6d665a9222b7848c9d4cc8f6e3b06c56bb59ff31b1adece97b230"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2004_010000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2004_010000.csv",
+   "dung_luong": 10413,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "e83d90b342ae18c436fc70543fa28150fcb9299307c7d40d2f5b20620e859dc8"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "tong_2005.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/tong_2005.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "6d36d160d45306d87a877e46403ffa23c1debb4b292c25fe8ac863707b016bd5"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2005_000000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2005_000000.csv",
+   "dung_luong": 10162,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "502b012e0d7c31edb6553d568f3c61e5f4f97997c38c5d98a7537ad831260e53"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2005_010000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2005_010000.csv",
+   "dung_luong": 10030,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "cff0503ade52b5e09f8ad8bcd9f4c92978eea651b34960e468e2f749f7e78689"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "tong_2006.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/tong_2006.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "a477b64754d4f786f1c0903fbd636e2fa1dc6fcc806adceba3c97edcfda2b903"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2006_000000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2006_000000.csv",
+   "dung_luong": 10337,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "088863d7f4c58cdbc7d7c45b780dbf403c442678afbd4902f7d312dcd587a5c6"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2006_010000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2006_010000.csv",
+   "dung_luong": 10220,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "61ff747c7b726e81ad2577952c46ab152bc789af0fc4abcb8e75296186906f46"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "tong_2007.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/tong_2007.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "7fbd3c27a98ab8ff0a34758f98df653d5432f0a315c6cda5c6421cb423a99e4c"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2007_000000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2007_000000.csv",
+   "dung_luong": 10226,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "6fc0134046329095e45cae85389fb533726cc125a374a0f54f3e9c5b7974204e"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2007_010000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2007_010000.csv",
+   "dung_luong": 10102,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "a10412e79a2d88b4177b213b2d16bb344cb127b09a8c1a08fbb1c7d06cd32a06"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "tong_2008.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/tong_2008.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "4a002a8348bfdfcada576176fc2c130f9dff081f5ee9316843065343275e125f"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2008_000000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2008_000000.csv",
+   "dung_luong": 10039,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "6f2f2a2fb2fcec0164a895b379dc6b412c4ae848d9433b529750daf0f5c75811"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2008_010000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2008_010000.csv",
+   "dung_luong": 9855,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "04a9fe5301058311cbf17f9c7588ec61ec92b4fca0fe76ad1cc012ff6bbd761e"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "tong_2009.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/tong_2009.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "4a002a8348bfdfcada576176fc2c130f9dff081f5ee9316843065343275e125f"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2009_000000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2009_000000.csv",
+   "dung_luong": 10039,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "8afe45a04f0ecab2b834b60d8fd3d99d29069be79c057d95ee64af3f09690f20"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2009_010000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2009_010000.csv",
+   "dung_luong": 9867,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "b04c11ebf6bbb143f8bc3b29172409e89ed5a6edb29c062fde7b9ff85ee6ec41"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "tong_2010.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/tong_2010.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "7abcd4d955a4fcd5071b50dc7ed5ffeabedbea4d99f578cf4f431edcd663dce3"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2010_000000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2010_000000.csv",
+   "dung_luong": 10293,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "8f2a58bda305672b73baab7c6e8e890e71bca7fdc9371fcf419428e6eb1454ea"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2010_010000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2010_010000.csv",
+   "dung_luong": 10121,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "6d660c030d734a78cf7712a412a990d3cfd5f8f3a79b02c8922e2af102b6fcf7"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "tong_2011.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/tong_2011.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "80be668ead6fa27e8ae826aedf6bfa53fde06e610ba3b1df22912e68e0b8b5c7"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2011_000000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2011_000000.csv",
+   "dung_luong": 9858,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "55ff0210a9d842a2a8f9f5252be7e6a09346c7b93ebe70137b634aa2eabe0ad9"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2011_010000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2011_010000.csv",
+   "dung_luong": 9762,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "3c97338b9c7e2f3b2c8eb7a66099f65d5c603c7d2923d401893655b4ad40b505"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "tong_2012.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/tong_2012.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "fc617c895ffa0cd2b93757f02cab099ad2a1d7791d9de5b258216b2f3131d6e8"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2012_000000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2012_000000.csv",
+   "dung_luong": 9920,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "cc64abf6c09f54dbf43aeff54d57d50de93c35d41454df209f2cbd97cec90232"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2012_010000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2012_010000.csv",
+   "dung_luong": 9754,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "ebe23bd89732a0a476d892db3b702d5e12d7b96ff7922962086f93c44aa94831"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "tong_2013.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/tong_2013.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "a3c0059cff037052e05a69b96813ba5335fb9cc3ba90e852fc4f90d82a139735"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2013_000000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2013_000000.csv",
+   "dung_luong": 10106,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "471e20f654142a7cb2e97ab7a35bf1a1531e343e9eb652292e5aa7d1d0901bb2"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2013_010000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2013_010000.csv",
+   "dung_luong": 9936,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "29fe81856b0a596b03486ac95174f3df5bbfa5d585ae8ef4853c0f9ad2955a54"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "tong_2014.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/tong_2014.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "4a002a8348bfdfcada576176fc2c130f9dff081f5ee9316843065343275e125f"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2014_000000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2014_000000.csv",
+   "dung_luong": 10051,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "39d34003bdbf02f1537c8842bbf6edbc43fad4736fe19c20aee1d2ae1509cc86"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2014_010000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2014_010000.csv",
+   "dung_luong": 9872,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "71030a2e7db30d7dff694ffae4a56ea58699adac04148cc754601be49f6d4b5a"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "tong_2015.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/tong_2015.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "fc617c895ffa0cd2b93757f02cab099ad2a1d7791d9de5b258216b2f3131d6e8"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2015_000000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2015_000000.csv",
+   "dung_luong": 9926,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "8a3c79cb599549b48e7ff3511c1297b672454c94a70a85cd03367f0dbcc41278"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2015_010000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2015_010000.csv",
+   "dung_luong": 9761,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "f21d9d0a192497f5f765eca997196e8c73db52a811f36200fe8a76d71b0bc016"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "tong_2016.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/tong_2016.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "574ef9ac404bce4d3885c9005d1c64529b63a25d41b3b914358c4ccda05e1627"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2016_000000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2016_000000.csv",
+   "dung_luong": 10116,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "75cae497b1f69c1b865d1d54721fa22845a5669c067094c83b119aca7a6db5c1"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2016_010000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2016_010000.csv",
+   "dung_luong": 9999,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "024e186b1ec899db7b8b855ac50eb88aad17ca4c5db69039a26b297b2646de7b"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "tong_2017.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/tong_2017.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "574ef9ac404bce4d3885c9005d1c64529b63a25d41b3b914358c4ccda05e1627"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2017_000000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2017_000000.csv",
+   "dung_luong": 10115,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "6eda459eba2d8361f545a53bb7bcef002701f9d845c993e158cffe1aaf25556f"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2017_010000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2017_010000.csv",
+   "dung_luong": 10009,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "c42475c4fcef753077fb45cbf4cc136c976e584a338329c7284e17371462b037"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "tong_2018.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/tong_2018.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "fc617c895ffa0cd2b93757f02cab099ad2a1d7791d9de5b258216b2f3131d6e8"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2018_000000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2018_000000.csv",
+   "dung_luong": 9930,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "06d2eb61c248cab6213948524728e0f1b7b0d8a9a6ffde5459648f756a11eae3"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2018_010000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2018_010000.csv",
+   "dung_luong": 9758,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "bd64d55f9a6afdca18abf722362d376e2371f003ef3cf8da71dea0a4451d9d15"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "tong_2019.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/tong_2019.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "a1e452764d67ac5658bc546d10b5d0cb2ea861d53a9213b3f2a80241540b413c"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2019_000000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2019_000000.csv",
+   "dung_luong": 9677,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "e0ec6475965709d4e89e3b05b7cf47a91a81b2967f39f9179cb741f66216fbcb"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2019_010000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2019_010000.csv",
+   "dung_luong": 9515,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "0dd5c3ef1a7425642fb15cd2a0210dbc3689f33a03be339d00ec4548f5ba51e8"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "tong_2020.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/tong_2020.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "621b3e81f3f7bb26894ed7239d3a606dae4e42e4fc3f43e900984b992cb5cc09"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2020_000000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2020_000000.csv",
+   "dung_luong": 9190,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "abd70d0755904f3fb3f256da8d2e217c3ea803131e5c02cd4b986754b7822a28"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2020_010000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2020_010000.csv",
+   "dung_luong": 9020,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "ea60ae421e85d5ed8b1f77f077c37954c4925bbace619c5239cdeb9786d957d5"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "tong_2021.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/tong_2021.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "158371c411a0cbe64be677da246bc2a03f37d58d42e5b64295bb668f7124291d"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2021_000000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2021_000000.csv",
+   "dung_luong": 9310,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "0b36fa1b02044572a2a4824ef91e9991ac7fab101b49e3be2fcac6c5444ddd32"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2021_010000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2021_010000.csv",
+   "dung_luong": 9193,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "65759d61f6cd5aa34dda379630f12bcde3a878e61da622e87a52d45ef0f80b3c"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "tong_2022.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/tong_2022.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "2f2e8b4bf95c2da1ab92d41b5a3cf2cefb5bfa7ce1cc5ec128690c4f09f1450b"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2022_000000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2022_000000.csv",
+   "dung_luong": 8939,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "7280aac0fe27d75867cc1d032bda55c6680f3fa8a1d488a3822dad8417ae7f48"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2022_010000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2022_010000.csv",
+   "dung_luong": 8763,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "1767eaf90b7809246554ca36f6178f39d88cb64478d58c4b2f74188d4ec7abaf"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "tong_2023.json",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/tong_2023.json",
+   "dung_luong": 24,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "95abbf312f35c62c5c7111c8b952531d673ff08be4f3aba4e53840ad4b562dc3"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2023_000000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2023_000000.csv",
+   "dung_luong": 8937,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "fa0dd3e681667d75f1ed1b2040a01b7da5837dafa7334fc95c5672834bd9c513"
+  },
+  {
+   "nhom": "chi nhánh",
+   "ten": "sod_2023_010000.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/sod/api/sod_2023_010000.csv",
+   "dung_luong": 8825,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "089efcae55167452d91d0c57b47133ad78afdd5357b374d96186a39e79f66049"
+  },
+  {
+   "nhom": "USDA",
+   "ten": "qs.crops_20260101.txt.gz",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/tho/nass/qs.crops_20260101.txt.gz",
+   "dung_luong": 474965,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "369f4aa844632bb4198c2234b56bf946233057cbd6324bdeda5831c8a55ec363"
+  },
+  {
+   "nhom": "nhiệt",
+   "ten": "heat_county_year.parquet",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/nhom/heat_county_year.parquet",
+   "dung_luong": 88651,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "e12e7a65a701ffe8e2ff8ac2192217a5db28c2dc4e31529c8d78d44cc4f6d588"
+  },
+  {
+   "nhom": "mưa",
+   "ten": "ppt_county_year.parquet",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/nhom/ppt_county_year.parquet",
+   "dung_luong": 188247,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "66a65679100f4dd1aa49e1cb6b6e5beb0a2038f75647bd051734e7523bbfdaae"
+  },
+  {
+   "nhom": "Tmax ngày",
+   "ten": "county_daily_tmax_1981_2025.npy",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/nhom/tmax/county_daily_tmax_1981_2025.npy",
+   "dung_luong": 13740624,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "57acd40f329440fefa8d285a076e8dba542d283d1c7fc1f4694494a7c28142d5"
+  },
+  {
+   "nhom": "Tmax ngày",
+   "ten": "weight_counties.csv",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/nhom/tmax/weight_counties.csv",
+   "dung_luong": 1266,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "ae8bc151df82973c5590e9942491b64426d5205a64f3bbc114fa96c4f18e043c"
+  },
+  {
+   "nhom": "bản đồ hạt",
+   "ten": "tl_2024_us_county.zip",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/nhom/tl_2024_us_county.zip",
+   "dung_luong": 4605,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "c998eaef3113c557b9bbced0f90829a2012dc0dce68e19fe479666f51ef76dbc"
+  },
+  {
+   "nhom": "bảng cũ panel_v3",
+   "ten": "panel_v3.parquet",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/nhom/panel_v3.parquet",
+   "dung_luong": 51685,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "726ab01c1d35c20a48c8e105cfc053bed7b8cb3568df1623b52eab51463fc210"
+  },
+  {
+   "nhom": "bảng cũ panel_e41",
+   "ten": "panel_e41.parquet",
+   "duong_dan": "/private/tmp/claude-501/s/915332757914/scratchpad/r18/goi/du_lieu_gia_chung/nhom/panel_e41.parquet",
+   "dung_luong": 29728,
+   "sua_luc": "24/12/2026 10:21:18",
+   "sha256": "5dbf80a7b9989adab8ff1fb9d5b7d436d84025818170eb01dd71aa3f8591ecf4"
+  }
+ ],
+ "bang_cu_khong_co": [],
+ "tep_ra": {
+  "bang30.parquet": "0dad64d421de5d2613c64027b9905beef9501d4f1c7e7f76eff172cf3d094a51",
+  "nen_nua_sau.parquet": "1de2fdbbe818bfe0716dc28ca5349408fc61546fa0156d0a9d84e2147503353f",
+  "nen_tu_2001.parquet": "e8e3e56e321d4257f6005f05a55e7f200cf348eec60cbf7e23cfcfd0f5ca6a6c",
+  "W30.npz": "119166a733c731ce0495cea948f2a844312fce01a4c0957a4ea634fd4e8f9f24",
+  "hat.csv": "4b87df229359db49ef374af6d6ed83154fd291620efb55f1fa29e436f593b61b",
+  "G30.npz": "c4fe7f92c4edcf54e7db9e86c5a09c063e76a60c5a4afc8a3290260ffd7b5efc",
+  "don_vi.json": "33cfb265590014826cbc1c9fafae8c9f79ffffd2edce60af73959974a7f1e4d8",
+  "hang_so_hat.csv": "0cbb7440628c18bcb2719b3cbcf4352dcb84dd772537defd4e3e11a3e4ee6b7d",
+  "muc_nam.parquet": "d24b81ba42653b681dd1c0d524df23a1e835cd3b3d154140c4b87f32054cf0b7",
+  "de_danh_2025.parquet": "abfbc3ccc5999f130782986358c814a88e64cf5a06739d3855533f7d2eab6c3d",
+  "co_phu.parquet": "4ae17009f80bbd714bfc7b5f242d0bd01a7f3a05f7dac878e17968a87c4cf867",
+  "quan_tinh_nong.json": "d7f62d80002fc8a3b215c848b3d8c3c9306da696dfe0231f760eaf50e12fea3b",
+  "ngo_dau_hat.csv": "5e06a81231b1eae40ad55d4aafa937f750140060ed47647971f49db1b8be204c",
+  "hang_so.json": "aeb2a6f3b2d8eb5ae85da3848dce66ecd71f38987dbda0fcfde57bfa9be25436",
+  "BAO_CAO_r18.md": "61b3df5687f25e3077f1a04863c750ff78384221879167f80bda8567c0cc9357",
+  "kiem/gai_ro_ri.csv": "7e3f1f5bd6670763097893aa30fc08a25a1d67c28d5fe75e8aa53112a46e8fe7",
+  "kiem/ma_fdic.csv": "32fd13994a23660081aaefb4ff4809191d0d44871b4bc8b0b8e6a907da468fc0",
+  "kiem/doc_fdic.csv": "c2234dbcbe4b2f98a636dfa9baa06a4152292cecbc7a87087445f67402bc8656",
+  "kiem/nen.csv": "f66b65d6440d5c01a695ed9b98d852310c159c9fcade3ee18c793bcec9673b4f",
+  "kiem/doc_sod.csv": "a03c65a81dff05e3bce024d680fab92a976212791f4e0427a8cc02c23ea71532",
+  "kiem/doi_ma_hat.csv": "44618a63ef25a64da4c52cd3bef3f3278a14996e95a64513d63061cf7c9ef830",
+  "kiem/ngo_dau.csv": "9e1a41197c41c8f5f360c0992de426f6f604c90f44ad7177d9b244006fc85583",
+  "kiem/cay_bi_giau.csv": "9d6a7969eaf4509d416079a717ece08713527c7c8440805add6e50e9cb4a37ba",
+  "kiem/cay_usda.csv": "bd551400573d8c3138a6feab452f384fbf77db820234ff5b7cda275ffe367888",
+  "kiem/trang_thai_hat_nam.csv": "12d18f07ef313a76077fdf90d4ebd0d36037652465187737b6e348d218047529",
+  "kiem/pheu_dau.csv": "848cbcc37fb24f26eb35a47712f517e8e38e7963f9d72db8d2fec338eb1a7225",
+  "kiem/ro_ri.csv": "5410d7c9b8cac98ad2f289b785d35b37b5d3b4b99f9d3220b03e4f40391d8685",
+  "kiem/luat_bang.csv": "999cd49aeae0c2d91816498f9edb9d8a07832b2fc7b93ff7e452fad52b515c9b",
+  "kiem/1_pheu.csv": "b531d0b4bbc726fb9f58fc3d588d3511c6728bfa808c0d455cab2ceccf4ff683",
+  "kiem/1_mat_o_nam_t.csv": "3e8edb78e5170ab8d8875b606441604ebabad8a4b8bf40f8ac5757d840c1fb94",
+  "kiem/2_dut_gay.csv": "03a517f4715cca428f3456db0b32d38b23a836cc4696cb201dd91a951a4624b6",
+  "kiem/2_so_0_no_xau_nn.csv": "ea88918594cb439e88617709f1365f8ae4e2d73133f9c717e0a5a509e43051c1",
+  "kiem/3_bang_cu.csv": "eed928768830bb8d8ea800e84bab5fa931082384c5994219e570250bf9da4211",
+  "kiem/3_bang_cu_theo_nam.csv": "86338b5732a31f469115f8ab872e3ac3b061530d410703180ced728909ba3b4e",
+  "kiem/4_khong_ghep.csv": "fb439b7883e6d2012ab51dd9700ec90f0ef50deab323c839ad1c17bef1bdb3b6",
+  "kiem/5_usda.csv": "675d062c6497cf0bf381d6430b0cf22dc395a832f499ee846223a2b9a2e08e44",
+  "kiem/6_quan_tinh_vay.json": "1178ce458089cd9c23fe50fa66b5481fefc1852cd7c47495ca9a2ef00e72c111",
+  "kiem/7_bien_co.csv": "7a76c1ca3f599663c039cb3f0f4db162587a27dc3faeb50ea4416b84503fb446",
+  "kiem/connecticut.csv": "c3568c7615b8c61860d800be6b9dd9e5865a7188f9d21d0ab1beb255654b6c39",
+  "kiem/cac_mau.csv": "fa75c6573bd5201cd15094aefd6a8a3c3171c9554d9208c6e7307ad8db03e3c1",
+  "kiem/nen_cu_dan.csv": "3b99c11ac4db642d20256b017709b83721dd03eeebb4a9262b3b78d87aa506ed",
+  "kiem/trong_o_doi_chung.csv": "4ccfdaf9fcc7cc241df0008844ce844016e72a19de5abe2494e7e3f7791f18f0"
+ }
+}

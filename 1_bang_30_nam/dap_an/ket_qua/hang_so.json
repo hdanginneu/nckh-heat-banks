@@ -1,0 +1,259 @@
+{
+ "nam_nen": [
+  1991,
+  1993
+ ],
+ "nam_thoi_tiet": [
+  1981,
+  1994
+ ],
+ "nam_don_vi": [
+  1981,
+  1994
+ ],
+ "nguong_chinh": 29,
+ "don_vi_mua": "100mm",
+ "mua_tru_trung_binh": true,
+ "trong_so_tre": 1,
+ "ct_truoc_chuan_hoa": true,
+ "nam_quan_tinh": [
+  1981,
+  2024
+ ],
+ "do_ngay_1C": 68.83794373771947,
+ "ngay_gt30_1C": 9.774764041379754,
+ "nam_nong_p90": {
+  "cach_tinh": "phân vị 90 của độ lệch so với mức thường 1981–1994, trên ngân hàng × năm 1981–1994 của nhóm gốc, cùng trọng số; chỉ in cạnh",
+  "do_ngay": 91.39811393192838,
+  "ngay_gt30": 14.5,
+  "do_ngay_tinh_theo_1C": 1.3277287055546831
+ },
+ "bien_nen": {
+  "1991": {
+   "ba_nam_nen": [
+    1991,
+    1993
+   ],
+   "dung_thong_tin_toi_nam": 1994,
+   "so_ngan_hang": 128,
+   "hang_so": {
+    "quy_mo_nen": {
+     "trung_binh": -0.04157006653157793,
+     "do_lech_chuan": 1.1356083567876365
+    },
+    "thanh_khoan_nen": {
+     "trung_binh": 0.2839917057775843,
+     "do_lech_chuan": 0.05595615869675455
+    },
+    "vi_do": {
+     "trung_binh": 39.927813577343755,
+     "do_lech_chuan": 4.549399333164648
+    },
+    "von_nen": {
+     "trung_binh": 0.09316642350145807,
+     "do_lech_chuan": 0.015950856325546797
+    }
+   }
+  },
+  "1997": {
+   "ba_nam_nen": [
+    1997,
+    1999
+   ],
+   "dung_thong_tin_toi_nam": 2000,
+   "so_ngan_hang": 126,
+   "hang_so": {
+    "quy_mo_nen": {
+     "trung_binh": -0.03194165667733559,
+     "do_lech_chuan": 1.1325883462174244
+    },
+    "thanh_khoan_nen": {
+     "trung_binh": 0.27858868339550813,
+     "do_lech_chuan": 0.048974032061423034
+    },
+    "vi_do": {
+     "trung_binh": 39.9787434079365,
+     "do_lech_chuan": 4.649902482555421
+    },
+    "von_nen": {
+     "trung_binh": 0.09113244104361055,
+     "do_lech_chuan": 0.014322102526982072
+    }
+   }
+  },
+  "2006": {
+   "ba_nam_nen": [
+    2006,
+    2008
+   ],
+   "dung_thong_tin_toi_nam": 2009,
+   "so_ngan_hang": 123,
+   "hang_so": {
+    "quy_mo_nen": {
+     "trung_binh": 0.006104450718950546,
+     "do_lech_chuan": 1.2343527334468438
+    },
+    "thanh_khoan_nen": {
+     "trung_binh": 0.2726919568460236,
+     "do_lech_chuan": 0.04333519928688672
+    },
+    "vi_do": {
+     "trung_binh": 39.74010379918698,
+     "do_lech_chuan": 4.612771007652918
+    },
+    "von_nen": {
+     "trung_binh": 0.09184283923507229,
+     "do_lech_chuan": 0.01565496468291217
+    }
+   }
+  }
+ },
+ "ngo_dau": {
+  "1991": [
+   1991,
+   1993
+  ],
+  "1997": [
+   1997,
+   1999
+  ],
+  "2006": [
+   2006,
+   2008
+  ]
+ },
+ "hang_so_tung_hat": "hang_so_hat.csv: mức thường và độ lệch chuẩn của độ–ngày, số ngày trên 30°C, mưa (mm), 1981–1994",
+ "cat_duoi": "không cắt đuôi ở r18; r16 tính ngưỡng một lần trên mẫu của từng phép",
+ "kiem_ro_ri": [
+  {
+   "dong": 1,
+   "phep": "bản chính: năm cuối của nền nhỏ hơn năm gốc đầu tiên của từng ngân hàng",
+   "ket_qua": "ĐẠT"
+  },
+  {
+   "dong": 1,
+   "phep": "bản chính: tính lại biến nền chỉ từ báo cáo trước năm gốc thì ra đúng số trong bảng",
+   "ket_qua": "ĐẠT"
+  },
+  {
+   "dong": 1,
+   "phep": "mẫu từ 2001: năm cuối của nền nhỏ hơn năm gốc đầu tiên của từng ngân hàng",
+   "ket_qua": "ĐẠT"
+  },
+  {
+   "dong": 1,
+   "phep": "mẫu từ 2001: tính lại biến nền chỉ từ báo cáo trước năm gốc thì ra đúng số trong bảng",
+   "ket_qua": "ĐẠT"
+  },
+  {
+   "dong": 1,
+   "phep": "nửa sau 2010–2024: năm cuối của nền nhỏ hơn năm gốc đầu tiên của từng ngân hàng",
+   "ket_qua": "ĐẠT"
+  },
+  {
+   "dong": 1,
+   "phep": "nửa sau 2010–2024: tính lại biến nền chỉ từ báo cáo trước năm gốc thì ra đúng số trong bảng",
+   "ket_qua": "ĐẠT"
+  },
+  {
+   "dong": 1,
+   "phep": "tỷ trọng ba năm gần chỉ gồm t−4, t−3, t−2 (không có năm gốc t−1)",
+   "ket_qua": "ĐẠT"
+  },
+  {
+   "dong": 1,
+   "phep": "ngô–đậu tương chỉ từ 1991–1993",
+   "ket_qua": "ĐẠT"
+  },
+  {
+   "dong": 1,
+   "phep": "ngô–đậu tương chỉ từ 1997–1999",
+   "ket_qua": "ĐẠT"
+  },
+  {
+   "dong": 1,
+   "phep": "ngô–đậu tương chỉ từ 2006–2008",
+   "ket_qua": "ĐẠT"
+  },
+  {
+   "dong": 1,
+   "phep": "trọng số tiền gửi của năm t lấy ở 30/6 năm t−1",
+   "ket_qua": "ĐẠT"
+  },
+  {
+   "dong": 1,
+   "phep": "ai ở trong mẫu quyết bằng thông tin năm t−1; năm t chỉ có thể làm mất dòng vì không có số để đo",
+   "ket_qua": "ĐẠT"
+  },
+  {
+   "dong": 2,
+   "phep": "mưa = lệch so với trung bình 1981–1994 của hạt, đơn vị 100 mm",
+   "ket_qua": "ĐẠT"
+  },
+  {
+   "dong": 2,
+   "phep": "mức thường của hạt tính lại chỉ từ 1981–1994 thì ra đúng số đã ghi",
+   "ket_qua": "ĐẠT"
+  },
+  {
+   "dong": 2,
+   "phep": "nhóm gốc chọn lại chỉ từ số tới 31/12/1994 thì ra đúng nhóm đã dùng",
+   "ket_qua": "ĐẠT"
+  },
+  {
+   "dong": 2,
+   "phep": "+1°C và năm nóng phân vị 90 tính lại chỉ từ 1981–1994 thì ra đúng số đã ghi",
+   "ket_qua": "ĐẠT"
+  },
+  {
+   "dong": 2,
+   "phep": "thước chính là 29°C",
+   "ket_qua": "ĐẠT"
+  },
+  {
+   "dong": 2,
+   "phep": "chuẩn hoá biến nền: hằng số chỉ từ nhóm gốc của mỗi bản nền, áp nguyên cho ngân hàng khác",
+   "ket_qua": "ĐẠT"
+  },
+  {
+   "dong": 3,
+   "phep": "không áp dụng: gói này không học và không chấm",
+   "ket_qua": "không áp dụng"
+  },
+  {
+   "dong": 4,
+   "phep": "thay nhiệt và mưa từ 1995 bằng số bịa: mức thường của hạt, +1°C, năm nóng phân vị 90 không đổi",
+   "ket_qua": "ĐẠT"
+  },
+  {
+   "dong": 4,
+   "phep": "thay số ngân hàng từ 1995 bằng số bịa: hằng số chuẩn hoá của bản chính không đổi",
+   "ket_qua": "ĐẠT"
+  },
+  {
+   "dong": 5,
+   "phep": "quán tính của nhiệt tính lại chỉ từ nhiệt và bảng hạt (không mở tệp ngân hàng nào) thì ra đúng số đã ghi",
+   "ket_qua": "ĐẠT"
+  },
+  {
+   "dong": 6,
+   "phep": "bảng chính chỉ có 1995–2024",
+   "ket_qua": "ĐẠT"
+  },
+  {
+   "dong": 6,
+   "phep": "bảng số tuyệt đối để trống vay nông nghiệp năm 2025",
+   "ket_qua": "ĐẠT"
+  },
+  {
+   "dong": 6,
+   "phep": "số để chọn độ dài khối không dùng nhiệt 2025",
+   "ket_qua": "ĐẠT"
+  },
+  {
+   "dong": "CT",
+   "phep": "Connecticut loại theo mã gốc của tiền gửi, trước mọi phép chuẩn hoá trọng số",
+   "ket_qua": "ĐẠT"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+ma,ten_chinh_thuc,dung_lam_gi
+CERT,FDIC Certificate #,khoá ngân hàng
+RSSDID,FEDERAL RESERVE ID NUMBER,"mã của Cục Dự trữ Liên bang, để so với bảng cũ"
+STALP,FIPS STATE ALPHA CODE,bang trụ sở
+CNTYNUM,FIPS County Number,số hạt trụ sở trong bang
+BKCLASS,INSTITUTION CLASS,lớp tổ chức
+CB,Community Bank,cờ ngân hàng cộng đồng
+ASSET,Total assets,tổng tài sản
+LNLSGR,LOANS AND LEASES-TOTAL,"tổng dư nợ, TL"
+LNAG,AGRICULTURAL LOANS,vay sản xuất nông nghiệp
+LNREAG,RE AGRICULTURAL,vay bảo đảm bằng đất nông nghiệp
+NCLNLS,TOTAL N/C-LOANS & LEASES,"quá hạn từ 90 ngày + ngừng tính lãi, toàn bộ dư nợ"
+NTLNLS,TOTAL LN&LS NET CHARGE-OFFS,xoá nợ ròng cả năm (cộng dồn đến 31/12)
+EQ,Equity capital,vốn chủ sở hữu
+CHBAL,CASH & DUE FROM DEPOSITORY INST,tiền mặt và tiền gửi tại tổ chức khác
+SC,SECURITIES,chứng khoán
+P9AG,90+ DAYS P/D-AGRICULTURAL LNS,"vay SXNN quá hạn từ 90 ngày, bộ cột thường"
+NAAG,NONACCRUAL-AGRICULTURAL LNS,"vay SXNN ngừng tính lãi, bộ cột thường"
+P9AGSM,90+ DAYS P/D-AG LNS*SMALL BKS,"như P9AG, bộ cột ngân hàng nhỏ"
+NAAGSM,NONACCRUAL-AG LNS*SMALL BKS,"như NAAG, bộ cột ngân hàng nhỏ"
