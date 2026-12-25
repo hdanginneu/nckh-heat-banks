@@ -1,0 +1,77 @@
+{
+ "nam_nen": [
+  1991,
+  1993
+ ],
+ "nam_thoi_tiet": [
+  1981,
+  1994
+ ],
+ "nam_don_vi": [
+  1981,
+  1994
+ ],
+ "nguong_chinh": 29,
+ "don_vi_mua": "100mm",
+ "mua_tru_trung_binh": true,
+ "trong_so_tre": 1,
+ "ct_truoc_chuan_hoa": true,
+ "bien_nen": {
+  "1991": {
+   "quy_mo_nen": {
+    "trung_binh": 0.08345158794872601,
+    "do_lech_chuan": 1.0760396667350398
+   },
+   "thanh_khoan_nen": {
+    "trung_binh": 0.3185888315360644,
+    "do_lech_chuan": 0.11106927703754597
+   },
+   "vi_do": {
+    "trung_binh": 39.458455762065064,
+    "do_lech_chuan": 4.688181463035012
+   },
+   "von_nen": {
+    "trung_binh": 0.0995149819983673,
+    "do_lech_chuan": 0.0258799203306538
+   }
+  },
+  "1997": {
+   "quy_mo_nen": {
+    "trung_binh": 0.38400215530475346,
+    "do_lech_chuan": 1.1258459901999969
+   },
+   "thanh_khoan_nen": {
+    "trung_binh": 0.32195968241058415,
+    "do_lech_chuan": 0.11213474988998808
+   },
+   "vi_do": {
+    "trung_binh": 39.43730684543112,
+    "do_lech_chuan": 4.563672879059882
+   },
+   "von_nen": {
+    "trung_binh": 0.09924572500623759,
+    "do_lech_chuan": 0.025858817059483497
+   }
+  },
+  "2006": {
+   "quy_mo_nen": {
+    "trung_binh": 0.8364593137431077,
+    "do_lech_chuan": 1.1422841079059423
+   },
+   "thanh_khoan_nen": {
+    "trung_binh": 0.31967926456493695,
+    "do_lech_chuan": 0.11099593774948341
+   },
+   "vi_do": {
+    "trung_binh": 39.41339450509322,
+    "do_lech_chuan": 4.514490082858158
+   },
+   "von_nen": {
+    "trung_binh": 0.0991310339086527,
+    "do_lech_chuan": 0.024313888686899137
+   }
+  }
+ },
+ "du_lieu_gia": true,
+ "ghi_chu": "SỐ BỊA, sinh bởi gia_bang30.py"
+}

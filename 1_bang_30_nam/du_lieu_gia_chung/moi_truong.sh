@@ -1,0 +1,12 @@
+# source du_lieu_gia_chung/moi_truong.sh  (chạy được ở bất cứ chỗ nào; tệp ra nằm cạnh thư mục này)
+_G="$(cd "$(dirname "${BASH_SOURCE[0]:-$0}")" && pwd)"
+export R18_GIA="1"
+export R18_THO="$_G/tho"
+export R18_TAM="$_G/../thu_bo_chung/tam"
+export R18_RA="$_G/../thu_bo_chung/ra"
+export R18_NHIET="$_G/nhom/heat_county_year.parquet"
+export R18_MUA="$_G/nhom/ppt_county_year.parquet"
+export R18_TMAX_NGAY="$_G/nhom/tmax"
+export R18_TIGER="$_G/nhom/tl_2024_us_county.zip"
+export R18_PANEL_V3="$_G/nhom/panel_v3.parquet"
+export R18_PANEL_E41="$_G/nhom/panel_e41.parquet"

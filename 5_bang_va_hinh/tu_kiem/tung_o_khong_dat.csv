@@ -1,0 +1,882 @@
+bang,hang,cot,o_trong_docx,tinh_lai_tu_tep_goc,tep_goc,ket_qua,nhan
+T1.A,(cả bảng),số hàng,15,15,đếm,khớp,DỮ LIỆU GIẢ
+T1.A,moi_to_chuc,cả kỳ,4.728,4.728,"1_pheu.csv, cả kỳ",khớp,DỮ LIỆU GIẢ
+T1.A,khong_phai_nhtm,cả kỳ,539,539,"1_pheu.csv, cả kỳ",khớp,DỮ LIỆU GIẢ
+T1.A,nhtm_ngoai_48_bang_va_DC,cả kỳ,30,30,"1_pheu.csv, cả kỳ",khớp,DỮ LIỆU GIẢ
+T1.A,không có báo cáo cuối năm t−1,tên lý do,Loại: không có báo cáo cuối năm t−1,Loại: không có báo cáo cuối năm t−1,tên cột 1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.A,không có báo cáo cuối năm t−1,cả kỳ,47,47,"1_pheu.csv, cả kỳ",khớp,DỮ LIỆU GIẢ
+T1.A,năm t−1 không phải ngân hàng thương mại,tên lý do,Loại: năm t−1 không phải ngân hàng thương mại,Loại: năm t−1 không phải ngân hàng thương mại,tên cột 1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.A,năm t−1 không phải ngân hàng thương mại,cả kỳ,2,2,"1_pheu.csv, cả kỳ",khớp,DỮ LIỆU GIẢ
+T1.A,năm t−1 không phải ngân hàng cộng đồng,tên lý do,Loại: năm t−1 không phải ngân hàng cộng đồng,Loại: năm t−1 không phải ngân hàng cộng đồng,tên cột 1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.A,năm t−1 không phải ngân hàng cộng đồng,cả kỳ,339,339,"1_pheu.csv, cả kỳ",khớp,DỮ LIỆU GIẢ
+T1.A,Connecticut,tên lý do,Loại: Connecticut,Loại: Connecticut,tên cột 1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.A,Connecticut,cả kỳ,44,44,"1_pheu.csv, cả kỳ",khớp,DỮ LIỆU GIẢ
+T1.A,chưa đủ ba báo cáo nền trước năm t−1,tên lý do,Loại: chưa đủ ba báo cáo nền trước năm t−1,Loại: chưa đủ ba báo cáo nền trước năm t−1,tên cột 1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.A,chưa đủ ba báo cáo nền trước năm t−1,cả kỳ,164,164,"1_pheu.csv, cả kỳ",khớp,DỮ LIỆU GIẢ
+T1.A,thiếu biến nền,tên lý do,Loại: thiếu biến nền,Loại: thiếu biến nền,tên cột 1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.A,thiếu biến nền,cả kỳ,30,30,"1_pheu.csv, cả kỳ",khớp,DỮ LIỆU GIẢ
+T1.A,không có tiền gửi chi nhánh ngày 30/6 năm t−1,tên lý do,Loại: không có tiền gửi chi nhánh ngày 30/6 năm t−1,Loại: không có tiền gửi chi nhánh ngày 30/6 năm t−1,tên cột 1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.A,không có tiền gửi chi nhánh ngày 30/6 năm t−1,cả kỳ,1,1,"1_pheu.csv, cả kỳ",khớp,DỮ LIỆU GIẢ
+T1.A,tiền gửi không ghép được với hạt nào có nhiệt và mưa,tên lý do,Loại: tiền gửi không ghép được với hạt nào có nhiệt và mưa,Loại: tiền gửi không ghép được với hạt nào có nhiệt và mưa,tên cột 1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.A,tiền gửi không ghép được với hạt nào có nhiệt và mưa,cả kỳ,30,30,"1_pheu.csv, cả kỳ",khớp,DỮ LIỆU GIẢ
+T1.A,thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1,tên lý do,Loại: thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1,Loại: thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1,tên cột 1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.A,thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1,cả kỳ,4,4,"1_pheu.csv, cả kỳ",khớp,DỮ LIỆU GIẢ
+T1.A,tổng dư nợ không dương ở t hay t−1,tên lý do,Loại: tổng dư nợ không dương ở t hay t−1,Loại: tổng dư nợ không dương ở t hay t−1,tên cột 1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.A,tổng dư nợ không dương ở t hay t−1,cả kỳ,2,2,"1_pheu.csv, cả kỳ",khớp,DỮ LIỆU GIẢ
+T1.A,vao_mau,cả kỳ,3.496,3.496,"1_pheu.csv, cả kỳ",khớp,DỮ LIỆU GIẢ
+T1.A,ngan_hang_vao_mau,cả kỳ,169,169,"1_pheu.csv, cả kỳ",khớp,DỮ LIỆU GIẢ
+T1.B,(cả bảng),số hàng,31,31,đếm,khớp,DỮ LIỆU GIẢ
+T1.B,1995,nam,1995,1995,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1995,moi_to_chuc,170,170,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1995,khong_phai_nhtm,20,20,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1995,nhtm_ngoai_48_bang_va_DC,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1995,không có báo cáo cuối năm t−1,2,2,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1995,năm t−1 không phải ngân hàng thương mại,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1995,năm t−1 không phải ngân hàng cộng đồng,10,10,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1995,Connecticut,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1995,chưa đủ ba báo cáo nền trước năm t−1,7,7,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1995,thiếu biến nền,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1995,không có tiền gửi chi nhánh ngày 30/6 năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1995,tiền gửi không ghép được với hạt nào có nhiệt và mưa,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1995,thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1995,tổng dư nợ không dương ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1995,vao_mau,127,127,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1995,ngan_hang_vao_mau,127,127,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1996,nam,1996,1996,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1996,moi_to_chuc,169,169,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1996,khong_phai_nhtm,20,20,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1996,nhtm_ngoai_48_bang_va_DC,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1996,không có báo cáo cuối năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1996,năm t−1 không phải ngân hàng thương mại,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1996,năm t−1 không phải ngân hàng cộng đồng,10,10,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1996,Connecticut,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1996,chưa đủ ba báo cáo nền trước năm t−1,9,9,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1996,thiếu biến nền,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1996,không có tiền gửi chi nhánh ngày 30/6 năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1996,tiền gửi không ghép được với hạt nào có nhiệt và mưa,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1996,thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1996,tổng dư nợ không dương ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1996,vao_mau,126,126,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1996,ngan_hang_vao_mau,126,126,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1997,nam,1997,1997,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1997,moi_to_chuc,170,170,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1997,khong_phai_nhtm,20,20,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1997,nhtm_ngoai_48_bang_va_DC,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1997,không có báo cáo cuối năm t−1,3,3,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1997,năm t−1 không phải ngân hàng thương mại,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1997,năm t−1 không phải ngân hàng cộng đồng,10,10,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1997,Connecticut,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1997,chưa đủ ba báo cáo nền trước năm t−1,7,7,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1997,thiếu biến nền,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1997,không có tiền gửi chi nhánh ngày 30/6 năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1997,tiền gửi không ghép được với hạt nào có nhiệt và mưa,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1997,thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1997,tổng dư nợ không dương ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1997,vao_mau,126,126,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1997,ngan_hang_vao_mau,126,126,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1998,nam,1998,1998,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1998,moi_to_chuc,174,174,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1998,khong_phai_nhtm,20,20,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1998,nhtm_ngoai_48_bang_va_DC,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1998,không có báo cáo cuối năm t−1,5,5,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1998,năm t−1 không phải ngân hàng thương mại,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1998,năm t−1 không phải ngân hàng cộng đồng,11,11,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1998,Connecticut,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1998,chưa đủ ba báo cáo nền trước năm t−1,5,5,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1998,thiếu biến nền,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1998,không có tiền gửi chi nhánh ngày 30/6 năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1998,tiền gửi không ghép được với hạt nào có nhiệt và mưa,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1998,thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1998,tổng dư nợ không dương ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1998,vao_mau,129,129,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1998,ngan_hang_vao_mau,129,129,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1999,nam,1999,1999,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1999,moi_to_chuc,171,171,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1999,khong_phai_nhtm,20,20,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1999,nhtm_ngoai_48_bang_va_DC,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1999,không có báo cáo cuối năm t−1,2,2,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1999,năm t−1 không phải ngân hàng thương mại,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1999,năm t−1 không phải ngân hàng cộng đồng,12,12,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1999,Connecticut,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1999,chưa đủ ba báo cáo nền trước năm t−1,6,6,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1999,thiếu biến nền,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1999,không có tiền gửi chi nhánh ngày 30/6 năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1999,tiền gửi không ghép được với hạt nào có nhiệt và mưa,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1999,thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1999,tổng dư nợ không dương ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1999,vao_mau,127,127,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,1999,ngan_hang_vao_mau,127,127,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2000,nam,2000,2000,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2000,moi_to_chuc,168,168,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2000,khong_phai_nhtm,19,19,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2000,nhtm_ngoai_48_bang_va_DC,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2000,không có báo cáo cuối năm t−1,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2000,năm t−1 không phải ngân hàng thương mại,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2000,năm t−1 không phải ngân hàng cộng đồng,12,12,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2000,Connecticut,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2000,chưa đủ ba báo cáo nền trước năm t−1,8,8,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2000,thiếu biến nền,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2000,không có tiền gửi chi nhánh ngày 30/6 năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2000,tiền gửi không ghép được với hạt nào có nhiệt và mưa,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2000,thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2000,tổng dư nợ không dương ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2000,vao_mau,124,124,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2000,ngan_hang_vao_mau,124,124,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2001,nam,2001,2001,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2001,moi_to_chuc,166,166,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2001,khong_phai_nhtm,19,19,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2001,nhtm_ngoai_48_bang_va_DC,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2001,không có báo cáo cuối năm t−1,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2001,năm t−1 không phải ngân hàng thương mại,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2001,năm t−1 không phải ngân hàng cộng đồng,11,11,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2001,Connecticut,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2001,chưa đủ ba báo cáo nền trước năm t−1,8,8,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2001,thiếu biến nền,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2001,không có tiền gửi chi nhánh ngày 30/6 năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2001,tiền gửi không ghép được với hạt nào có nhiệt và mưa,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2001,thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2001,tổng dư nợ không dương ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2001,vao_mau,122,122,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2001,ngan_hang_vao_mau,122,122,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2002,nam,2002,2002,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2002,moi_to_chuc,165,165,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2002,khong_phai_nhtm,18,18,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2002,nhtm_ngoai_48_bang_va_DC,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2002,không có báo cáo cuối năm t−1,2,2,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2002,năm t−1 không phải ngân hàng thương mại,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2002,năm t−1 không phải ngân hàng cộng đồng,11,11,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2002,Connecticut,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2002,chưa đủ ba báo cáo nền trước năm t−1,5,5,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2002,thiếu biến nền,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2002,không có tiền gửi chi nhánh ngày 30/6 năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2002,tiền gửi không ghép được với hạt nào có nhiệt và mưa,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2002,thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2002,tổng dư nợ không dương ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2002,vao_mau,124,124,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2002,ngan_hang_vao_mau,124,124,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2003,nam,2003,2003,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2003,moi_to_chuc,162,162,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2003,khong_phai_nhtm,18,18,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2003,nhtm_ngoai_48_bang_va_DC,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2003,không có báo cáo cuối năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2003,năm t−1 không phải ngân hàng thương mại,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2003,năm t−1 không phải ngân hàng cộng đồng,11,11,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2003,Connecticut,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2003,chưa đủ ba báo cáo nền trước năm t−1,5,5,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2003,thiếu biến nền,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2003,không có tiền gửi chi nhánh ngày 30/6 năm t−1,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2003,tiền gửi không ghép được với hạt nào có nhiệt và mưa,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2003,thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2003,tổng dư nợ không dương ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2003,vao_mau,122,122,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2003,ngan_hang_vao_mau,122,122,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2004,nam,2004,2004,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2004,moi_to_chuc,161,161,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2004,khong_phai_nhtm,18,18,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2004,nhtm_ngoai_48_bang_va_DC,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2004,không có báo cáo cuối năm t−1,2,2,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2004,năm t−1 không phải ngân hàng thương mại,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2004,năm t−1 không phải ngân hàng cộng đồng,10,10,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2004,Connecticut,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2004,chưa đủ ba báo cáo nền trước năm t−1,4,4,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2004,thiếu biến nền,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2004,không có tiền gửi chi nhánh ngày 30/6 năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2004,tiền gửi không ghép được với hạt nào có nhiệt và mưa,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2004,thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2004,tổng dư nợ không dương ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2004,vao_mau,122,122,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2004,ngan_hang_vao_mau,122,122,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2005,nam,2005,2005,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2005,moi_to_chuc,159,159,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2005,khong_phai_nhtm,17,17,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2005,nhtm_ngoai_48_bang_va_DC,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2005,không có báo cáo cuối năm t−1,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2005,năm t−1 không phải ngân hàng thương mại,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2005,năm t−1 không phải ngân hàng cộng đồng,10,10,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2005,Connecticut,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2005,chưa đủ ba báo cáo nền trước năm t−1,6,6,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2005,thiếu biến nền,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2005,không có tiền gửi chi nhánh ngày 30/6 năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2005,tiền gửi không ghép được với hạt nào có nhiệt và mưa,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2005,thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2005,tổng dư nợ không dương ở t hay t−1,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2005,vao_mau,120,120,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2005,ngan_hang_vao_mau,120,120,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2006,nam,2006,2006,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2006,moi_to_chuc,160,160,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2006,khong_phai_nhtm,16,16,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2006,nhtm_ngoai_48_bang_va_DC,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2006,không có báo cáo cuối năm t−1,4,4,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2006,năm t−1 không phải ngân hàng thương mại,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2006,năm t−1 không phải ngân hàng cộng đồng,10,10,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2006,Connecticut,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2006,chưa đủ ba báo cáo nền trước năm t−1,5,5,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2006,thiếu biến nền,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2006,không có tiền gửi chi nhánh ngày 30/6 năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2006,tiền gửi không ghép được với hạt nào có nhiệt và mưa,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2006,thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2006,tổng dư nợ không dương ở t hay t−1,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2006,vao_mau,120,120,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2006,ngan_hang_vao_mau,120,120,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2007,nam,2007,2007,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2007,moi_to_chuc,160,160,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2007,khong_phai_nhtm,16,16,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2007,nhtm_ngoai_48_bang_va_DC,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2007,không có báo cáo cuối năm t−1,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2007,năm t−1 không phải ngân hàng thương mại,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2007,năm t−1 không phải ngân hàng cộng đồng,10,10,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2007,Connecticut,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2007,chưa đủ ba báo cáo nền trước năm t−1,8,8,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2007,thiếu biến nền,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2007,không có tiền gửi chi nhánh ngày 30/6 năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2007,tiền gửi không ghép được với hạt nào có nhiệt và mưa,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2007,thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2007,tổng dư nợ không dương ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2007,vao_mau,121,121,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2007,ngan_hang_vao_mau,121,121,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2008,nam,2008,2008,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2008,moi_to_chuc,157,157,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2008,khong_phai_nhtm,15,15,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2008,nhtm_ngoai_48_bang_va_DC,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2008,không có báo cáo cuối năm t−1,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2008,năm t−1 không phải ngân hàng thương mại,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2008,năm t−1 không phải ngân hàng cộng đồng,11,11,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2008,Connecticut,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2008,chưa đủ ba báo cáo nền trước năm t−1,5,5,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2008,thiếu biến nền,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2008,không có tiền gửi chi nhánh ngày 30/6 năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2008,tiền gửi không ghép được với hạt nào có nhiệt và mưa,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2008,thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2008,tổng dư nợ không dương ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2008,vao_mau,121,121,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2008,ngan_hang_vao_mau,121,121,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2009,nam,2009,2009,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2009,moi_to_chuc,158,158,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2009,khong_phai_nhtm,15,15,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2009,nhtm_ngoai_48_bang_va_DC,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2009,không có báo cáo cuối năm t−1,3,3,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2009,năm t−1 không phải ngân hàng thương mại,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2009,năm t−1 không phải ngân hàng cộng đồng,12,12,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2009,Connecticut,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2009,chưa đủ ba báo cáo nền trước năm t−1,5,5,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2009,thiếu biến nền,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2009,không có tiền gửi chi nhánh ngày 30/6 năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2009,tiền gửi không ghép được với hạt nào có nhiệt và mưa,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2009,thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2009,tổng dư nợ không dương ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2009,vao_mau,119,119,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2009,ngan_hang_vao_mau,119,119,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2010,nam,2010,2010,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2010,moi_to_chuc,158,158,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2010,khong_phai_nhtm,15,15,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2010,nhtm_ngoai_48_bang_va_DC,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2010,không có báo cáo cuối năm t−1,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2010,năm t−1 không phải ngân hàng thương mại,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2010,năm t−1 không phải ngân hàng cộng đồng,12,12,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2010,Connecticut,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2010,chưa đủ ba báo cáo nền trước năm t−1,5,5,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2010,thiếu biến nền,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2010,không có tiền gửi chi nhánh ngày 30/6 năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2010,tiền gửi không ghép được với hạt nào có nhiệt và mưa,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2010,thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2010,tổng dư nợ không dương ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2010,vao_mau,121,121,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2010,ngan_hang_vao_mau,121,121,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2011,nam,2011,2011,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2011,moi_to_chuc,159,159,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2011,khong_phai_nhtm,17,17,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2011,nhtm_ngoai_48_bang_va_DC,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2011,không có báo cáo cuối năm t−1,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2011,năm t−1 không phải ngân hàng thương mại,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2011,năm t−1 không phải ngân hàng cộng đồng,12,12,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2011,Connecticut,2,2,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2011,chưa đủ ba báo cáo nền trước năm t−1,6,6,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2011,thiếu biến nền,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2011,không có tiền gửi chi nhánh ngày 30/6 năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2011,tiền gửi không ghép được với hạt nào có nhiệt và mưa,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2011,thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2011,tổng dư nợ không dương ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2011,vao_mau,118,118,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2011,ngan_hang_vao_mau,118,118,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2012,nam,2012,2012,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2012,moi_to_chuc,157,157,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2012,khong_phai_nhtm,17,17,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2012,nhtm_ngoai_48_bang_va_DC,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2012,không có báo cáo cuối năm t−1,3,3,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2012,năm t−1 không phải ngân hàng thương mại,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2012,năm t−1 không phải ngân hàng cộng đồng,12,12,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2012,Connecticut,2,2,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2012,chưa đủ ba báo cáo nền trước năm t−1,4,4,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2012,thiếu biến nền,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2012,không có tiền gửi chi nhánh ngày 30/6 năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2012,tiền gửi không ghép được với hạt nào có nhiệt và mưa,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2012,thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2012,tổng dư nợ không dương ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2012,vao_mau,115,115,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2012,ngan_hang_vao_mau,115,115,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2013,nam,2013,2013,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2013,moi_to_chuc,160,160,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2013,khong_phai_nhtm,17,17,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2013,nhtm_ngoai_48_bang_va_DC,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2013,không có báo cáo cuối năm t−1,5,5,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2013,năm t−1 không phải ngân hàng thương mại,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2013,năm t−1 không phải ngân hàng cộng đồng,12,12,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2013,Connecticut,2,2,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2013,chưa đủ ba báo cáo nền trước năm t−1,5,5,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2013,thiếu biến nền,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2013,không có tiền gửi chi nhánh ngày 30/6 năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2013,tiền gửi không ghép được với hạt nào có nhiệt và mưa,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2013,thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2013,tổng dư nợ không dương ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2013,vao_mau,115,115,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2013,ngan_hang_vao_mau,115,115,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2014,nam,2014,2014,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2014,moi_to_chuc,160,160,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2014,khong_phai_nhtm,17,17,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2014,nhtm_ngoai_48_bang_va_DC,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2014,không có báo cáo cuối năm t−1,2,2,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2014,năm t−1 không phải ngân hàng thương mại,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2014,năm t−1 không phải ngân hàng cộng đồng,13,13,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2014,Connecticut,2,2,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2014,chưa đủ ba báo cáo nền trước năm t−1,7,7,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2014,thiếu biến nền,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2014,không có tiền gửi chi nhánh ngày 30/6 năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2014,tiền gửi không ghép được với hạt nào có nhiệt và mưa,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2014,thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2014,tổng dư nợ không dương ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2014,vao_mau,116,116,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2014,ngan_hang_vao_mau,116,116,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2015,nam,2015,2015,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2015,moi_to_chuc,159,159,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2015,khong_phai_nhtm,17,17,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2015,nhtm_ngoai_48_bang_va_DC,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2015,không có báo cáo cuối năm t−1,4,4,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2015,năm t−1 không phải ngân hàng thương mại,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2015,năm t−1 không phải ngân hàng cộng đồng,12,12,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2015,Connecticut,2,2,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2015,chưa đủ ba báo cáo nền trước năm t−1,9,9,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2015,thiếu biến nền,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2015,không có tiền gửi chi nhánh ngày 30/6 năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2015,tiền gửi không ghép được với hạt nào có nhiệt và mưa,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2015,thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2015,tổng dư nợ không dương ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2015,vao_mau,112,112,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2015,ngan_hang_vao_mau,112,112,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2016,nam,2016,2016,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2016,moi_to_chuc,159,159,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2016,khong_phai_nhtm,18,18,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2016,nhtm_ngoai_48_bang_va_DC,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2016,không có báo cáo cuối năm t−1,2,2,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2016,năm t−1 không phải ngân hàng thương mại,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2016,năm t−1 không phải ngân hàng cộng đồng,13,13,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2016,Connecticut,2,2,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2016,chưa đủ ba báo cáo nền trước năm t−1,10,10,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2016,thiếu biến nền,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2016,không có tiền gửi chi nhánh ngày 30/6 năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2016,tiền gửi không ghép được với hạt nào có nhiệt và mưa,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2016,thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2016,tổng dư nợ không dương ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2016,vao_mau,111,111,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2016,ngan_hang_vao_mau,111,111,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2017,nam,2017,2017,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2017,moi_to_chuc,158,158,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2017,khong_phai_nhtm,18,18,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2017,nhtm_ngoai_48_bang_va_DC,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2017,không có báo cáo cuối năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2017,năm t−1 không phải ngân hàng thương mại,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2017,năm t−1 không phải ngân hàng cộng đồng,13,13,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2017,Connecticut,2,2,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2017,chưa đủ ba báo cáo nền trước năm t−1,8,8,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2017,thiếu biến nền,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2017,không có tiền gửi chi nhánh ngày 30/6 năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2017,tiền gửi không ghép được với hạt nào có nhiệt và mưa,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2017,thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2017,tổng dư nợ không dương ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2017,vao_mau,114,114,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2017,ngan_hang_vao_mau,114,114,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2018,nam,2018,2018,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2018,moi_to_chuc,152,152,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2018,khong_phai_nhtm,18,18,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2018,nhtm_ngoai_48_bang_va_DC,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2018,không có báo cáo cuối năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2018,năm t−1 không phải ngân hàng thương mại,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2018,năm t−1 không phải ngân hàng cộng đồng,13,13,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2018,Connecticut,2,2,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2018,chưa đủ ba báo cáo nền trước năm t−1,6,6,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2018,thiếu biến nền,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2018,không có tiền gửi chi nhánh ngày 30/6 năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2018,tiền gửi không ghép được với hạt nào có nhiệt và mưa,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2018,thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2018,tổng dư nợ không dương ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2018,vao_mau,110,110,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2018,ngan_hang_vao_mau,110,110,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2019,nam,2019,2019,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2019,moi_to_chuc,146,146,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2019,khong_phai_nhtm,20,20,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2019,nhtm_ngoai_48_bang_va_DC,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2019,không có báo cáo cuối năm t−1,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2019,năm t−1 không phải ngân hàng thương mại,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2019,năm t−1 không phải ngân hàng cộng đồng,11,11,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2019,Connecticut,2,2,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2019,chưa đủ ba báo cáo nền trước năm t−1,3,3,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2019,thiếu biến nền,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2019,không có tiền gửi chi nhánh ngày 30/6 năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2019,tiền gửi không ghép được với hạt nào có nhiệt và mưa,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2019,thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2019,tổng dư nợ không dương ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2019,vao_mau,106,106,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2019,ngan_hang_vao_mau,106,106,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2020,nam,2020,2020,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2020,moi_to_chuc,143,143,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2020,khong_phai_nhtm,19,19,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2020,nhtm_ngoai_48_bang_va_DC,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2020,không có báo cáo cuối năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2020,năm t−1 không phải ngân hàng thương mại,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2020,năm t−1 không phải ngân hàng cộng đồng,11,11,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2020,Connecticut,2,2,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2020,chưa đủ ba báo cáo nền trước năm t−1,2,2,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2020,thiếu biến nền,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2020,không có tiền gửi chi nhánh ngày 30/6 năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2020,tiền gửi không ghép được với hạt nào có nhiệt và mưa,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2020,thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2020,tổng dư nợ không dương ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2020,vao_mau,106,106,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2020,ngan_hang_vao_mau,106,106,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2021,nam,2021,2021,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2021,moi_to_chuc,141,141,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2021,khong_phai_nhtm,19,19,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2021,nhtm_ngoai_48_bang_va_DC,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2021,không có báo cáo cuối năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2021,năm t−1 không phải ngân hàng thương mại,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2021,năm t−1 không phải ngân hàng cộng đồng,11,11,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2021,Connecticut,2,2,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2021,chưa đủ ba báo cáo nền trước năm t−1,2,2,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2021,thiếu biến nền,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2021,không có tiền gửi chi nhánh ngày 30/6 năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2021,tiền gửi không ghép được với hạt nào có nhiệt và mưa,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2021,thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2021,tổng dư nợ không dương ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2021,vao_mau,104,104,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2021,ngan_hang_vao_mau,104,104,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2022,nam,2022,2022,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2022,moi_to_chuc,138,138,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2022,khong_phai_nhtm,19,19,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2022,nhtm_ngoai_48_bang_va_DC,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2022,không có báo cáo cuối năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2022,năm t−1 không phải ngân hàng thương mại,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2022,năm t−1 không phải ngân hàng cộng đồng,11,11,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2022,Connecticut,2,2,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2022,chưa đủ ba báo cáo nền trước năm t−1,2,2,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2022,thiếu biến nền,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2022,không có tiền gửi chi nhánh ngày 30/6 năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2022,tiền gửi không ghép được với hạt nào có nhiệt và mưa,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2022,thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2022,tổng dư nợ không dương ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2022,vao_mau,101,101,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2022,ngan_hang_vao_mau,101,101,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2023,nam,2023,2023,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2023,moi_to_chuc,137,137,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2023,khong_phai_nhtm,19,19,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2023,nhtm_ngoai_48_bang_va_DC,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2023,không có báo cáo cuối năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2023,năm t−1 không phải ngân hàng thương mại,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2023,năm t−1 không phải ngân hàng cộng đồng,11,11,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2023,Connecticut,2,2,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2023,chưa đủ ba báo cáo nền trước năm t−1,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2023,thiếu biến nền,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2023,không có tiền gửi chi nhánh ngày 30/6 năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2023,tiền gửi không ghép được với hạt nào có nhiệt và mưa,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2023,thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2023,tổng dư nợ không dương ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2023,vao_mau,101,101,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2023,ngan_hang_vao_mau,101,101,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2024,nam,2024,2024,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2024,moi_to_chuc,131,131,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2024,khong_phai_nhtm,18,18,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2024,nhtm_ngoai_48_bang_va_DC,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2024,không có báo cáo cuối năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2024,năm t−1 không phải ngân hàng thương mại,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2024,năm t−1 không phải ngân hàng cộng đồng,11,11,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2024,Connecticut,2,2,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2024,chưa đủ ba báo cáo nền trước năm t−1,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2024,thiếu biến nền,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2024,không có tiền gửi chi nhánh ngày 30/6 năm t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2024,tiền gửi không ghép được với hạt nào có nhiệt và mưa,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2024,thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2024,tổng dư nợ không dương ở t hay t−1,0,0,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2024,vao_mau,96,96,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,2024,ngan_hang_vao_mau,96,96,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,cả kỳ,nam,Cả kỳ,Cả kỳ,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,cả kỳ,moi_to_chuc,4.728,4.728,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,cả kỳ,khong_phai_nhtm,539,539,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,cả kỳ,nhtm_ngoai_48_bang_va_DC,30,30,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,cả kỳ,không có báo cáo cuối năm t−1,47,47,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,cả kỳ,năm t−1 không phải ngân hàng thương mại,2,2,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,cả kỳ,năm t−1 không phải ngân hàng cộng đồng,339,339,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,cả kỳ,Connecticut,44,44,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,cả kỳ,chưa đủ ba báo cáo nền trước năm t−1,164,164,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,cả kỳ,thiếu biến nền,30,30,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,cả kỳ,không có tiền gửi chi nhánh ngày 30/6 năm t−1,1,1,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,cả kỳ,tiền gửi không ghép được với hạt nào có nhiệt và mưa,30,30,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,cả kỳ,thiếu vay nông nghiệp hoặc tổng dư nợ ở t hay t−1,4,4,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,cả kỳ,tổng dư nợ không dương ở t hay t−1,2,2,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,cả kỳ,vao_mau,3.496,3.496,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T1.B,cả kỳ,ngan_hang_vao_mau,169,169,1_pheu.csv,khớp,DỮ LIỆU GIẢ
+T2,(cả bảng),số hàng,2,2,đếm,khớp,DỮ LIỆU GIẢ
+T2,ngo,cay,Ngô,Ngô,T7_nang_suat.csv,khớp,DỮ LIỆU GIẢ
+T2,ngo,vùng×năm beta_1C,"−0,017","−0,017",T7_nang_suat.csv,khớp,DỮ LIỆU GIẢ
+T2,ngo,vùng×năm p_khoi,"0,053","0,053",T7_nang_suat.csv,khớp,DỮ LIỆU GIẢ
+T2,ngo,vùng×năm so_dong,7.300,7.300,T7_nang_suat.csv,khớp,DỮ LIỆU GIẢ
+T2,ngo,bang×năm beta_1C,"−0,022","−0,022",T7_nang_suat.csv,khớp,DỮ LIỆU GIẢ
+T2,ngo,bang×năm p_khoi,"0,012","0,012",T7_nang_suat.csv,khớp,DỮ LIỆU GIẢ
+T2,ngo,bang×năm so_dong,8.400,8.400,T7_nang_suat.csv,khớp,DỮ LIỆU GIẢ
+T2,dau,cay,Đậu tương,Đậu tương,T7_nang_suat.csv,khớp,DỮ LIỆU GIẢ
+T2,dau,vùng×năm beta_1C,"−0,046","−0,046",T7_nang_suat.csv,khớp,DỮ LIỆU GIẢ
+T2,dau,vùng×năm p_khoi,"0,029","0,029",T7_nang_suat.csv,khớp,DỮ LIỆU GIẢ
+T2,dau,vùng×năm so_dong,6.400,6.400,T7_nang_suat.csv,khớp,DỮ LIỆU GIẢ
+T2,dau,bang×năm beta_1C,"−0,016","−0,016",T7_nang_suat.csv,khớp,DỮ LIỆU GIẢ
+T2,dau,bang×năm p_khoi,"0,044","0,044",T7_nang_suat.csv,khớp,DỮ LIỆU GIẢ
+T2,dau,bang×năm so_dong,8.900,8.900,T7_nang_suat.csv,khớp,DỮ LIỆU GIẢ
+T3,(cả bảng),số hàng,10,10,đếm,khớp,DỮ LIỆU GIẢ
+T3,Tỷ trọng vay,"A hệ số, khoảng, p","−0,132 | [−0,181; −0,085] | p = 0,001","−0,132 | [−0,181; −0,085] | p = 0,001",p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T3,Tỷ trọng vay,A số dòng; ngân hàng,6.229; 296,6.229; 296,p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T3,Tỷ trọng vay,"C hệ số, khoảng, p","−0,105 | [−0,169; −0,035] | p = 0,014","−0,105 | [−0,169; −0,035] | p = 0,014",p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T3,Tỷ trọng vay,C số dòng; ngân hàng,5.528; 262,5.528; 262,p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T3,Log tỷ số vay,"A hệ số, khoảng, p","−0,505 | [−0,809; −0,201] | p = 0,021","−0,505 | [−0,809; −0,201] | p = 0,021",p6_log_ty_so.csv,khớp,DỮ LIỆU GIẢ
+T3,Log tỷ số vay,A số dòng; ngân hàng,5.078; 246,5.078; 246,p6_log_ty_so.csv,khớp,DỮ LIỆU GIẢ
+T3,Log tỷ số vay,"C hệ số, khoảng, p","−0,407 | [−0,853; 0,081] | p = 0,171","−0,407 | [−0,853; 0,081] | p = 0,171",p6_log_ty_so.csv,khớp,DỮ LIỆU GIẢ
+T3,Log tỷ số vay,C số dòng; ngân hàng,4.474; 217,4.474; 217,p6_log_ty_so.csv,khớp,DỮ LIỆU GIẢ
+T3,Vùng × năm × FarmShare: tỷ,"A hệ số, khoảng, p","−0,134 | [−0,216; −0,051] | p = 0,011","−0,134 | [−0,216; −0,051] | p = 0,011",p7_vung_nam_farmshare.csv,khớp,DỮ LIỆU GIẢ
+T3,Vùng × năm × FarmShare: tỷ,A số dòng; ngân hàng,6.229; 296,6.229; 296,p7_vung_nam_farmshare.csv,khớp,DỮ LIỆU GIẢ
+T3,Vùng × năm × FarmShare: tỷ,"C hệ số, khoảng, p","−0,149 | [−0,256; −0,043] | p = 0,029","−0,149 | [−0,256; −0,043] | p = 0,029",p7_vung_nam_farmshare.csv,khớp,DỮ LIỆU GIẢ
+T3,Vùng × năm × FarmShare: tỷ,C số dòng; ngân hàng,5.528; 262,5.528; 262,p7_vung_nam_farmshare.csv,khớp,DỮ LIỆU GIẢ
+T3,Vùng × năm × FarmShare: log,"A hệ số, khoảng, p","−0,844 | [−1,580; −0,056] | p = 0,086","−0,844 | [−1,580; −0,056] | p = 0,086",p7_vung_nam_farmshare.csv,khớp,DỮ LIỆU GIẢ
+T3,Vùng × năm × FarmShare: log,A số dòng; ngân hàng,5.078; 246,5.078; 246,p7_vung_nam_farmshare.csv,khớp,DỮ LIỆU GIẢ
+T3,Vùng × năm × FarmShare: log,"C hệ số, khoảng, p","−1,093 | [−1,970; −0,118] | p = 0,071","−1,093 | [−1,970; −0,118] | p = 0,071",p7_vung_nam_farmshare.csv,khớp,DỮ LIỆU GIẢ
+T3,Vùng × năm × FarmShare: log,C số dòng; ngân hàng,4.474; 217,4.474; 217,p7_vung_nam_farmshare.csv,khớp,DỮ LIỆU GIẢ
+T3,báo nhầm khối 5,A,"6,0%–16,0%","6,0%–16,0%",chon_khoi.json,khớp,DỮ LIỆU GIẢ
+T3,báo nhầm khối 5,C,"6,0%–16,0%","6,0%–16,0%",chon_khoi.json,khớp,DỮ LIỆU GIẢ
+T4,(cả bảng),số hàng,27,27,đếm,khớp,DỮ LIỆU GIẢ
+T4,"Mẫu 30 năm, nền chính",A hệ số,"−0,132","−0,132",p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T4,"Mẫu 30 năm, nền chính",A khoảng,"[−0,181; −0,085]","[−0,181; −0,085]",p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T4,"Mẫu 30 năm, nền chính",A p,"0,001","0,001",p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T4,"Mẫu 30 năm, nền chính",A số dòng,6.229,6.229,p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T4,"Mẫu 30 năm, nền chính",C hệ số,"−0,105","−0,105",p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T4,"Mẫu 30 năm, nền chính",C khoảng,"[−0,169; −0,035]","[−0,169; −0,035]",p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T4,"Mẫu 30 năm, nền chính",C p,"0,014","0,014",p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T4,"Mẫu 30 năm, nền chính",C số dòng,5.528,5.528,p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T4,Nửa đầu 1995–2009,A hệ số,"−0,160","−0,160",p8_hai_nua.csv,khớp,DỮ LIỆU GIẢ
+T4,Nửa đầu 1995–2009,A khoảng,–,–,p8_hai_nua.csv,khớp,DỮ LIỆU GIẢ
+T4,Nửa đầu 1995–2009,A p,–,–,p8_hai_nua.csv,khớp,DỮ LIỆU GIẢ
+T4,Nửa đầu 1995–2009,A số dòng,2.919,2.919,p8_hai_nua.csv,khớp,DỮ LIỆU GIẢ
+T4,Nửa đầu 1995–2009,C hệ số,"−0,143","−0,143",p8_hai_nua.csv,khớp,DỮ LIỆU GIẢ
+T4,Nửa đầu 1995–2009,C khoảng,–,–,p8_hai_nua.csv,khớp,DỮ LIỆU GIẢ
+T4,Nửa đầu 1995–2009,C p,–,–,p8_hai_nua.csv,khớp,DỮ LIỆU GIẢ
+T4,Nửa đầu 1995–2009,C số dòng,2.586,2.586,p8_hai_nua.csv,khớp,DỮ LIỆU GIẢ
+T4,Nửa sau 2010–2024,A hệ số,"−0,128","−0,128",p8_hai_nua.csv,khớp,DỮ LIỆU GIẢ
+T4,Nửa sau 2010–2024,A khoảng,–,–,p8_hai_nua.csv,khớp,DỮ LIỆU GIẢ
+T4,Nửa sau 2010–2024,A p,–,–,p8_hai_nua.csv,khớp,DỮ LIỆU GIẢ
+T4,Nửa sau 2010–2024,A số dòng,2.769,2.769,p8_hai_nua.csv,khớp,DỮ LIỆU GIẢ
+T4,Nửa sau 2010–2024,C hệ số,"−0,106","−0,106",p8_hai_nua.csv,khớp,DỮ LIỆU GIẢ
+T4,Nửa sau 2010–2024,C khoảng,–,–,p8_hai_nua.csv,khớp,DỮ LIỆU GIẢ
+T4,Nửa sau 2010–2024,C p,–,–,p8_hai_nua.csv,khớp,DỮ LIỆU GIẢ
+T4,Nửa sau 2010–2024,C số dòng,2.447,2.447,p8_hai_nua.csv,khớp,DỮ LIỆU GIẢ
+T4,"Mức chênh, nửa sau trừ nửa đầu",A hệ số,"0,032","0,032",p8_hai_nua.csv,khớp,DỮ LIỆU GIẢ
+T4,"Mức chênh, nửa sau trừ nửa đầu",A khoảng,–,–,p8_hai_nua.csv,khớp,DỮ LIỆU GIẢ
+T4,"Mức chênh, nửa sau trừ nửa đầu",A p,"0,732","0,732",p8_hai_nua.csv,khớp,DỮ LIỆU GIẢ
+T4,"Mức chênh, nửa sau trừ nửa đầu",A số dòng,–,–,p8_hai_nua.csv,khớp,DỮ LIỆU GIẢ
+T4,"Mức chênh, nửa sau trừ nửa đầu",C hệ số,"0,037","0,037",p8_hai_nua.csv,khớp,DỮ LIỆU GIẢ
+T4,"Mức chênh, nửa sau trừ nửa đầu",C khoảng,–,–,p8_hai_nua.csv,khớp,DỮ LIỆU GIẢ
+T4,"Mức chênh, nửa sau trừ nửa đầu",C p,"0,726","0,726",p8_hai_nua.csv,khớp,DỮ LIỆU GIẢ
+T4,"Mức chênh, nửa sau trừ nửa đầu",C số dòng,–,–,p8_hai_nua.csv,khớp,DỮ LIỆU GIẢ
+T4,Bang × năm thay cho vùng × năm,A hệ số,"−0,138","−0,138",p4_bang_nam.csv,khớp,DỮ LIỆU GIẢ
+T4,Bang × năm thay cho vùng × năm,A khoảng,"[−0,189; −0,089]","[−0,189; −0,089]",p4_bang_nam.csv,khớp,DỮ LIỆU GIẢ
+T4,Bang × năm thay cho vùng × năm,A p,"0,001","0,001",p4_bang_nam.csv,khớp,DỮ LIỆU GIẢ
+T4,Bang × năm thay cho vùng × năm,A số dòng,6.229,6.229,p4_bang_nam.csv,khớp,DỮ LIỆU GIẢ
+T4,Bang × năm thay cho vùng × năm,C hệ số,"−0,119","−0,119",p4_bang_nam.csv,khớp,DỮ LIỆU GIẢ
+T4,Bang × năm thay cho vùng × năm,C khoảng,"[−0,183; −0,054]","[−0,183; −0,054]",p4_bang_nam.csv,khớp,DỮ LIỆU GIẢ
+T4,Bang × năm thay cho vùng × năm,C p,"0,006","0,006",p4_bang_nam.csv,khớp,DỮ LIỆU GIẢ
+T4,Bang × năm thay cho vùng × năm,C số dòng,5.528,5.528,p4_bang_nam.csv,khớp,DỮ LIỆU GIẢ
+T4,Thêm xu hướng thẳng từng bang,A hệ số,"−0,119","−0,119",p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T4,Thêm xu hướng thẳng từng bang,A khoảng,"[−0,170; −0,069]","[−0,170; −0,069]",p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T4,Thêm xu hướng thẳng từng bang,A p,"0,003","0,003",p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T4,Thêm xu hướng thẳng từng bang,A số dòng,6.229,6.229,p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T4,Thêm xu hướng thẳng từng bang,C hệ số,"−0,096","−0,096",p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T4,Thêm xu hướng thẳng từng bang,C khoảng,"[−0,161; −0,026]","[−0,161; −0,026]",p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T4,Thêm xu hướng thẳng từng bang,C p,"0,026","0,026",p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T4,Thêm xu hướng thẳng từng bang,C số dòng,5.528,5.528,p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T4,"Nền chính, cùng dòng (t − 4 đến t − 2)",A hệ số,"−0,136","−0,136",p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Nền chính, cùng dòng (t − 4 đến t − 2)",A khoảng,"[−0,186; −0,089]","[−0,186; −0,089]",p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Nền chính, cùng dòng (t − 4 đến t − 2)",A p,"0,001","0,001",p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Nền chính, cùng dòng (t − 4 đến t − 2)",A số dòng,6.164,6.164,p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Nền chính, cùng dòng (t − 4 đến t − 2)",C hệ số,"−0,107","−0,107",p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Nền chính, cùng dòng (t − 4 đến t − 2)",C khoảng,"[−0,170; −0,037]","[−0,170; −0,037]",p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Nền chính, cùng dòng (t − 4 đến t − 2)",C p,"0,014","0,014",p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Nền chính, cùng dòng (t − 4 đến t − 2)",C số dòng,5.476,5.476,p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,Nền trung bình t − 4 đến t − 2,A hệ số,"−0,126","−0,126",p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,Nền trung bình t − 4 đến t − 2,A khoảng,"[−0,170; −0,083]","[−0,170; −0,083]",p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,Nền trung bình t − 4 đến t − 2,A p,"0,001","0,001",p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,Nền trung bình t − 4 đến t − 2,A số dòng,6.164,6.164,p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,Nền trung bình t − 4 đến t − 2,C hệ số,"−0,100","−0,100",p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,Nền trung bình t − 4 đến t − 2,C khoảng,"[−0,170; −0,017]","[−0,170; −0,017]",p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,Nền trung bình t − 4 đến t − 2,C p,"0,042","0,042",p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,Nền trung bình t − 4 đến t − 2,C số dòng,5.476,5.476,p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Nền chính, cùng dòng (1992–1994)",A hệ số,"−0,132","−0,132",p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Nền chính, cùng dòng (1992–1994)",A khoảng,"[−0,181; −0,085]","[−0,181; −0,085]",p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Nền chính, cùng dòng (1992–1994)",A p,"0,001","0,001",p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Nền chính, cùng dòng (1992–1994)",A số dòng,6.229,6.229,p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Nền chính, cùng dòng (1992–1994)",C hệ số,"−0,105","−0,105",p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Nền chính, cùng dòng (1992–1994)",C khoảng,"[−0,169; −0,035]","[−0,169; −0,035]",p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Nền chính, cùng dòng (1992–1994)",C p,"0,014","0,014",p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Nền chính, cùng dòng (1992–1994)",C số dòng,5.528,5.528,p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,Nền 1992–1994,A hệ số,"−0,128","−0,128",p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,Nền 1992–1994,A khoảng,"[−0,179; −0,081]","[−0,179; −0,081]",p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,Nền 1992–1994,A p,"0,001","0,001",p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,Nền 1992–1994,A số dòng,6.229,6.229,p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,Nền 1992–1994,C hệ số,"−0,101","−0,101",p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,Nền 1992–1994,C khoảng,"[−0,163; −0,030]","[−0,163; −0,030]",p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,Nền 1992–1994,C p,"0,014","0,014",p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,Nền 1992–1994,C số dòng,5.528,5.528,p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Nền chính, cùng dòng (1992–1994); bỏ năm 1995",A hệ số,"−0,135","−0,135",p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Nền chính, cùng dòng (1992–1994); bỏ năm 1995",A khoảng,"[−0,187; −0,089]","[−0,187; −0,089]",p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Nền chính, cùng dòng (1992–1994); bỏ năm 1995",A p,"0,001","0,001",p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Nền chính, cùng dòng (1992–1994); bỏ năm 1995",A số dòng,6.011,6.011,p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Nền chính, cùng dòng (1992–1994); bỏ năm 1995",C hệ số,"−0,104","−0,104",p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Nền chính, cùng dòng (1992–1994); bỏ năm 1995",C khoảng,"[−0,168; −0,035]","[−0,168; −0,035]",p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Nền chính, cùng dòng (1992–1994); bỏ năm 1995",C p,"0,014","0,014",p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Nền chính, cùng dòng (1992–1994); bỏ năm 1995",C số dòng,5.331,5.331,p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,Nền 1992–1994; bỏ năm 1995,A hệ số,"−0,131","−0,131",p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,Nền 1992–1994; bỏ năm 1995,A khoảng,"[−0,184; −0,085]","[−0,184; −0,085]",p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,Nền 1992–1994; bỏ năm 1995,A p,"0,001","0,001",p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,Nền 1992–1994; bỏ năm 1995,A số dòng,6.011,6.011,p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,Nền 1992–1994; bỏ năm 1995,C hệ số,"−0,099","−0,099",p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,Nền 1992–1994; bỏ năm 1995,C khoảng,"[−0,163; −0,032]","[−0,163; −0,032]",p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,Nền 1992–1994; bỏ năm 1995,C p,"0,015","0,015",p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,Nền 1992–1994; bỏ năm 1995,C số dòng,5.331,5.331,p2_nen_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,2010–2024: nền chính,A hệ số,"−0,103","−0,103",p8_nen_do_lai.csv,khớp,DỮ LIỆU GIẢ
+T4,2010–2024: nền chính,A khoảng,–,–,p8_nen_do_lai.csv,khớp,DỮ LIỆU GIẢ
+T4,2010–2024: nền chính,A p,–,–,p8_nen_do_lai.csv,khớp,DỮ LIỆU GIẢ
+T4,2010–2024: nền chính,A số dòng,2.899,2.899,p8_nen_do_lai.csv,khớp,DỮ LIỆU GIẢ
+T4,2010–2024: nền chính,C hệ số,"−0,082","−0,082",p8_nen_do_lai.csv,khớp,DỮ LIỆU GIẢ
+T4,2010–2024: nền chính,C khoảng,–,–,p8_nen_do_lai.csv,khớp,DỮ LIỆU GIẢ
+T4,2010–2024: nền chính,C p,–,–,p8_nen_do_lai.csv,khớp,DỮ LIỆU GIẢ
+T4,2010–2024: nền chính,C số dòng,2.552,2.552,p8_nen_do_lai.csv,khớp,DỮ LIỆU GIẢ
+T4,2010–2024: nền 2006–2008,A hệ số,"−0,089","−0,089",p8_nen_do_lai.csv,khớp,DỮ LIỆU GIẢ
+T4,2010–2024: nền 2006–2008,A khoảng,–,–,p8_nen_do_lai.csv,khớp,DỮ LIỆU GIẢ
+T4,2010–2024: nền 2006–2008,A p,–,–,p8_nen_do_lai.csv,khớp,DỮ LIỆU GIẢ
+T4,2010–2024: nền 2006–2008,A số dòng,2.899,2.899,p8_nen_do_lai.csv,khớp,DỮ LIỆU GIẢ
+T4,2010–2024: nền 2006–2008,C hệ số,"−0,026","−0,026",p8_nen_do_lai.csv,khớp,DỮ LIỆU GIẢ
+T4,2010–2024: nền 2006–2008,C khoảng,–,–,p8_nen_do_lai.csv,khớp,DỮ LIỆU GIẢ
+T4,2010–2024: nền 2006–2008,C p,–,–,p8_nen_do_lai.csv,khớp,DỮ LIỆU GIẢ
+T4,2010–2024: nền 2006–2008,C số dòng,2.552,2.552,p8_nen_do_lai.csv,khớp,DỮ LIỆU GIẢ
+T4,2001–2024: nền chính,A hệ số,"−0,123","−0,123",p8_nen_do_lai.csv,khớp,DỮ LIỆU GIẢ
+T4,2001–2024: nền chính,A khoảng,–,–,p8_nen_do_lai.csv,khớp,DỮ LIỆU GIẢ
+T4,2001–2024: nền chính,A p,–,–,p8_nen_do_lai.csv,khớp,DỮ LIỆU GIẢ
+T4,2001–2024: nền chính,A số dòng,4.897,4.897,p8_nen_do_lai.csv,khớp,DỮ LIỆU GIẢ
+T4,2001–2024: nền chính,C hệ số,"−0,105","−0,105",p8_nen_do_lai.csv,khớp,DỮ LIỆU GIẢ
+T4,2001–2024: nền chính,C khoảng,–,–,p8_nen_do_lai.csv,khớp,DỮ LIỆU GIẢ
+T4,2001–2024: nền chính,C p,–,–,p8_nen_do_lai.csv,khớp,DỮ LIỆU GIẢ
+T4,2001–2024: nền chính,C số dòng,4.326,4.326,p8_nen_do_lai.csv,khớp,DỮ LIỆU GIẢ
+T4,2001–2024: nền 1997–1999,A hệ số,"−0,129","−0,129",p8_nen_do_lai.csv,khớp,DỮ LIỆU GIẢ
+T4,2001–2024: nền 1997–1999,A khoảng,–,–,p8_nen_do_lai.csv,khớp,DỮ LIỆU GIẢ
+T4,2001–2024: nền 1997–1999,A p,–,–,p8_nen_do_lai.csv,khớp,DỮ LIỆU GIẢ
+T4,2001–2024: nền 1997–1999,A số dòng,4.897,4.897,p8_nen_do_lai.csv,khớp,DỮ LIỆU GIẢ
+T4,2001–2024: nền 1997–1999,C hệ số,"−0,107","−0,107",p8_nen_do_lai.csv,khớp,DỮ LIỆU GIẢ
+T4,2001–2024: nền 1997–1999,C khoảng,–,–,p8_nen_do_lai.csv,khớp,DỮ LIỆU GIẢ
+T4,2001–2024: nền 1997–1999,C p,–,–,p8_nen_do_lai.csv,khớp,DỮ LIỆU GIẢ
+T4,2001–2024: nền 1997–1999,C số dòng,4.326,4.326,p8_nen_do_lai.csv,khớp,DỮ LIỆU GIẢ
+T4,"Thước tự học, theo đơn vị của r12",A hệ số,"−0,110","−0,110",dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,"Thước tự học, theo đơn vị của r12",A khoảng,"[−0,151; −0,071]","[−0,151; −0,071]",dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,"Thước tự học, theo đơn vị của r12",A p,"0,001","0,001",dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,"Thước tự học, theo đơn vị của r12",A số dòng,6.229,6.229,dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,"Thước tự học, theo đơn vị của r12",C hệ số,"−0,088","−0,088",dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,"Thước tự học, theo đơn vị của r12",C khoảng,"[−0,141; −0,030]","[−0,141; −0,030]",dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,"Thước tự học, theo đơn vị của r12",C p,"0,014","0,014",dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,"Thước tự học, theo đơn vị của r12",C số dòng,5.528,5.528,dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,"Thước 29°C, cùng dòng, cùng đơn vị đó",A hệ số,"−0,110","−0,110",dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,"Thước 29°C, cùng dòng, cùng đơn vị đó",A khoảng,–,–,dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,"Thước 29°C, cùng dòng, cùng đơn vị đó",A p,–,–,dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,"Thước 29°C, cùng dòng, cùng đơn vị đó",A số dòng,6.229,6.229,dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,"Thước 29°C, cùng dòng, cùng đơn vị đó",C hệ số,"−0,088","−0,088",dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,"Thước 29°C, cùng dòng, cùng đơn vị đó",C khoảng,–,–,dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,"Thước 29°C, cùng dòng, cùng đơn vị đó",C p,–,–,dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,"Thước 29°C, cùng dòng, cùng đơn vị đó",C số dòng,5.528,5.528,dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,Trừ trung bình 1995–2024,A hệ số,"−0,132","−0,132",dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,Trừ trung bình 1995–2024,A khoảng,"[−0,181; −0,085]","[−0,181; −0,085]",dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,Trừ trung bình 1995–2024,A p,"0,001","0,001",dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,Trừ trung bình 1995–2024,A số dòng,6.229,6.229,dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,Trừ trung bình 1995–2024,C hệ số,"−0,105","−0,105",dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,Trừ trung bình 1995–2024,C khoảng,"[−0,169; −0,035]","[−0,169; −0,035]",dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,Trừ trung bình 1995–2024,C p,"0,014","0,014",dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,Trừ trung bình 1995–2024,C số dòng,5.528,5.528,dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,Thêm ba biến của năm t − 1,A hệ số,"−0,134","−0,134",dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,Thêm ba biến của năm t − 1,A khoảng,"[−0,183; −0,087]","[−0,183; −0,087]",dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,Thêm ba biến của năm t − 1,A p,"0,001","0,001",dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,Thêm ba biến của năm t − 1,A số dòng,6.229,6.229,dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,Thêm ba biến của năm t − 1,C hệ số,"−0,108","−0,108",dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,Thêm ba biến của năm t − 1,C khoảng,"[−0,172; −0,038]","[−0,172; −0,038]",dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,Thêm ba biến của năm t − 1,C p,"0,013","0,013",dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,Thêm ba biến của năm t − 1,C số dòng,5.528,5.528,dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,Mưa chia cho độ lệch chuẩn,A hệ số,"−0,132","−0,132",dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,Mưa chia cho độ lệch chuẩn,A khoảng,"[−0,181; −0,085]","[−0,181; −0,085]",dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,Mưa chia cho độ lệch chuẩn,A p,"0,001","0,001",dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,Mưa chia cho độ lệch chuẩn,A số dòng,6.229,6.229,dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,Mưa chia cho độ lệch chuẩn,C hệ số,"−0,105","−0,105",dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,Mưa chia cho độ lệch chuẩn,C khoảng,"[−0,168; −0,034]","[−0,168; −0,034]",dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,Mưa chia cho độ lệch chuẩn,C p,"0,014","0,014",dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,Mưa chia cho độ lệch chuẩn,C số dòng,5.528,5.528,dc_doi_chung.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, chia đều phần gộp; cùng dòng",A hệ số,–,–,dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, chia đều phần gộp; cùng dòng",A khoảng,–,–,dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, chia đều phần gộp; cùng dòng",A p,–,–,dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, chia đều phần gộp; cùng dòng",A số dòng,–,–,dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, chia đều phần gộp; cùng dòng",C hệ số,"−0,105","−0,105",dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, chia đều phần gộp; cùng dòng",C khoảng,"[−0,169; −0,035]","[−0,169; −0,035]",dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, chia đều phần gộp; cùng dòng",C p,"0,014","0,014",dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, chia đều phần gộp; cùng dòng",C số dòng,5.528,5.528,dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, chia đều phần gộp; mẫu riêng",A hệ số,–,–,dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, chia đều phần gộp; mẫu riêng",A khoảng,–,–,dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, chia đều phần gộp; mẫu riêng",A p,–,–,dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, chia đều phần gộp; mẫu riêng",A số dòng,–,–,dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, chia đều phần gộp; mẫu riêng",C hệ số,"−0,117","−0,117",dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, chia đều phần gộp; mẫu riêng",C khoảng,"[−0,170; −0,066]","[−0,170; −0,066]",dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, chia đều phần gộp; mẫu riêng",C p,"0,001","0,001",dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, chia đều phần gộp; mẫu riêng",C số dòng,6.229,6.229,dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, đầu thấp; cùng dòng",A hệ số,–,–,dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, đầu thấp; cùng dòng",A khoảng,–,–,dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, đầu thấp; cùng dòng",A p,–,–,dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, đầu thấp; cùng dòng",A số dòng,–,–,dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, đầu thấp; cùng dòng",C hệ số,"−0,105","−0,105",dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, đầu thấp; cùng dòng",C khoảng,"[−0,169; −0,035]","[−0,169; −0,035]",dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, đầu thấp; cùng dòng",C p,"0,014","0,014",dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, đầu thấp; cùng dòng",C số dòng,5.528,5.528,dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, đầu thấp; mẫu riêng",A hệ số,–,–,dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, đầu thấp; mẫu riêng",A khoảng,–,–,dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, đầu thấp; mẫu riêng",A p,–,–,dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, đầu thấp; mẫu riêng",A số dòng,–,–,dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, đầu thấp; mẫu riêng",C hệ số,"−0,105","−0,105",dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, đầu thấp; mẫu riêng",C khoảng,"[−0,169; −0,035]","[−0,169; −0,035]",dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, đầu thấp; mẫu riêng",C p,"0,014","0,014",dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, đầu thấp; mẫu riêng",C số dòng,5.528,5.528,dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, đầu cao; cùng dòng",A hệ số,–,–,dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, đầu cao; cùng dòng",A khoảng,–,–,dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, đầu cao; cùng dòng",A p,–,–,dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, đầu cao; cùng dòng",A số dòng,–,–,dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, đầu cao; cùng dòng",C hệ số,"−0,105","−0,105",dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, đầu cao; cùng dòng",C khoảng,"[−0,169; −0,035]","[−0,169; −0,035]",dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, đầu cao; cùng dòng",C p,"0,014","0,014",dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, đầu cao; cùng dòng",C số dòng,5.528,5.528,dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, đầu cao; mẫu riêng",A hệ số,–,–,dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, đầu cao; mẫu riêng",A khoảng,–,–,dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, đầu cao; mẫu riêng",A p,–,–,dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, đầu cao; mẫu riêng",A số dòng,–,–,dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, đầu cao; mẫu riêng",C hệ số,"−0,105","−0,105",dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, đầu cao; mẫu riêng",C khoảng,"[−0,169; −0,035]","[−0,169; −0,035]",dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, đầu cao; mẫu riêng",C p,"0,014","0,014",dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T4,"Ngô–đậu tương, đầu cao; mẫu riêng",C số dòng,5.528,5.528,dc_ngo_dau_khac.csv,khớp,DỮ LIỆU GIẢ
+T5,(cả bảng),số hàng,5,5,đếm,khớp,DỮ LIỆU GIẢ
+T5,1 năm,khối,1 năm,1 năm,chon_khoi.json; p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T5,1 năm,báo nhầm,"6,0%–16,0%","6,0%–16,0%",chon_khoi.json; p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T5,1 năm,trong mốc,không,không,chon_khoi.json; p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T5,1 năm,A,"0,010","0,010",chon_khoi.json; p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T5,1 năm,C,"0,010","0,010",chon_khoi.json; p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T5,1 năm,A_xh,"0,010","0,010",chon_khoi.json; p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T5,1 năm,C_xh,"0,020","0,020",chon_khoi.json; p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T5,2 năm,khối,2 năm,2 năm,chon_khoi.json; p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T5,2 năm,báo nhầm,"6,0%–16,0%","6,0%–16,0%",chon_khoi.json; p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T5,2 năm,trong mốc,không,không,chon_khoi.json; p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T5,2 năm,A,"0,010","0,010",chon_khoi.json; p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T5,2 năm,C,"0,010","0,010",chon_khoi.json; p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T5,2 năm,A_xh,"0,010","0,010",chon_khoi.json; p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T5,2 năm,C_xh,"0,020","0,020",chon_khoi.json; p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T5,3 năm,khối,3 năm,3 năm,chon_khoi.json; p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T5,3 năm,báo nhầm,"6,0%–16,0%","6,0%–16,0%",chon_khoi.json; p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T5,3 năm,trong mốc,không,không,chon_khoi.json; p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T5,3 năm,A,"0,010","0,010",chon_khoi.json; p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T5,3 năm,C,"0,020","0,020",chon_khoi.json; p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T5,3 năm,A_xh,"0,010","0,010",chon_khoi.json; p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T5,3 năm,C_xh,"0,020","0,020",chon_khoi.json; p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T5,5 năm,khối,5 năm (đang dùng),5 năm (đang dùng),chon_khoi.json; p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T5,5 năm,báo nhầm,"6,0%–16,0%","6,0%–16,0%",chon_khoi.json; p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T5,5 năm,trong mốc,không,không,chon_khoi.json; p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T5,5 năm,A,"0,001","0,001",chon_khoi.json; p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T5,5 năm,C,"0,014","0,014",chon_khoi.json; p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T5,5 năm,A_xh,"0,003","0,003",chon_khoi.json; p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T5,5 năm,C_xh,"0,026","0,026",chon_khoi.json; p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T5,6 năm,khối,6 năm,6 năm,chon_khoi.json; p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T5,6 năm,báo nhầm,"6,0%–16,0%","6,0%–16,0%",chon_khoi.json; p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T5,6 năm,trong mốc,không,không,chon_khoi.json; p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T5,6 năm,A,"0,008","0,008",chon_khoi.json; p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T5,6 năm,C,"0,025","0,025",chon_khoi.json; p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T5,6 năm,A_xh,"0,008","0,008",chon_khoi.json; p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T5,6 năm,C_xh,"0,025","0,025",chon_khoi.json; p1_cac_cot.csv,khớp,DỮ LIỆU GIẢ
+T6,(cả bảng),số hàng,7,7,đếm,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 1 năm",A hệ số,"0,508","0,508",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 1 năm",A khoảng,"[−0,337; 1,563]","[−0,337; 1,563]",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 1 năm",A p,"0,358","0,358",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 1 năm",A đầu trên bp,"3,908","3,908",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 1 năm",A đầu trên %,"17,9%","17,9%",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 1 năm",C hệ số,"−0,023","−0,023",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 1 năm",C khoảng,"[−1,279; 1,480]","[−1,279; 1,480]",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 1 năm",C p,"0,967","0,967",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 1 năm",C đầu trên bp,"3,701","3,701",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 1 năm",C đầu trên %,"16,7%","16,7%",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 2 năm",A hệ số,"1,273","1,273",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 2 năm",A khoảng,"[−0,542; 3,129]","[−0,542; 3,129]",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 2 năm",A p,"0,225","0,225",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 2 năm",A đầu trên bp,"7,824","7,824",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 2 năm",A đầu trên %,"35,8%","35,8%",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 2 năm",C hệ số,"0,929","0,929",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 2 năm",C khoảng,"[−0,905; 3,410]","[−0,905; 3,410]",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 2 năm",C p,"0,492","0,492",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 2 năm",C đầu trên bp,"8,526","8,526",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 2 năm",C đầu trên %,"38,4%","38,4%",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 3 năm",A hệ số,"1,831","1,831",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 3 năm",A khoảng,"[−0,435; 4,381]","[−0,435; 4,381]",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 3 năm",A p,"0,233","0,233",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 3 năm",A đầu trên bp,"10,953","10,953",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 3 năm",A đầu trên %,"50,2%","50,2%",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 3 năm",C hệ số,"1,502","1,502",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 3 năm",C khoảng,"[−1,014; 4,418]","[−1,014; 4,418]",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 3 năm",C p,"0,292","0,292",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 3 năm",C đầu trên bp,"11,044","11,044",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 3 năm",C đầu trên %,"49,7%","49,7%",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 4 năm",A hệ số,"2,733","2,733",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 4 năm",A khoảng,"[0,074; 5,762]","[0,074; 5,762]",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 4 năm",A p,"0,092","0,092",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 4 năm",A đầu trên bp,"14,406","14,406",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 4 năm",A đầu trên %,"66,0%","66,0%",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 4 năm",C hệ số,"2,160","2,160",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 4 năm",C khoảng,"[−0,172; 5,656]","[−0,172; 5,656]",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 4 năm",C p,"0,133","0,133",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 4 năm",C đầu trên bp,"14,139","14,139",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 4 năm",C đầu trên %,"63,6%","63,6%",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 5 năm",A hệ số,"2,781","2,781",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 5 năm",A khoảng,"[−0,721; 6,179]","[−0,721; 6,179]",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 5 năm",A p,"0,217","0,217",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 5 năm",A đầu trên bp,"15,447","15,447",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 5 năm",A đầu trên %,"70,8%","70,8%",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 5 năm",C hệ số,"2,133","2,133",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 5 năm",C khoảng,"[−0,942; 5,475]","[−0,942; 5,475]",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 5 năm",C p,"0,292","0,292",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 5 năm",C đầu trên bp,"13,687","13,687",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 5 năm",C đầu trên %,"61,6%","61,6%",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 6 năm",A hệ số,"2,037","2,037",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 6 năm",A khoảng,"[−2,107; 5,901]","[−2,107; 5,901]",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 6 năm",A p,"0,442","0,442",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 6 năm",A đầu trên bp,"14,752","14,752",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 6 năm",A đầu trên %,"67,6%","67,6%",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 6 năm",C hệ số,"0,236","0,236",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 6 năm",C khoảng,"[−3,699; 4,368]","[−3,699; 4,368]",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 6 năm",C p,"0,900","0,900",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 6 năm",C đầu trên bp,"10,921","10,921",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cộng dồn, 1995–2019, 6 năm",C đầu trên %,"49,1%","49,1%",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cùng năm, 1995–2024, 1 năm",A hệ số,"0,080","0,080",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cùng năm, 1995–2024, 1 năm",A khoảng,"[−0,736; 0,885]","[−0,736; 0,885]",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cùng năm, 1995–2024, 1 năm",A p,"0,868","0,868",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cùng năm, 1995–2024, 1 năm",A đầu trên bp,"2,212","2,212",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cùng năm, 1995–2024, 1 năm",A đầu trên %,"10,5%","10,5%",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cùng năm, 1995–2024, 1 năm",C hệ số,"−0,278","−0,278",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cùng năm, 1995–2024, 1 năm",C khoảng,"[−1,416; 1,011]","[−1,416; 1,011]",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cùng năm, 1995–2024, 1 năm",C p,"0,686","0,686",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cùng năm, 1995–2024, 1 năm",C đầu trên bp,"2,529","2,529",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ
+T6,"Cùng năm, 1995–2024, 1 năm",C đầu trên %,"11,8%","11,8%",p9_gioi_han_ton_that.csv,khớp,DỮ LIỆU GIẢ

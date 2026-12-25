@@ -1,0 +1,26 @@
+{
+ "phieu": "P6",
+ "nguoi_lam": "Hữu Anh; trưởng nhóm sửa khối tráo 24/12 16:25",
+ "ngay": "2026-12-23",
+ "con_thieu": "Chỉ thử giả. T4 kéo dài đạt, riêng năm t chưa đạt. Chờ xác nhận giao diện r18/N30, r16, r17 và duyệt PLAN.",
+ "tep": {
+  "GHI_CHU.md": "1f0f548d49ee9dea593df0064223d186ed37b42b82141da1f4ece07bf05af2d5",
+  "NHAT_KY_AI.csv": "f4ca0910c8783849d40b1e2216b8d54b282e7911026d18d7488c17c7af415ac1",
+  "PHUONG_PHAP.md": "1f177c26a9df06e4c0a319d0c8d6617104b3677801b06a9eb797864262327fd8",
+  "PLAN.md": "1907203785008c518c10e876990541d72c94a00cc3c809d5e18e308811503958",
+  "README.md": "d8c6f535b545322a3f2b327a2cfacfbc19094a68c08d229fe4f212a7786647b1",
+  "TU_KIEM.md": "4f390bde13a596407c1a20a0c3dc3bd7925312736552bafd0408a0de161ec189",
+  "chay.sh": "7e9a86e0a79be5e270e53832da37beee0852e85cbd46d6c6a4f9a7a4a028de95",
+  "chay_that.sh": "755730b4405029377b53efe017f2feb143db345d5d05c362c5e0be6a3604b00e",
+  "code/ban_do.py": "753bb147bcb54a6e6a5d4c64cc9ef74d11f26e28af493ba26440a392a94ef283",
+  "code/bd_core.py": "2db60b1ab35794576f8b2666a0bd9275eee88e1ce7625fa3b22826c4353fcccf",
+  "code/doc_r18.py": "937c05e45bf3820d2193855021787f4244a4303b71d42eb22aa8f66c408ab49c",
+  "code/main.py": "3883bfc03adff888f5960af9a27cdb6d610e11e76bcbe3bafd6e32f6a9ebd400",
+  "code/mo_phong.py": "728133359c27c5fd7c941552b2ce495e1ad06af4ca71a5cb560fe36b4c57a5f0",
+  "code/tao_n30.py": "2ceafbdce9253715ffc591dfed5030cfa26ca20a44dfc65d5fb0eedfaf1b3c57",
+  "code/tu_kiem.py": "71cde76d9036f130bfced35cf2b0cb150166e2d845199fd35e20526ba9dfec1e",
+  "giao/danh_sach_hoi_quy.csv": "b38bd0badb9cc0f2e5d8c3a3bc066328426b8404cb16405ad069ecac7f19d150",
+  "mh_rieng/danh_sach_hoi_quy.csv": "d7782a82fd50e53405487185e379f0f1e1a720252e2120a7bb348b796b50bbfd",
+  "requirements.txt": "93aea49a6e6a6e217ddb6d19173d006786eab77db6f6985cd43278ed5b8c2868"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "ma_lan_chay": "gia_d992fb8dc24f",
+ "du_lieu_gia": true,
+ "loai": "GIẢ",
+ "luc": "24/12/2026 10:45:30",
+ "tep_vao": [],
+ "tep_ra": {
+  "bang30.parquet": "a0debe476258b4d6e8d099cfa3c543ba0090750ae6dc266ddf91bdc69640dbd6",
+  "nen_tu_2001.parquet": "a38e1a8fe284426fbb4f4c7c9fbef3bb965d90ef066e720fe818729c6b02ef1c",
+  "nen_nua_sau.parquet": "8e304a4aff6e5326ecbe4e5de1ee24b6d1ef5fab4a7d6a0d15b208393cfd4b53",
+  "W30.npz": "f9fa67057afb2eb079800637c13acc3fd9da9c5cab37a260c1ac58d8d84efe25",
+  "hat.csv": "47c754c7cb867e0c53fe02f07003cebbaaaa438b704fe4a8a55f56039a7d9ad0",
+  "G30.npz": "b9d6b3638bc832f75b254b59fb90bbf30cb580c6c79bef44482b80cef623521d",
+  "don_vi.json": "315079cf2170eee8366783c2eb38d2a2d4c22938a9d067ddd8305f6b0404f0bb",
+  "hang_so.json": "6b4c44a70a507776ca8e02e95a20ded64c2141fe3b9fff50b6e0436afca93f48",
+  "hang_so_hat.csv": "39f00dcb0d9282c353bab6975e9b129d52cbc8473e0cb40c671a205ef637c1d7",
+  "muc_nam.parquet": "61d6d2c63279322480934b9ff28b9e5691497fc67d0107df0504ba780daa9197",
+  "co_phu.parquet": "c409cc680c1759a29931c37994bb9d291b5e0a2c77d0ab39e3f8befd73d08634",
+  "de_danh_2025.parquet": "63435ee74eda1cc94f4f9c700cf82bd26c6f17e55e6847a59232baaa815d914f",
+  "quan_tinh_nong.json": "226bfd0d19c9a0c89efdb475d2185ab5a8e62eb68cb42aa703bead193c2b3615"
+ },
+ "lenh": {
+  "nh": 450,
+  "hat": 300,
+  "hat_giong": 20261224,
+  "giam_A": 1.0,
+  "giam_A_nn": 0.6,
+  "qt_nhiet": 0.35,
+  "phan_nhiet": [
+   0.5,
+   0.7,
+   0.5
+  ],
+  "km": 300.0,
+  "soc_vung": 0.02,
+  "soc_vung_fs": 0.01,
+  "qt_soc": 0.3,
+  "nhieu": 0.12,
+  "qt_nh": 0.0
+ }
+}

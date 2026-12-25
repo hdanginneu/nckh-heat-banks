@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+ket_qua*/
+KET_QUA/
+*.pdf
+*.docx
+*.xlsx
+*.dta
+*.xpt
+*.zip
+tho/
+!1_bang_30_nam/du_lieu_gia_chung/tho/
+.env
+!1_bang_30_nam/du_lieu_gia_chung/**/*.zip

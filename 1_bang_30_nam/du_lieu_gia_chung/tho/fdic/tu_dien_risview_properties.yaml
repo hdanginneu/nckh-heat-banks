@@ -1,0 +1,98 @@
+properties:
+  data:
+    properties:
+      CERT:
+        type: number
+        title: 'FDIC Certificate #'
+        description: >-
+          x
+      RSSDID:
+        type: number
+        title: FEDERAL RESERVE ID NUMBER
+        description: >-
+          x
+      STALP:
+        type: number
+        title: FIPS STATE ALPHA CODE
+        description: >-
+          x
+      CNTYNUM:
+        type: number
+        title: FIPS County Number
+        description: >-
+          x
+      BKCLASS:
+        type: number
+        title: INSTITUTION CLASS
+        description: >-
+          x
+      CB:
+        type: number
+        title: Community Bank
+        description: >-
+          x
+      ASSET:
+        type: number
+        title: Total assets
+        description: >-
+          x
+      LNLSGR:
+        type: number
+        title: LOANS AND LEASES-TOTAL
+        description: >-
+          x
+      LNAG:
+        type: number
+        title: AGRICULTURAL LOANS
+        description: >-
+          x
+      LNREAG:
+        type: number
+        title: RE AGRICULTURAL
+        description: >-
+          x
+      NCLNLS:
+        type: number
+        title: TOTAL N/C-LOANS & LEASES
+        description: >-
+          x
+      NTLNLS:
+        type: number
+        title: TOTAL LN&LS NET CHARGE-OFFS
+        description: >-
+          x
+      EQ:
+        type: number
+        title: Equity capital
+        description: >-
+          x
+      CHBAL:
+        type: number
+        title: CASH & DUE FROM DEPOSITORY INST
+        description: >-
+          x
+      SC:
+        type: number
+        title: SECURITIES
+        description: >-
+          x
+      P9AG:
+        type: number
+        title: 90+ DAYS P/D-AGRICULTURAL LNS
+        description: >-
+          x
+      NAAG:
+        type: number
+        title: NONACCRUAL-AGRICULTURAL LNS
+        description: >-
+          x
+      P9AGSM:
+        type: number
+        title: 90+ DAYS P/D-AG LNS*SMALL BKS
+        description: >-
+          x
+      NAAGSM:
+        type: number
+        title: NONACCRUAL-AG LNS*SMALL BKS
+        description: >-
+          x
